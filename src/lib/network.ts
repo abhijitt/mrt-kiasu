@@ -228,6 +228,49 @@ export function reachesAlong(
 }
 
 /**
+ * Whether a train that terminates at `terminus` carries a rider the whole
+ * length of one leg, `path` being that leg's stops in the order ridden.
+ *
+ * reachesAlong() answers this by comparing station numbers, which is right on
+ * a line that runs end to end and wrong on the Circle Line, which since Stage
+ * 6 is a loop. From Buona Vista towards Kent Ridge, 203 of 273 Saturday trains
+ * run all the way round to Promenade, CC4: going up the numbers to a lower
+ * number reads as "stops before Kent Ridge", so every one of them was dropped
+ * and only the evening trains to CC32 were left. A journey at 06:13 came out
+ * as 11 hours 56 minutes.
+ *
+ * On a line with a seam, then, a train is dropped only when it is certain not
+ * to serve: when it terminates at a station on the rider's own leg, short of
+ * their stop. Anything subtler cannot be read off the data. At Promenade the
+ * spur from Dhoby Ghaut meets the loop, and a train to Prince Edward Road may
+ * go three stops across the seam or twenty-five the long way; the timetable
+ * gives only the terminus. Tracing the track by either rule dropped real
+ * trains on hundreds of legs. And the two mistakes are not alike: dropping a
+ * train that does serve produces waits of hours, keeping one that does not
+ * costs a few minutes on a train that ends early. So on the loop, doubt keeps
+ * the train.
+ *
+ * Every other line keeps reachesAlong exactly as it was.
+ */
+export function servesLeg(
+  terminus: string,
+  path: readonly string[],
+  direction: "asc" | "desc",
+): boolean {
+  const end = terminus.toUpperCase();
+  const stop = path[path.length - 1];
+  const onLeg = path.indexOf(end);
+  if (onLeg !== -1) return onLeg === path.length - 1;
+  return hasSeam(stop) ? true : reachesAlong(end, stop, direction);
+}
+
+/** Whether this code is on a line whose numbering wraps round a loop. */
+function hasSeam(code: string): boolean {
+  const line = lineOf(code);
+  return line !== null && WRAP_EDGES.some(([a]) => lineOf(a) === line);
+}
+
+/**
  * The platforms a surveyor can actually stand on at one station code.
  *
  * Labelled by the next stop rather than the terminus. The terminus looks like

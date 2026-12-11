@@ -3,7 +3,7 @@ import data from "@/data/train-times.json";
 import { estimateJourneyExact, type DepartureTable, type Leg } from "./journey-time";
 import { transferTime } from "./transfers";
 import { serviceDayOf } from "./service-status";
-import { reachesAlong } from "./network";
+import { servesLeg } from "./network";
 
 /**
  * Server-side access to the timetable.
@@ -48,11 +48,11 @@ const DEPARTURES = data.departures as unknown as Record<
  * to the unfiltered list rather than claiming no trains run, which would be a
  * worse answer than a rough one.
  */
-function servingTimes(entry: StoredDepartures, alightAt: string, direction: "asc" | "desc") {
+function servingTimes(entry: StoredDepartures, path: readonly string[], direction: "asc" | "desc") {
   const exceptions = new Map(entry.ex ?? []);
   const kept = entry.t.filter((_, i) => {
     const end = exceptions.get(i) ?? entry.to;
-    return end === null || end === undefined ? true : reachesAlong(end, alightAt, direction);
+    return end === null || end === undefined ? true : servesLeg(end, path, direction);
   });
   return kept.length > 0 ? kept : entry.t;
 }
@@ -124,8 +124,7 @@ export function journeyPayload(
     const key = `${leg.boardAt}|${leg.direction}`;
     const entry = DEPARTURES[key]?.[day];
     if (!entry) continue;
-    const alightAt = leg.path[leg.path.length - 1];
-    departures[key] = { [day]: servingTimes(entry, alightAt, leg.direction) };
+    departures[key] = { [day]: servingTimes(entry, leg.path, leg.direction) };
   }
 
   // One transfer figure for the route: the walk at each interchange.
