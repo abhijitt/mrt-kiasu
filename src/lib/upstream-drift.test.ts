@@ -49,8 +49,28 @@ describe("exits LTA has not published yet", () => {
   });
 
   it("marks every supplemented exit as not coming from LTA", () => {
-    const supplement = exitsData._source.supplement ?? [];
-    expect(supplement.length).toBeGreaterThan(0);
+    // Typed by hand: with nothing supplemented the JSON array is empty, and
+    // TypeScript would read its elements as never.
+    const supplement = (exitsData._source.supplement ?? []) as {
+      station: string;
+      kind: string;
+      code: string;
+      source: string;
+      evidence: string;
+    }[];
+    const superseded =
+      (exitsData._source as { supersededByLta?: { station: string; code: string }[] }).supersededByLta ?? [];
+    // Something must have been checked: either exits we still supply, or ones
+    // we supplied until LTA published them.
+    expect(supplement.length + superseded.length).toBeGreaterThan(0);
+    for (const entry of superseded) {
+      const exit = stationsData.stations
+        .find((s) => s.name === entry.station)
+        ?.exits.find((e) => e.code === entry.code);
+      expect(exit, `${entry.station} exit ${entry.code}`).toBeTruthy();
+      // LTA's now, so it must not carry our mark.
+      expect(exit, `${entry.station} exit ${entry.code}`).not.toHaveProperty("source");
+    }
     for (const entry of supplement) {
       // A supplement without its evidence is an invention, which is the one
       // thing this dataset is not allowed to contain.

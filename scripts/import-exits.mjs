@@ -154,6 +154,8 @@ async function main() {
 
   // Merged after LTA's own features so a code LTA publishes always wins.
   const supplemented = [];
+  const applied = [];
+  const superseded = [];
   for (const extra of SUPPLEMENT) {
     const key = `${extra.station}|${extra.kind}`;
     const entry = stations.get(key);
@@ -163,6 +165,7 @@ async function main() {
     }
     if (entry.exits.some((e) => e.code === extra.code)) {
       console.log(`  supplement: LTA now publishes ${key} exit ${extra.code} — dropping ours`);
+      superseded.push(extra);
       continue;
     }
     entry.exits.push({
@@ -172,6 +175,7 @@ async function main() {
       source: extra.source,
     });
     supplemented.push(`${key}:${extra.code}`);
+    applied.push(extra);
   }
 
   // Stable ordering so re-imports produce clean diffs.
@@ -189,13 +193,17 @@ async function main() {
       licence: "Singapore Open Data Licence",
       importedAt: new Date().toISOString().slice(0, 10),
       featureCount: features.length,
-      supplement: SUPPLEMENT.map(({ station, kind, code, source, evidence }) => ({
+      // Only the supplements actually in this file. One LTA has since
+      // published is LTA's exit now, so it is listed apart rather than
+      // claimed as ours.
+      supplement: applied.map(({ station, kind, code, source, evidence }) => ({
         station,
         kind,
         code,
         source,
         evidence,
       })),
+      supersededByLta: superseded.map(({ station, kind, code }) => ({ station, kind, code })),
     },
     stations: out,
   };

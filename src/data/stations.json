@@ -10,7 +10,7 @@
     "stage6": "CC30 Keppel, CC31 Cantonment and CC32 Prince Edward Road: names and codes from LTA GTFS stops.txt; opened 2026-07-12 per Wikidata (P1619). Not in LTA's station exit dataset, so they carry no exits, like Punggol Coast and Hume. Applied by apply_stage6() in scripts/import_stations.py.",
     "coord": "Only present where LTA's station exit dataset has no entry yet, so the map has somewhere to draw the station: the stop coordinate from LTA GTFS Schedule (Train). Everywhere else the map uses the mean of the real exits.",
     "exitSupplement": "An exit carrying a \"source\" field is not in LTA's exit dataset and was added from the sources recorded under _source.supplement in exits.json.",
-    "importedAt": "2026-09-24"
+    "importedAt": "2026-12-12"
   },
   "stations": [
     {
@@ -570,15 +570,13 @@
         },
         {
           "code": "E",
-          "lng": 103.8928784,
-          "lat": 1.3178497,
-          "source": "osm+survey"
+          "lng": 103.8932344,
+          "lat": 1.3182875
         },
         {
           "code": "F",
-          "lng": 103.8922981,
-          "lat": 1.3178521,
-          "source": "osm+survey"
+          "lng": 103.8926094,
+          "lat": 1.3167375
         }
       ],
       "dataGaps": []
@@ -1148,15 +1146,25 @@
       "line": "CCL",
       "lineName": "Circle Line",
       "opened": "2026-07-12",
-      "coord": {
-        "lat": 1.27009,
-        "lng": 103.8304
-      },
       "interchanges": [],
-      "exits": [],
-      "dataGaps": [
-        "gap.noExitData"
-      ]
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.8295953,
+          "lat": 1.2696653
+        },
+        {
+          "code": "2",
+          "lng": 103.8296248,
+          "lat": 1.2705455
+        },
+        {
+          "code": "3",
+          "lng": 103.8311098,
+          "lat": 1.2709494
+        }
+      ],
+      "dataGaps": []
     },
     {
       "code": "CC31",
@@ -1165,15 +1173,30 @@
       "line": "CCL",
       "lineName": "Circle Line",
       "opened": "2026-07-12",
-      "coord": {
-        "lat": 1.27294,
-        "lng": 103.83663
-      },
       "interchanges": [],
-      "exits": [],
-      "dataGaps": [
-        "gap.noExitData"
-      ]
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.8357026,
+          "lat": 1.2721321
+        },
+        {
+          "code": "2",
+          "lng": 103.8359983,
+          "lat": 1.2737365
+        },
+        {
+          "code": "3",
+          "lng": 103.838492,
+          "lat": 1.2736398
+        },
+        {
+          "code": "4",
+          "lng": 103.8377136,
+          "lat": 1.2726822
+        }
+      ],
+      "dataGaps": []
     },
     {
       "code": "CC32",
@@ -1182,15 +1205,20 @@
       "line": "CCL",
       "lineName": "Circle Line",
       "opened": "2026-07-12",
-      "coord": {
-        "lat": 1.27327,
-        "lng": 103.84749
-      },
       "interchanges": [],
-      "exits": [],
-      "dataGaps": [
-        "gap.noExitData"
-      ]
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.8455753,
+          "lat": 1.2730338
+        },
+        {
+          "code": "2",
+          "lng": 103.8468612,
+          "lat": 1.2734354
+        }
+      ],
+      "dataGaps": []
     },
     {
       "code": "CC33",
@@ -1364,10 +1392,19 @@
       "lineName": "Downtown Line",
       "opened": "2025-02-28",
       "interchanges": [],
-      "exits": [],
-      "dataGaps": [
-        "gap.noExitData"
-      ]
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.7686955,
+          "lat": 1.3550633
+        },
+        {
+          "code": "2",
+          "lng": 103.7686517,
+          "lat": 1.3548287
+        }
+      ],
+      "dataGaps": []
     },
     {
       "code": "DT5",
@@ -1831,15 +1868,13 @@
         },
         {
           "code": "D",
-          "lng": 103.8482623,
-          "lat": 1.2827647,
-          "source": "osm+survey"
+          "lng": 103.8481,
+          "lat": 1.2826
         },
         {
           "code": "E",
-          "lng": 103.8475842,
-          "lat": 1.2827746,
-          "source": "osm+survey"
+          "lng": 103.8475,
+          "lat": 1.2827
         }
       ],
       "dataGaps": []
@@ -2652,15 +2687,13 @@
         },
         {
           "code": "E",
-          "lng": 103.8928784,
-          "lat": 1.3178497,
-          "source": "osm+survey"
+          "lng": 103.8932344,
+          "lat": 1.3182875
         },
         {
           "code": "F",
-          "lng": 103.8922981,
-          "lat": 1.3178521,
-          "source": "osm+survey"
+          "lng": 103.8926094,
+          "lat": 1.3167375
         }
       ],
       "dataGaps": []
@@ -4117,10 +4150,19 @@
       "lineName": "North East Line",
       "opened": "2024-12-10",
       "interchanges": [],
-      "exits": [],
-      "dataGaps": [
-        "gap.noExitData"
-      ]
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9095329,
+          "lat": 1.4148361
+        },
+        {
+          "code": "2",
+          "lng": 103.9106813,
+          "lat": 1.4150889
+        }
+      ],
+      "dataGaps": []
     },
     {
       "code": "NS1",

@@ -4,7 +4,7 @@
     "exits": "LTA MRT Station Exit via data.gov.sg",
     "method": "Computed: straight-line distance from each exit to named OSM places within 700 m, deduplicated per station with each landmark keeping its nearest exit. Each station keeps half of what is in range, at least 40 and at most 100, nearest first. No official exit-to-landmark dataset exists.",
     "caveat": "Straight-line distances, not walking routes.",
-    "importedAt": "2026-09-24"
+    "importedAt": "2026-12-12"
   },
   "stations": {
     "BP1": [
@@ -5440,28 +5440,6 @@
         "terms": "paya lebar road"
       },
       {
-        "name": "True Medical Clinic",
-        "kind": "clinic",
-        "exit": "E",
-        "metres": 46,
-        "terms": "tmc"
-      },
-      {
-        "name": "Shaw Theatres",
-        "kind": "cinema",
-        "exit": "E",
-        "metres": 50,
-        "terms": "st"
-      },
-      {
-        "name": "Masjid Wak Tanjong",
-        "kind": "worship",
-        "exit": "F",
-        "metres": 59,
-        "street": "Paya Lebar Road",
-        "terms": "majlis ugama islam singapura paya lebar road mwt muis"
-      },
-      {
         "name": "Paya Lebar Square",
         "kind": "mall",
         "exit": "B",
@@ -5472,8 +5450,38 @@
       {
         "name": "Kopitiam",
         "kind": "hawker",
-        "exit": "E",
+        "exit": "F",
         "metres": 70
+      },
+      {
+        "name": "Masjid Wak Tanjong",
+        "kind": "worship",
+        "exit": "C",
+        "metres": 78,
+        "street": "Paya Lebar Road",
+        "terms": "majlis ugama islam singapura paya lebar road mwt muis"
+      },
+      {
+        "name": "Shaw Theatres",
+        "kind": "cinema",
+        "exit": "F",
+        "metres": 81,
+        "terms": "st"
+      },
+      {
+        "name": "True Medical Clinic",
+        "kind": "clinic",
+        "exit": "F",
+        "metres": 82,
+        "terms": "tmc"
+      },
+      {
+        "name": "Malaysia Chiak!",
+        "kind": "hawker",
+        "exit": "E",
+        "metres": 86,
+        "street": "Eunos Road 8",
+        "terms": "eunos road 8 mc"
       },
       {
         "name": "Madrasah Wak Tanjong Al-Islamiah",
@@ -5483,12 +5491,18 @@
         "terms": "mwtai"
       },
       {
-        "name": "Malaysia Chiak!",
-        "kind": "hawker",
-        "exit": "A",
-        "metres": 131,
-        "street": "Eunos Road 8",
-        "terms": "eunos road 8 mc"
+        "name": "GV Paya Lebar",
+        "kind": "cinema",
+        "exit": "E",
+        "metres": 103,
+        "terms": "golden village gpl"
+      },
+      {
+        "name": "Kin Teck Kong",
+        "kind": "clinic",
+        "exit": "E",
+        "metres": 135,
+        "terms": "ktk"
       },
       {
         "name": "The LLibrary",
@@ -5499,18 +5513,26 @@
         "terms": "eunos road 8 tl"
       },
       {
-        "name": "GV Paya Lebar",
-        "kind": "cinema",
-        "exit": "A",
-        "metres": 143,
-        "terms": "golden village gpl"
+        "name": "Parkway Shenton Medical Group",
+        "kind": "clinic",
+        "exit": "E",
+        "metres": 182,
+        "terms": "psmg"
       },
       {
-        "name": "Kin Teck Kong",
-        "kind": "clinic",
-        "exit": "A",
-        "metres": 185,
-        "terms": "ktk"
+        "name": "SingPost Centre",
+        "kind": "mall",
+        "exit": "E",
+        "metres": 190,
+        "terms": "sc"
+      },
+      {
+        "name": "Tanjong Katong Complex",
+        "kind": "mall",
+        "exit": "F",
+        "metres": 196,
+        "street": "Geylang Road",
+        "terms": "geylang road tkc"
       },
       {
         "name": "Four Chain View Hotel",
@@ -5521,6 +5543,13 @@
         "terms": "geylang road fcvh"
       },
       {
+        "name": "City Plaza Food Court",
+        "kind": "hawker",
+        "exit": "F",
+        "metres": 224,
+        "terms": "cpfc"
+      },
+      {
         "name": "Madrasah Al-Ma'arif Al-Islamiah",
         "kind": "school",
         "exit": "D",
@@ -5528,33 +5557,12 @@
         "terms": "mamaai"
       },
       {
-        "name": "Parkway Shenton Medical Group",
-        "kind": "clinic",
-        "exit": "A",
-        "metres": 229,
-        "terms": "psmg"
-      },
-      {
-        "name": "Tanjong Katong Complex",
+        "name": "City Plaza",
         "kind": "mall",
-        "exit": "E",
-        "metres": 231,
+        "exit": "F",
+        "metres": 237,
         "street": "Geylang Road",
-        "terms": "geylang road tkc"
-      },
-      {
-        "name": "SingPost Centre",
-        "kind": "mall",
-        "exit": "A",
-        "metres": 239,
-        "terms": "sc"
-      },
-      {
-        "name": "City Plaza Food Court",
-        "kind": "hawker",
-        "exit": "D",
-        "metres": 249,
-        "terms": "cpfc"
+        "terms": "geylang road cp"
       },
       {
         "name": "M. Lam Clinic",
@@ -5565,20 +5573,28 @@
         "terms": "geylang road mlc"
       },
       {
-        "name": "City Plaza",
-        "kind": "mall",
-        "exit": "D",
-        "metres": 253,
-        "street": "Geylang Road",
-        "terms": "geylang road cp"
-      },
-      {
         "name": "Grandlink Square",
         "kind": "mall",
         "exit": "D",
         "metres": 262,
         "street": "Guillemard Road",
         "terms": "guillemard road gs"
+      },
+      {
+        "name": "Tai Peng Canteen",
+        "kind": "hawker",
+        "exit": "E",
+        "metres": 331,
+        "street": "Eunos Road 5",
+        "terms": "eunos road 5 tpc"
+      },
+      {
+        "name": "Kinex",
+        "kind": "mall",
+        "exit": "F",
+        "metres": 337,
+        "street": "Tanjong Katong Road",
+        "terms": "uol malls tanjong katong road um"
       },
       {
         "name": "Sri Sivan Temple",
@@ -5589,6 +5605,29 @@
         "terms": "geylang east avenue 2 sst"
       },
       {
+        "name": "Chiro Time",
+        "kind": "clinic",
+        "exit": "F",
+        "metres": 341,
+        "terms": "ct"
+      },
+      {
+        "name": "Geylang United Temple",
+        "kind": "worship",
+        "exit": "E",
+        "metres": 348,
+        "street": "Eunos Road 5",
+        "terms": "eunos road 5 gut"
+      },
+      {
+        "name": "Haig Road Food Centre",
+        "kind": "hawker",
+        "exit": "F",
+        "metres": 350,
+        "street": "Haig Road",
+        "terms": "hrfc"
+      },
+      {
         "name": "Foo Hai Ch'an Monastery",
         "kind": "worship",
         "exit": "C",
@@ -5597,27 +5636,12 @@
         "terms": "geylang east avenue 2 fhcam"
       },
       {
-        "name": "Kinex",
-        "kind": "mall",
-        "exit": "D",
-        "metres": 372,
-        "street": "Tanjong Katong Road",
-        "terms": "uol malls tanjong katong road um"
-      },
-      {
-        "name": "Chiro Time",
-        "kind": "clinic",
-        "exit": "D",
-        "metres": 378,
-        "terms": "ct"
-      },
-      {
-        "name": "Tai Peng Canteen",
-        "kind": "hawker",
-        "exit": "A",
-        "metres": 380,
-        "street": "Eunos Road 5",
-        "terms": "eunos road 5 tpc"
+        "name": "Haig Road Market",
+        "kind": "market",
+        "exit": "F",
+        "metres": 375,
+        "street": "Haig Road",
+        "terms": "hrm"
       },
       {
         "name": "Maha Care Buddhist Centre",
@@ -5628,28 +5652,11 @@
         "terms": "sims avenue mcbc"
       },
       {
-        "name": "Haig Road Food Centre",
-        "kind": "hawker",
+        "name": "culinary studio",
+        "kind": "school",
         "exit": "E",
-        "metres": 395,
-        "street": "Haig Road",
-        "terms": "hrfc"
-      },
-      {
-        "name": "Geylang United Temple",
-        "kind": "worship",
-        "exit": "A",
-        "metres": 396,
-        "street": "Eunos Road 5",
-        "terms": "eunos road 5 gut"
-      },
-      {
-        "name": "Haig Road Market",
-        "kind": "market",
-        "exit": "D",
-        "metres": 422,
-        "street": "Haig Road",
-        "terms": "hrm"
+        "metres": 418,
+        "terms": "cs"
       },
       {
         "name": "Aqueen Hotel (Paya Lebar)",
@@ -5660,18 +5667,27 @@
         "terms": "jalan afifi ahpl"
       },
       {
-        "name": "culinary studio",
-        "kind": "school",
-        "exit": "E",
-        "metres": 434,
-        "terms": "cs"
-      },
-      {
         "name": "Lorong 40 Geylang Playground",
         "kind": "park",
         "exit": "D",
         "metres": 441,
         "terms": "lgp"
+      },
+      {
+        "name": "South East CDC",
+        "kind": "government",
+        "exit": "E",
+        "metres": 456,
+        "street": "Engku Aman Turn",
+        "terms": "engku aman turn sec"
+      },
+      {
+        "name": "Geylang Serai Community Club",
+        "kind": "communityClub",
+        "exit": "E",
+        "metres": 457,
+        "street": "Engku Aman Turn",
+        "terms": "engku aman turn gscc"
       },
       {
         "name": "Tibetan Buddhist Centre",
@@ -5682,34 +5698,26 @@
         "terms": "geylang road tbc"
       },
       {
-        "name": "South East CDC",
-        "kind": "government",
-        "exit": "E",
-        "metres": 474,
-        "street": "Engku Aman Turn",
-        "terms": "engku aman turn sec"
-      },
-      {
-        "name": "Geylang Serai Community Club",
-        "kind": "communityClub",
-        "exit": "E",
-        "metres": 477,
-        "street": "Engku Aman Turn",
-        "terms": "engku aman turn gscc"
-      },
-      {
         "name": "PPIS Family Service Centre (East)",
         "kind": "communityClub",
         "exit": "E",
-        "metres": 490,
+        "metres": 472,
         "terms": "pfsce"
       },
       {
         "name": "Geylang Serai Heritage Gallery",
         "kind": "museum",
         "exit": "E",
-        "metres": 498,
+        "metres": 476,
         "terms": "gshg"
+      },
+      {
+        "name": "Church of Our Lady Queen of Peace",
+        "kind": "worship",
+        "exit": "F",
+        "metres": 515,
+        "street": "Sandy Lane",
+        "terms": "sandy lane coolqop colqp"
       },
       {
         "name": "Geylang Polyclinic",
@@ -5718,14 +5726,6 @@
         "metres": 515,
         "street": "Geylang East Central",
         "terms": "singhealth east central gp"
-      },
-      {
-        "name": "Church of Our Lady Queen of Peace",
-        "kind": "worship",
-        "exit": "D",
-        "metres": 518,
-        "street": "Sandy Lane",
-        "terms": "sandy lane coolqop colqp"
       },
       {
         "name": "Geylang East Swimming Complex",
@@ -9545,6 +9545,702 @@
         "terms": "mfp"
       }
     ],
+    "CC30": [
+      {
+        "name": "Immigration & Checkpoints Authority",
+        "kind": "government",
+        "exit": "2",
+        "metres": 157,
+        "street": "Kampong Bahru Road",
+        "terms": "ica kampong bahru road"
+      },
+      {
+        "name": "Harbour Ville Hotel",
+        "kind": "hotel",
+        "exit": "2",
+        "metres": 311,
+        "street": "Kampong Bahru Road",
+        "terms": "kampong bahru road hvh"
+      },
+      {
+        "name": "Church of St. Teresa",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 344,
+        "street": "Kampong Bahru Road",
+        "terms": "kampong bahru road cost cst"
+      },
+      {
+        "name": "Tang Gah Beo Temple",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 423,
+        "terms": "tgbt"
+      },
+      {
+        "name": "Railway corridor entry point",
+        "kind": "attraction",
+        "exit": "3",
+        "metres": 495,
+        "terms": "rcep"
+      },
+      {
+        "name": "CHIJ (Kellock) Primary School",
+        "kind": "school",
+        "exit": "2",
+        "metres": 504,
+        "street": "Bukit Teresa Road",
+        "terms": "bukit teresa road ckps"
+      },
+      {
+        "name": "Silat Avenue Park",
+        "kind": "park",
+        "exit": "3",
+        "metres": 583,
+        "terms": "sap"
+      },
+      {
+        "name": "NTWU canteen",
+        "kind": "hawker",
+        "exit": "3",
+        "metres": 602,
+        "terms": "nc"
+      },
+      {
+        "name": "SAM at Tanjong Pagar Distripark",
+        "kind": "museum",
+        "exit": "3",
+        "metres": 614,
+        "street": "Keppel Road",
+        "terms": "art museum keppel road satpd"
+      },
+      {
+        "name": "Keramat Radin Mas",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 621,
+        "terms": "krm"
+      },
+      {
+        "name": "Masjid Tememggong Daeng Ibrahim",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 658,
+        "street": "Telok Blangah Road",
+        "terms": "diraja teluk blangah telok road mtdi"
+      },
+      {
+        "name": "Silat Road Sikh Temple",
+        "kind": "worship",
+        "exit": "3",
+        "metres": 694,
+        "street": "Jalan Bukit Merah",
+        "terms": "jalan bukit merah srst"
+      }
+    ],
+    "CC31": [
+      {
+        "name": "SAM at Tanjong Pagar Distripark",
+        "kind": "museum",
+        "exit": "1",
+        "metres": 99,
+        "street": "Keppel Road",
+        "terms": "art museum keppel road satpd"
+      },
+      {
+        "name": "Cantonment Primary School",
+        "kind": "school",
+        "exit": "3",
+        "metres": 287,
+        "street": "Cantonment Close",
+        "terms": "close cps"
+      },
+      {
+        "name": "The Attic by SG Montessori #02-03",
+        "kind": "communityClub",
+        "exit": "2",
+        "metres": 313,
+        "street": "Kampong Bahru Road",
+        "terms": "kampong bahru road tabsm absm"
+      },
+      {
+        "name": "Maersk Line Ship Management",
+        "kind": "government",
+        "exit": "3",
+        "metres": 322,
+        "terms": "mlsm"
+      },
+      {
+        "name": "Food court",
+        "kind": "hawker",
+        "exit": "3",
+        "metres": 341,
+        "terms": "fc"
+      },
+      {
+        "name": "Immigration & Checkpoints Authority",
+        "kind": "government",
+        "exit": "3",
+        "metres": 349,
+        "street": "Keppel Road",
+        "terms": "ica keppel road"
+      },
+      {
+        "name": "Everton Food Place",
+        "kind": "hawker",
+        "exit": "3",
+        "metres": 378,
+        "terms": "efp"
+      },
+      {
+        "name": "Shenton Family Medical Clinic",
+        "kind": "clinic",
+        "exit": "3",
+        "metres": 394,
+        "terms": "sfmc"
+      },
+      {
+        "name": "Baba House",
+        "kind": "museum",
+        "exit": "2",
+        "metres": 400,
+        "street": "Neil Road",
+        "terms": "neil road bh"
+      },
+      {
+        "name": "NTWU canteen",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 415,
+        "terms": "nc"
+      },
+      {
+        "name": "Railway corridor entry point",
+        "kind": "attraction",
+        "exit": "2",
+        "metres": 435,
+        "terms": "rcep"
+      },
+      {
+        "name": "Tanjong Pagar Community Club",
+        "kind": "communityClub",
+        "exit": "3",
+        "metres": 449,
+        "street": "Cantonment Road",
+        "terms": "cantonment road tpcc"
+      },
+      {
+        "name": "Yan Kit Playfield",
+        "kind": "park",
+        "exit": "3",
+        "metres": 453,
+        "terms": "ykp"
+      },
+      {
+        "name": "A Medical Clinic",
+        "kind": "clinic",
+        "exit": "3",
+        "metres": 466,
+        "street": "1 Everton Park",
+        "terms": "1 everton park amc"
+      },
+      {
+        "name": "Central Narcotics Bureau",
+        "kind": "police",
+        "exit": "3",
+        "metres": 511,
+        "terms": "ministry home affairs cnb moha mha"
+      },
+      {
+        "name": "Silat Road Sikh Temple",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 523,
+        "street": "Jalan Bukit Merah",
+        "terms": "jalan bukit merah srst"
+      },
+      {
+        "name": "Criminal Investigation Department",
+        "kind": "police",
+        "exit": "3",
+        "metres": 542,
+        "terms": "police force cid spf"
+      },
+      {
+        "name": "Commercial Affairs Department",
+        "kind": "police",
+        "exit": "3",
+        "metres": 548,
+        "terms": "cad"
+      },
+      {
+        "name": "Police Cantonment Complex",
+        "kind": "police",
+        "exit": "3",
+        "metres": 552,
+        "street": "New Bridge Road",
+        "terms": "new bridge road pcc"
+      },
+      {
+        "name": "Vanda Miss Joaquim Park",
+        "kind": "park",
+        "exit": "3",
+        "metres": 562,
+        "terms": "vmjp"
+      },
+      {
+        "name": "Duxton Plain Park",
+        "kind": "park",
+        "exit": "3",
+        "metres": 572,
+        "terms": "dpp"
+      },
+      {
+        "name": "Poo Thor Jee Temple",
+        "kind": "worship",
+        "exit": "3",
+        "metres": 579,
+        "street": "Yan Kit Road",
+        "terms": "yan kit road ptjt"
+      },
+      {
+        "name": "100AM",
+        "kind": "mall",
+        "exit": "3",
+        "metres": 586,
+        "street": "Tras Street",
+        "terms": "tras street"
+      },
+      {
+        "name": "Bukit Merah East Neighbourhood Police Centre",
+        "kind": "police",
+        "exit": "3",
+        "metres": 589,
+        "terms": "npc bmenpc"
+      },
+      {
+        "name": "Amara Singapore",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 592,
+        "street": "Tanjong Pagar Road",
+        "terms": "tanjong pagar road as"
+      },
+      {
+        "name": "Anatta Culinary Academy",
+        "kind": "school",
+        "exit": "3",
+        "metres": 606,
+        "street": "Neil Road",
+        "terms": "neil road aca"
+      },
+      {
+        "name": "Tanjong Pagar Market And Food Centre",
+        "kind": "market",
+        "exit": "3",
+        "metres": 616,
+        "street": "Tanjong Pagar Plaza",
+        "terms": "plaza tpmafc tpmfc"
+      },
+      {
+        "name": "Carlton City Hotel",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 635,
+        "street": "Gopeng Street",
+        "terms": "gopeng street cch"
+      },
+      {
+        "name": "Singapore General Hospital",
+        "kind": "hospital",
+        "exit": "2",
+        "metres": 656,
+        "terms": "sgh"
+      },
+      {
+        "name": "New Majestic Hotel",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 663,
+        "street": "Bukit Pasoh Road",
+        "terms": "bukit pasoh road nmh"
+      },
+      {
+        "name": "Mondrian Singapore Duxton",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 683,
+        "terms": "msd"
+      },
+      {
+        "name": "Mondrian Singapore",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 684,
+        "terms": "ms"
+      },
+      {
+        "name": "Health Promotion Board",
+        "kind": "government",
+        "exit": "3",
+        "metres": 687,
+        "street": "Second Hospital Avenue",
+        "terms": "hpb second hospital avenue"
+      },
+      {
+        "name": "Dorsett Singapore",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 687,
+        "street": "New Bridge Road",
+        "terms": "new bridge road ds"
+      },
+      {
+        "name": "Icon Village",
+        "kind": "mall",
+        "exit": "3",
+        "metres": 693,
+        "street": "Gopeng St",
+        "terms": "gopeng st iv"
+      },
+      {
+        "name": "Oasia Hotel (Downtown)",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 696,
+        "street": "Peck Seah Street",
+        "terms": "peck seah street ohd"
+      },
+      {
+        "name": "Victory Seafood",
+        "kind": "hawker",
+        "exit": "3",
+        "metres": 697,
+        "street": "Neil Road",
+        "terms": "neil road vs"
+      },
+      {
+        "name": "Outram Polyclinic",
+        "kind": "clinic",
+        "exit": "3",
+        "metres": 698,
+        "street": "Second Hospital Avenue",
+        "terms": "singhealth second hospital avenue op"
+      },
+      {
+        "name": "Tras Link Park",
+        "kind": "park",
+        "exit": "3",
+        "metres": 698,
+        "terms": "tlp"
+      }
+    ],
+    "CC32": [
+      {
+        "name": "Hock Teck See Temple",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 28,
+        "terms": "htst"
+      },
+      {
+        "name": "M Hotel Singapore",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 92,
+        "street": "Anson Road",
+        "terms": "anson road mhs"
+      },
+      {
+        "name": "Masjid Haji Muhammad Salleh",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 99,
+        "street": "Palmer Road",
+        "terms": "majlis ugama islam singapura palmer road mhms muis"
+      },
+      {
+        "name": "MAS Gallery",
+        "kind": "museum",
+        "exit": "2",
+        "metres": 120,
+        "terms": "mg"
+      },
+      {
+        "name": "MAS Building",
+        "kind": "government",
+        "exit": "2",
+        "metres": 139,
+        "street": "Shenton Way",
+        "terms": "shenton way mb"
+      },
+      {
+        "name": "Icon Village",
+        "kind": "mall",
+        "exit": "1",
+        "metres": 264,
+        "street": "Gopeng St",
+        "terms": "gopeng st iv"
+      },
+      {
+        "name": "Marina Bay Neighbourhood Police Centre",
+        "kind": "police",
+        "exit": "2",
+        "metres": 298,
+        "terms": "npc mbnpc"
+      },
+      {
+        "name": "Singapore Acountancy Commission",
+        "kind": "government",
+        "exit": "2",
+        "metres": 299,
+        "street": "Anson Road",
+        "terms": "anson road sac"
+      },
+      {
+        "name": "100AM",
+        "kind": "mall",
+        "exit": "1",
+        "metres": 301,
+        "street": "Tras Street",
+        "terms": "tras street"
+      },
+      {
+        "name": "Amara Singapore",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 301,
+        "street": "Tanjong Pagar Road",
+        "terms": "tanjong pagar road as"
+      },
+      {
+        "name": "Seng Wong Beo Temple",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 301,
+        "street": "Gopeng Street",
+        "terms": "gopeng street swbt"
+      },
+      {
+        "name": "Accounting and Corporate Regulatory Authority",
+        "kind": "government",
+        "exit": "2",
+        "metres": 309,
+        "street": "Anson Road",
+        "terms": "acra anson road aacra"
+      },
+      {
+        "name": "Jewel 7",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 309
+      },
+      {
+        "name": "DA Clinic @ Anson",
+        "kind": "clinic",
+        "exit": "2",
+        "metres": 318,
+        "terms": "dca"
+      },
+      {
+        "name": "Oasia Hotel (Downtown)",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 345,
+        "street": "Peck Seah Street",
+        "terms": "peck seah street ohd"
+      },
+      {
+        "name": "Tanjong Pagar Park",
+        "kind": "park",
+        "exit": "2",
+        "metres": 366,
+        "terms": "tpp"
+      },
+      {
+        "name": "Carlton City Hotel",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 387,
+        "street": "Gopeng Street",
+        "terms": "gopeng street cch"
+      },
+      {
+        "name": "Singapore Chinese Cultural Centre",
+        "kind": "museum",
+        "exit": "2",
+        "metres": 397,
+        "street": "Straits Boulevard",
+        "terms": "straits boulevard sccc"
+      },
+      {
+        "name": "Singapore Conference Hall",
+        "kind": "theatre",
+        "exit": "2",
+        "metres": 407,
+        "terms": "sch"
+      },
+      {
+        "name": "Tras Link Park",
+        "kind": "park",
+        "exit": "1",
+        "metres": 410,
+        "terms": "tlp"
+      },
+      {
+        "name": "Downtown Gallery",
+        "kind": "mall",
+        "exit": "2",
+        "metres": 420,
+        "street": "Shenton Way",
+        "terms": "shenton way dg"
+      },
+      {
+        "name": "Guoco Tower",
+        "kind": "mall",
+        "exit": "2",
+        "metres": 427,
+        "street": "Wallich Street",
+        "terms": "wallich street gt"
+      },
+      {
+        "name": "Sofitel Singapore City Centre",
+        "kind": "hotel",
+        "exit": "2",
+        "metres": 449,
+        "street": "Wallich Street",
+        "terms": "wallich street sscc"
+      },
+      {
+        "name": "Orchid Hotel",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 462,
+        "street": "Tras Link",
+        "terms": "tras link oh"
+      },
+      {
+        "name": "Maersk Line Ship Management",
+        "kind": "government",
+        "exit": "1",
+        "metres": 469,
+        "terms": "mlsm"
+      },
+      {
+        "name": "Boulder Movement",
+        "kind": "sports",
+        "exit": "2",
+        "metres": 470,
+        "street": "Shenton Way",
+        "terms": "shenton way bm"
+      },
+      {
+        "name": "Yan Kit Playfield",
+        "kind": "park",
+        "exit": "1",
+        "metres": 481,
+        "terms": "ykp"
+      },
+      {
+        "name": "Tanjong Pagar Market And Food Centre",
+        "kind": "market",
+        "exit": "1",
+        "metres": 481,
+        "street": "Tanjong Pagar Plaza",
+        "terms": "plaza tpmafc tpmfc"
+      },
+      {
+        "name": "OUE Downtown",
+        "kind": "mall",
+        "exit": "2",
+        "metres": 485,
+        "street": "Shenton Way",
+        "terms": "shenton way od"
+      },
+      {
+        "name": "W Singapore - Marina View",
+        "kind": "hotel",
+        "exit": "2",
+        "metres": 489,
+        "terms": "wsmv"
+      },
+      {
+        "name": "Food court",
+        "kind": "hawker",
+        "exit": "1",
+        "metres": 502,
+        "terms": "fc"
+      },
+      {
+        "name": "Immigration & Checkpoints Authority",
+        "kind": "government",
+        "exit": "1",
+        "metres": 514,
+        "street": "Keppel Road",
+        "terms": "ica keppel road"
+      },
+      {
+        "name": "Telok Ayer Park",
+        "kind": "park",
+        "exit": "2",
+        "metres": 520,
+        "terms": "tap"
+      },
+      {
+        "name": "Vanda Miss Joaquim Park",
+        "kind": "park",
+        "exit": "1",
+        "metres": 523,
+        "terms": "vmjp"
+      },
+      {
+        "name": "Telok Ayer Chinese Methodist Church",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 560,
+        "street": "Telok Ayer Street",
+        "terms": "street tacmc"
+      },
+      {
+        "name": "Poo Thor Jee Temple",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 564,
+        "street": "Yan Kit Road",
+        "terms": "yan kit road ptjt"
+      },
+      {
+        "name": "Tanjong Pagar Community Club",
+        "kind": "communityClub",
+        "exit": "1",
+        "metres": 565,
+        "street": "Cantonment Road",
+        "terms": "cantonment road tpcc"
+      },
+      {
+        "name": "Shenton Family Medical Clinic",
+        "kind": "clinic",
+        "exit": "1",
+        "metres": 594,
+        "terms": "sfmc"
+      },
+      {
+        "name": "Ministry of National Development",
+        "kind": "government",
+        "exit": "2",
+        "metres": 612,
+        "street": "Maxwell Road",
+        "terms": "mnd maxwell road mond"
+      },
+      {
+        "name": "Board of Architects",
+        "kind": "government",
+        "exit": "2",
+        "metres": 625,
+        "street": "Maxwell Road",
+        "terms": "maxwell road boa ba"
+      }
+    ],
     "CC33": [
       {
         "name": "Malaysia Chiak!",
@@ -10506,6 +11202,39 @@
         "exit": "A",
         "metres": 616,
         "terms": "sjscbt"
+      }
+    ],
+    "DT4": [
+      {
+        "name": "Fuyong Interim Park",
+        "kind": "park",
+        "exit": "1",
+        "metres": 259,
+        "terms": "national parks board fip npb"
+      },
+      {
+        "name": "National Archives of Singapore Repository",
+        "kind": "government",
+        "exit": "2",
+        "metres": 263,
+        "street": "Upper Bukit Timah Road",
+        "terms": "upper bukit timah road naosr nasr"
+      },
+      {
+        "name": "Healthcare Medical @ Rail Mall",
+        "kind": "clinic",
+        "exit": "1",
+        "metres": 522,
+        "street": "Upper Bukit Timah Road",
+        "terms": "upper bukit timah road hmrm"
+      },
+      {
+        "name": "Bukit Panjang Methodist Church",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 676,
+        "street": "Upper Bukit Timah Road",
+        "terms": "upper timah road bpmc"
       }
     ],
     "DT5": [
@@ -14193,7 +14922,7 @@
         "name": "The Clan Hotel (NOT in the Manulife Tower)",
         "kind": "hotel",
         "exit": "D",
-        "metres": 22,
+        "metres": 13,
         "terms": "tchnitmt chnimt"
       },
       {
@@ -14206,8 +14935,8 @@
       {
         "name": "Amoy Hotel",
         "kind": "hotel",
-        "exit": "D",
-        "metres": 50,
+        "exit": "B",
+        "metres": 58,
         "street": "Telok Ayer Street",
         "terms": "telok ayer street ah"
       },
@@ -14239,8 +14968,24 @@
         "name": "Icon Link @ Club Street",
         "kind": "mall",
         "exit": "E",
-        "metres": 97,
+        "metres": 94,
         "terms": "ilcs"
+      },
+      {
+        "name": "Mercure ICON Singapore City Centre",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 101,
+        "street": "Club Street",
+        "terms": "street miscc"
+      },
+      {
+        "name": "Citikids Academy",
+        "kind": "school",
+        "exit": "E",
+        "metres": 106,
+        "street": "Amoy Street",
+        "terms": "amoy street ca"
       },
       {
         "name": "Telok Ayer Green",
@@ -14254,22 +14999,6 @@
         "kind": "hawker",
         "exit": "B",
         "metres": 106
-      },
-      {
-        "name": "Mercure ICON Singapore City Centre",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 108,
-        "street": "Club Street",
-        "terms": "street miscc"
-      },
-      {
-        "name": "Citikids Academy",
-        "kind": "school",
-        "exit": "E",
-        "metres": 114,
-        "street": "Amoy Street",
-        "terms": "amoy street ca"
       },
       {
         "name": "Thian Hock Keng",
@@ -14291,7 +15020,7 @@
         "name": "iStay.inn",
         "kind": "hotel",
         "exit": "E",
-        "metres": 186,
+        "metres": 178,
         "street": "South Bridge Road",
         "terms": "south bridge road ii"
       },
@@ -14299,7 +15028,7 @@
         "name": "Hong Hock Eating House",
         "kind": "hawker",
         "exit": "E",
-        "metres": 190,
+        "metres": 183,
         "street": "South Bridge Road",
         "terms": "south bridge road hheh"
       },
@@ -14314,7 +15043,7 @@
         "name": "Heritage Collection on Chinatown",
         "kind": "hotel",
         "exit": "E",
-        "metres": 210,
+        "metres": 201,
         "street": "South Bridge Road",
         "terms": "south bridge road hcoc"
       },
@@ -14327,6 +15056,14 @@
         "terms": "majlis ugama islam singapura telok ayer street maa muis"
       },
       {
+        "name": "Zi Jung Cultural Centre",
+        "kind": "communityClub",
+        "exit": "E",
+        "metres": 225,
+        "street": "South Bridge Road",
+        "terms": "south bridge road zjcc"
+      },
+      {
         "name": "Oakwood Premier Raffles Place",
         "kind": "hotel",
         "exit": "B",
@@ -14335,12 +15072,12 @@
         "terms": "market street oprp"
       },
       {
-        "name": "Yueh Hai Ching Temple",
-        "kind": "worship",
-        "exit": "D",
-        "metres": 231,
-        "street": "Phillip Street",
-        "terms": "phillip street yhct"
+        "name": "Backpacker's (Inn Chinatown 2)",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 233,
+        "street": "Mosque Street",
+        "terms": "mosque street bsic"
       },
       {
         "name": "Turkish Cuisine",
@@ -14350,20 +15087,20 @@
         "terms": "tc"
       },
       {
-        "name": "Zi Jung Cultural Centre",
-        "kind": "communityClub",
+        "name": "Masjid Jamae (Chulia)",
+        "kind": "worship",
         "exit": "E",
         "metres": 236,
         "street": "South Bridge Road",
-        "terms": "south bridge road zjcc"
+        "terms": "majlis ugama islam singapura south bridge road mjc muis"
       },
       {
-        "name": "Backpacker's (Inn Chinatown 2)",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 238,
-        "street": "Mosque Street",
-        "terms": "mosque street bsic"
+        "name": "Yueh Hai Ching Temple",
+        "kind": "worship",
+        "exit": "B",
+        "metres": 237,
+        "street": "Phillip Street",
+        "terms": "phillip street yhct"
       },
       {
         "name": "Central Food (Mixed Veg Rice)",
@@ -14401,25 +15138,11 @@
         "terms": "aicc"
       },
       {
-        "name": "Masjid Jamae (Chulia)",
-        "kind": "worship",
-        "exit": "E",
-        "metres": 243,
-        "street": "South Bridge Road",
-        "terms": "majlis ugama islam singapura south bridge road mjc muis"
-      },
-      {
         "name": "Healthy Carbs",
         "kind": "hawker",
         "exit": "C",
         "metres": 243,
         "terms": "hc"
-      },
-      {
-        "name": "MobileDoctorClinic",
-        "kind": "clinic",
-        "exit": "E",
-        "metres": 243
       },
       {
         "name": "Song Kee (Noodle House)",
@@ -14450,6 +15173,12 @@
         "terms": "tbhhbn bhhbn"
       },
       {
+        "name": "MobileDoctorClinic",
+        "kind": "clinic",
+        "exit": "E",
+        "metres": 248
+      },
+      {
         "name": "Delhi Express (Indian Cuisine)",
         "kind": "hawker",
         "exit": "C",
@@ -14470,6 +15199,14 @@
         "exit": "C",
         "metres": 252,
         "terms": "sv"
+      },
+      {
+        "name": "Backpackers Inn Chinatown",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 252,
+        "street": "Mosque Street",
+        "terms": "mosque street bic"
       },
       {
         "name": "Gustoso Grill (Pasta Western Food)",
@@ -14494,6 +15231,30 @@
         "terms": "phillip street tmc mc"
       },
       {
+        "name": "Sri Mariamman Temple",
+        "kind": "worship",
+        "exit": "E",
+        "metres": 256,
+        "street": "South Bridge Road",
+        "terms": "south bridge road smt"
+      },
+      {
+        "name": "Backpacker's (Inn Chinatown 3)",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 256,
+        "street": "Upper Cross Street",
+        "terms": "upper cross street bsic"
+      },
+      {
+        "name": "5footway.inn (Ann Siang)",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 257,
+        "street": "South Bridge Road",
+        "terms": "south bridge road fias"
+      },
+      {
         "name": "Lau Pa Sat",
         "kind": "hawker",
         "exit": "C",
@@ -14502,12 +15263,11 @@
         "terms": "kopitiam telok ayer market raffles quay lps"
       },
       {
-        "name": "Backpackers Inn Chinatown",
-        "kind": "hotel",
+        "name": "Ann Siang Hill Park",
+        "kind": "park",
         "exit": "E",
         "metres": 257,
-        "street": "Mosque Street",
-        "terms": "mosque street bic"
+        "terms": "ashp"
       },
       {
         "name": "Bao Luo Wan Xiang",
@@ -14517,22 +15277,6 @@
         "terms": "blwx"
       },
       {
-        "name": "Backpacker's (Inn Chinatown 3)",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 260,
-        "street": "Upper Cross Street",
-        "terms": "upper cross street bsic"
-      },
-      {
-        "name": "Sri Mariamman Temple",
-        "kind": "worship",
-        "exit": "E",
-        "metres": 265,
-        "street": "South Bridge Road",
-        "terms": "south bridge road smt"
-      },
-      {
         "name": "Seng Keng (Local Delights)",
         "kind": "hawker",
         "exit": "C",
@@ -14540,26 +15284,11 @@
         "terms": "skld"
       },
       {
-        "name": "5footway.inn (Ann Siang)",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 268,
-        "street": "South Bridge Road",
-        "terms": "south bridge road fias"
-      },
-      {
         "name": "Fishing (Fish Soup)",
         "kind": "hawker",
         "exit": "C",
         "metres": 269,
         "terms": "ffs"
-      },
-      {
-        "name": "Ann Siang Hill Park",
-        "kind": "park",
-        "exit": "E",
-        "metres": 269,
-        "terms": "ashp"
       },
       {
         "name": "Claypot Bak Kuh Teh",
@@ -14581,6 +15310,21 @@
         "exit": "C",
         "metres": 272,
         "terms": "hjbm"
+      },
+      {
+        "name": "St Signature",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 274,
+        "terms": "ss"
+      },
+      {
+        "name": "Screening Room",
+        "kind": "theatre",
+        "exit": "E",
+        "metres": 276,
+        "street": "Ann Siang Road",
+        "terms": "ann siang road sr"
       },
       {
         "name": "Loy Kee (Yong Tau Foo)",
@@ -14625,13 +15369,6 @@
         "terms": "sg"
       },
       {
-        "name": "St Signature",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 285,
-        "terms": "ss"
-      },
-      {
         "name": "Mr Popiah (Local Delights)",
         "kind": "hawker",
         "exit": "C",
@@ -14639,19 +15376,27 @@
         "terms": "mpld"
       },
       {
-        "name": "Screening Room",
-        "kind": "theatre",
-        "exit": "E",
-        "metres": 288,
-        "street": "Ann Siang Road",
-        "terms": "ann siang road sr"
-      },
-      {
         "name": "Siang Cho Keong Temple",
         "kind": "worship",
         "exit": "A",
         "metres": 289,
         "terms": "sckt"
+      },
+      {
+        "name": "The Club",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 292,
+        "street": "Ann Siang Road",
+        "terms": "ann siang road tc"
+      },
+      {
+        "name": "lyf Chinatown Singapore",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 300,
+        "street": "Mosque Street",
+        "terms": "mosque street lcs"
       },
       {
         "name": "Ascott",
@@ -14677,33 +15422,17 @@
         "terms": "robinson road"
       },
       {
-        "name": "The Club",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 305,
-        "street": "Ann Siang Road",
-        "terms": "ann siang road tc"
-      },
-      {
-        "name": "lyf Chinatown Singapore",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 306,
-        "street": "Mosque Street",
-        "terms": "mosque street lcs"
-      },
-      {
         "name": "Mural: Samsui Lady with Cigarette",
         "kind": "attraction",
         "exit": "E",
-        "metres": 328,
+        "metres": 316,
         "terms": "mslwc"
       },
       {
         "name": "The Scarlet Hotel",
         "kind": "hotel",
         "exit": "E",
-        "metres": 332,
+        "metres": 320,
         "street": "Erskine Road",
         "terms": "erskine road tsh sh"
       },
@@ -14711,7 +15440,7 @@
         "name": "Pillows & Toast Heritage",
         "kind": "hotel",
         "exit": "E",
-        "metres": 339,
+        "metres": 335,
         "street": "Upper Cross Street",
         "terms": "upper cross street pth"
       },
@@ -14723,12 +15452,27 @@
         "terms": "national parks board rpp npb"
       },
       {
+        "name": "Smith Street",
+        "kind": "attraction",
+        "exit": "E",
+        "metres": 342,
+        "terms": "ss"
+      },
+      {
         "name": "Masjid Moulana Mohd Ali",
         "kind": "worship",
         "exit": "B",
         "metres": 344,
         "street": "Raffles Place",
         "terms": "majlis ugama islam singapura raffles place mmma muis"
+      },
+      {
+        "name": "Singapore Coin and Notes Museum",
+        "kind": "museum",
+        "exit": "E",
+        "metres": 345,
+        "street": "Pagoda Street",
+        "terms": "pagoda street scanm scnm"
       },
       {
         "name": "Amoy Street Food Centre",
@@ -14739,43 +15483,52 @@
         "terms": "maxwell road asfc"
       },
       {
-        "name": "Singapore Coin and Notes Museum",
-        "kind": "museum",
-        "exit": "E",
-        "metres": 352,
-        "street": "Pagoda Street",
-        "terms": "pagoda street scanm scnm"
-      },
-      {
         "name": "PARKROYAL COLLECTION Pickering, Singapore",
         "kind": "hotel",
         "exit": "E",
-        "metres": 352,
+        "metres": 356,
         "street": "Upper Pickering Street",
         "terms": "upper street pcps"
-      },
-      {
-        "name": "Smith Street",
-        "kind": "attraction",
-        "exit": "E",
-        "metres": 353,
-        "terms": "ss"
       },
       {
         "name": "Chinatown Heritage Centre",
         "kind": "museum",
         "exit": "E",
-        "metres": 371,
+        "metres": 363,
         "street": "Pagoda Street",
         "terms": "pagoda street chc"
+      },
+      {
+        "name": "Santa Grand Hotel (Lai Chun Yuen)",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 370,
+        "street": "Trengganu Street",
+        "terms": "trengganu street sghlcy"
+      },
+      {
+        "name": "5footway.inn (Chinatown 3)",
+        "kind": "hotel",
+        "exit": "E",
+        "metres": 371,
+        "street": "Pagoda Street",
+        "terms": "pagoda street fic"
       },
       {
         "name": "The Platinum",
         "kind": "hotel",
         "exit": "E",
-        "metres": 375,
+        "metres": 371,
         "street": "Upper Cross Street",
         "terms": "upper cross street tp"
+      },
+      {
+        "name": "新加坡佛牙寺龙华院",
+        "kind": "museum",
+        "exit": "E",
+        "metres": 375,
+        "street": "South Bridge Road",
+        "terms": "south bridge road"
       },
       {
         "name": "乐福阁",
@@ -14784,12 +15537,11 @@
         "metres": 377
       },
       {
-        "name": "5footway.inn (Chinatown 3)",
-        "kind": "hotel",
+        "name": "Family Medicine Clinic Chinatown",
+        "kind": "clinic",
         "exit": "E",
-        "metres": 378,
-        "street": "Pagoda Street",
-        "terms": "pagoda street fic"
+        "metres": 377,
+        "terms": "fmcc"
       },
       {
         "name": "Hello",
@@ -14798,49 +15550,20 @@
         "metres": 379
       },
       {
-        "name": "Family Medicine Clinic Chinatown",
-        "kind": "clinic",
-        "exit": "E",
-        "metres": 379,
-        "terms": "fmcc"
-      },
-      {
-        "name": "Santa Grand Hotel (Lai Chun Yuen)",
-        "kind": "hotel",
-        "exit": "E",
-        "metres": 380,
-        "street": "Trengganu Street",
-        "terms": "trengganu street sghlcy"
-      },
-      {
         "name": "library@chinatown",
         "kind": "library",
         "exit": "E",
-        "metres": 381,
+        "metres": 379,
         "street": "New Bridge Road",
         "terms": "new bridge road lc"
-      },
-      {
-        "name": "新加坡佛牙寺龙华院",
-        "kind": "museum",
-        "exit": "E",
-        "metres": 387,
-        "street": "South Bridge Road",
-        "terms": "south bridge road"
       },
       {
         "name": "Buddha Tooth Relic Temple",
         "kind": "worship",
         "exit": "E",
-        "metres": 399,
+        "metres": 387,
         "street": "South Bridge Road",
         "terms": "south bridge road btrt"
-      },
-      {
-        "name": "Ooagachaga",
-        "kind": "clinic",
-        "exit": "E",
-        "metres": 400
       }
     ],
     "DT19": [
@@ -21202,28 +21925,6 @@
         "terms": "paya lebar road"
       },
       {
-        "name": "True Medical Clinic",
-        "kind": "clinic",
-        "exit": "E",
-        "metres": 46,
-        "terms": "tmc"
-      },
-      {
-        "name": "Shaw Theatres",
-        "kind": "cinema",
-        "exit": "E",
-        "metres": 50,
-        "terms": "st"
-      },
-      {
-        "name": "Masjid Wak Tanjong",
-        "kind": "worship",
-        "exit": "F",
-        "metres": 59,
-        "street": "Paya Lebar Road",
-        "terms": "majlis ugama islam singapura paya lebar road mwt muis"
-      },
-      {
         "name": "Paya Lebar Square",
         "kind": "mall",
         "exit": "B",
@@ -21234,8 +21935,38 @@
       {
         "name": "Kopitiam",
         "kind": "hawker",
-        "exit": "E",
+        "exit": "F",
         "metres": 70
+      },
+      {
+        "name": "Masjid Wak Tanjong",
+        "kind": "worship",
+        "exit": "C",
+        "metres": 78,
+        "street": "Paya Lebar Road",
+        "terms": "majlis ugama islam singapura paya lebar road mwt muis"
+      },
+      {
+        "name": "Shaw Theatres",
+        "kind": "cinema",
+        "exit": "F",
+        "metres": 81,
+        "terms": "st"
+      },
+      {
+        "name": "True Medical Clinic",
+        "kind": "clinic",
+        "exit": "F",
+        "metres": 82,
+        "terms": "tmc"
+      },
+      {
+        "name": "Malaysia Chiak!",
+        "kind": "hawker",
+        "exit": "E",
+        "metres": 86,
+        "street": "Eunos Road 8",
+        "terms": "eunos road 8 mc"
       },
       {
         "name": "Madrasah Wak Tanjong Al-Islamiah",
@@ -21245,12 +21976,18 @@
         "terms": "mwtai"
       },
       {
-        "name": "Malaysia Chiak!",
-        "kind": "hawker",
-        "exit": "A",
-        "metres": 131,
-        "street": "Eunos Road 8",
-        "terms": "eunos road 8 mc"
+        "name": "GV Paya Lebar",
+        "kind": "cinema",
+        "exit": "E",
+        "metres": 103,
+        "terms": "golden village gpl"
+      },
+      {
+        "name": "Kin Teck Kong",
+        "kind": "clinic",
+        "exit": "E",
+        "metres": 135,
+        "terms": "ktk"
       },
       {
         "name": "The LLibrary",
@@ -21261,18 +21998,26 @@
         "terms": "eunos road 8 tl"
       },
       {
-        "name": "GV Paya Lebar",
-        "kind": "cinema",
-        "exit": "A",
-        "metres": 143,
-        "terms": "golden village gpl"
+        "name": "Parkway Shenton Medical Group",
+        "kind": "clinic",
+        "exit": "E",
+        "metres": 182,
+        "terms": "psmg"
       },
       {
-        "name": "Kin Teck Kong",
-        "kind": "clinic",
-        "exit": "A",
-        "metres": 185,
-        "terms": "ktk"
+        "name": "SingPost Centre",
+        "kind": "mall",
+        "exit": "E",
+        "metres": 190,
+        "terms": "sc"
+      },
+      {
+        "name": "Tanjong Katong Complex",
+        "kind": "mall",
+        "exit": "F",
+        "metres": 196,
+        "street": "Geylang Road",
+        "terms": "geylang road tkc"
       },
       {
         "name": "Four Chain View Hotel",
@@ -21283,6 +22028,13 @@
         "terms": "geylang road fcvh"
       },
       {
+        "name": "City Plaza Food Court",
+        "kind": "hawker",
+        "exit": "F",
+        "metres": 224,
+        "terms": "cpfc"
+      },
+      {
         "name": "Madrasah Al-Ma'arif Al-Islamiah",
         "kind": "school",
         "exit": "D",
@@ -21290,33 +22042,12 @@
         "terms": "mamaai"
       },
       {
-        "name": "Parkway Shenton Medical Group",
-        "kind": "clinic",
-        "exit": "A",
-        "metres": 229,
-        "terms": "psmg"
-      },
-      {
-        "name": "Tanjong Katong Complex",
+        "name": "City Plaza",
         "kind": "mall",
-        "exit": "E",
-        "metres": 231,
+        "exit": "F",
+        "metres": 237,
         "street": "Geylang Road",
-        "terms": "geylang road tkc"
-      },
-      {
-        "name": "SingPost Centre",
-        "kind": "mall",
-        "exit": "A",
-        "metres": 239,
-        "terms": "sc"
-      },
-      {
-        "name": "City Plaza Food Court",
-        "kind": "hawker",
-        "exit": "D",
-        "metres": 249,
-        "terms": "cpfc"
+        "terms": "geylang road cp"
       },
       {
         "name": "M. Lam Clinic",
@@ -21327,20 +22058,28 @@
         "terms": "geylang road mlc"
       },
       {
-        "name": "City Plaza",
-        "kind": "mall",
-        "exit": "D",
-        "metres": 253,
-        "street": "Geylang Road",
-        "terms": "geylang road cp"
-      },
-      {
         "name": "Grandlink Square",
         "kind": "mall",
         "exit": "D",
         "metres": 262,
         "street": "Guillemard Road",
         "terms": "guillemard road gs"
+      },
+      {
+        "name": "Tai Peng Canteen",
+        "kind": "hawker",
+        "exit": "E",
+        "metres": 331,
+        "street": "Eunos Road 5",
+        "terms": "eunos road 5 tpc"
+      },
+      {
+        "name": "Kinex",
+        "kind": "mall",
+        "exit": "F",
+        "metres": 337,
+        "street": "Tanjong Katong Road",
+        "terms": "uol malls tanjong katong road um"
       },
       {
         "name": "Sri Sivan Temple",
@@ -21351,6 +22090,29 @@
         "terms": "geylang east avenue 2 sst"
       },
       {
+        "name": "Chiro Time",
+        "kind": "clinic",
+        "exit": "F",
+        "metres": 341,
+        "terms": "ct"
+      },
+      {
+        "name": "Geylang United Temple",
+        "kind": "worship",
+        "exit": "E",
+        "metres": 348,
+        "street": "Eunos Road 5",
+        "terms": "eunos road 5 gut"
+      },
+      {
+        "name": "Haig Road Food Centre",
+        "kind": "hawker",
+        "exit": "F",
+        "metres": 350,
+        "street": "Haig Road",
+        "terms": "hrfc"
+      },
+      {
         "name": "Foo Hai Ch'an Monastery",
         "kind": "worship",
         "exit": "C",
@@ -21359,27 +22121,12 @@
         "terms": "geylang east avenue 2 fhcam"
       },
       {
-        "name": "Kinex",
-        "kind": "mall",
-        "exit": "D",
-        "metres": 372,
-        "street": "Tanjong Katong Road",
-        "terms": "uol malls tanjong katong road um"
-      },
-      {
-        "name": "Chiro Time",
-        "kind": "clinic",
-        "exit": "D",
-        "metres": 378,
-        "terms": "ct"
-      },
-      {
-        "name": "Tai Peng Canteen",
-        "kind": "hawker",
-        "exit": "A",
-        "metres": 380,
-        "street": "Eunos Road 5",
-        "terms": "eunos road 5 tpc"
+        "name": "Haig Road Market",
+        "kind": "market",
+        "exit": "F",
+        "metres": 375,
+        "street": "Haig Road",
+        "terms": "hrm"
       },
       {
         "name": "Maha Care Buddhist Centre",
@@ -21390,28 +22137,11 @@
         "terms": "sims avenue mcbc"
       },
       {
-        "name": "Haig Road Food Centre",
-        "kind": "hawker",
+        "name": "culinary studio",
+        "kind": "school",
         "exit": "E",
-        "metres": 395,
-        "street": "Haig Road",
-        "terms": "hrfc"
-      },
-      {
-        "name": "Geylang United Temple",
-        "kind": "worship",
-        "exit": "A",
-        "metres": 396,
-        "street": "Eunos Road 5",
-        "terms": "eunos road 5 gut"
-      },
-      {
-        "name": "Haig Road Market",
-        "kind": "market",
-        "exit": "D",
-        "metres": 422,
-        "street": "Haig Road",
-        "terms": "hrm"
+        "metres": 418,
+        "terms": "cs"
       },
       {
         "name": "Aqueen Hotel (Paya Lebar)",
@@ -21422,18 +22152,27 @@
         "terms": "jalan afifi ahpl"
       },
       {
-        "name": "culinary studio",
-        "kind": "school",
-        "exit": "E",
-        "metres": 434,
-        "terms": "cs"
-      },
-      {
         "name": "Lorong 40 Geylang Playground",
         "kind": "park",
         "exit": "D",
         "metres": 441,
         "terms": "lgp"
+      },
+      {
+        "name": "South East CDC",
+        "kind": "government",
+        "exit": "E",
+        "metres": 456,
+        "street": "Engku Aman Turn",
+        "terms": "engku aman turn sec"
+      },
+      {
+        "name": "Geylang Serai Community Club",
+        "kind": "communityClub",
+        "exit": "E",
+        "metres": 457,
+        "street": "Engku Aman Turn",
+        "terms": "engku aman turn gscc"
       },
       {
         "name": "Tibetan Buddhist Centre",
@@ -21444,34 +22183,26 @@
         "terms": "geylang road tbc"
       },
       {
-        "name": "South East CDC",
-        "kind": "government",
-        "exit": "E",
-        "metres": 474,
-        "street": "Engku Aman Turn",
-        "terms": "engku aman turn sec"
-      },
-      {
-        "name": "Geylang Serai Community Club",
-        "kind": "communityClub",
-        "exit": "E",
-        "metres": 477,
-        "street": "Engku Aman Turn",
-        "terms": "engku aman turn gscc"
-      },
-      {
         "name": "PPIS Family Service Centre (East)",
         "kind": "communityClub",
         "exit": "E",
-        "metres": 490,
+        "metres": 472,
         "terms": "pfsce"
       },
       {
         "name": "Geylang Serai Heritage Gallery",
         "kind": "museum",
         "exit": "E",
-        "metres": 498,
+        "metres": 476,
         "terms": "gshg"
+      },
+      {
+        "name": "Church of Our Lady Queen of Peace",
+        "kind": "worship",
+        "exit": "F",
+        "metres": 515,
+        "street": "Sandy Lane",
+        "terms": "sandy lane coolqop colqp"
       },
       {
         "name": "Geylang Polyclinic",
@@ -21480,14 +22211,6 @@
         "metres": 515,
         "street": "Geylang East Central",
         "terms": "singhealth east central gp"
-      },
-      {
-        "name": "Church of Our Lady Queen of Peace",
-        "kind": "worship",
-        "exit": "D",
-        "metres": 518,
-        "street": "Sandy Lane",
-        "terms": "sandy lane coolqop colqp"
       },
       {
         "name": "Geylang East Swimming Complex",
@@ -33812,6 +34535,124 @@
         "metres": 611,
         "street": "Punggol Road",
         "terms": "road ptc"
+      }
+    ],
+    "NE18": [
+      {
+        "name": "Punggol Heritage Trail Park",
+        "kind": "park",
+        "exit": "1",
+        "metres": 69,
+        "terms": "phtp"
+      },
+      {
+        "name": "GovTech (Punggol Digital District)",
+        "kind": "government",
+        "exit": "1",
+        "metres": 87,
+        "street": "Punggol Way",
+        "terms": "way gpdd"
+      },
+      {
+        "name": "Campus Heart",
+        "kind": "park",
+        "exit": "1",
+        "metres": 150,
+        "terms": "ch"
+      },
+      {
+        "name": "Punggol Coast Hawker Centre",
+        "kind": "hawker",
+        "exit": "1",
+        "metres": 170,
+        "terms": "pchc"
+      },
+      {
+        "name": "V Medical Aesthetics & Laser Clinic",
+        "kind": "clinic",
+        "exit": "2",
+        "metres": 184,
+        "terms": "vmalc"
+      },
+      {
+        "name": "Slim Doc",
+        "kind": "clinic",
+        "exit": "2",
+        "metres": 205,
+        "terms": "sd"
+      },
+      {
+        "name": "Wholesome",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 260
+      },
+      {
+        "name": "Maxim Tam Chiak kopitiam",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 281,
+        "terms": "mtck"
+      },
+      {
+        "name": "Singapore Institute of Technology",
+        "kind": "university",
+        "exit": "2",
+        "metres": 311,
+        "terms": "sit siot"
+      },
+      {
+        "name": "Foodgle Hub",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 428,
+        "terms": "fh"
+      },
+      {
+        "name": "River of Life Community Church",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 468,
+        "street": "Ponggol Twenty-Fourth Avenue",
+        "terms": "ponggol twenty fourth avenue rolcc rlcc"
+      },
+      {
+        "name": "St. Francis Xavier Major Seminary",
+        "kind": "school",
+        "exit": "1",
+        "metres": 501,
+        "street": "Ponggol Seventeenth Avenue",
+        "terms": "ponggol seventeenth avenue sfxms"
+      },
+      {
+        "name": "Artary Academy of Children's Art",
+        "kind": "school",
+        "exit": "1",
+        "metres": 642,
+        "terms": "aaocsa aacsa"
+      },
+      {
+        "name": "Northshore Primary School",
+        "kind": "school",
+        "exit": "1",
+        "metres": 654,
+        "street": "Northshore Drive",
+        "terms": "moe drive nps"
+      },
+      {
+        "name": "Punggol Point Park",
+        "kind": "park",
+        "exit": "2",
+        "metres": 657,
+        "terms": "ppp"
+      },
+      {
+        "name": "Kimly Coffeeshop",
+        "kind": "hawker",
+        "exit": "1",
+        "metres": 679,
+        "street": "Northshore Drive",
+        "terms": "group northshore drive kc kg"
       }
     ],
     "NS1": [

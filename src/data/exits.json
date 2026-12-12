@@ -3,36 +3,29 @@
     "dataset": "LTA MRT Station Exit",
     "url": "https://data.gov.sg/datasets/d_b39d3a0871985372d7e1637193335da5/view",
     "licence": "Singapore Open Data Licence",
-    "importedAt": "2026-09-24",
+    "importedAt": "2026-12-12",
     "featureCount": 613,
-    "supplement": [
+    "supplement": [],
+    "supersededByLta": [
       {
         "station": "Paya Lebar",
         "kind": "MRT",
-        "code": "E",
-        "source": "osm+survey",
-        "evidence": "OSM node 13122104274 (railway=subway_entrance, ref=E, v1 2025-09-06), corroborated by field survey 2026-09-15 naming Exit E from the EW8 platform."
+        "code": "E"
       },
       {
         "station": "Paya Lebar",
         "kind": "MRT",
-        "code": "F",
-        "source": "osm+survey",
-        "evidence": "OSM node 3986226733 (railway=subway_entrance, ref=F, v4 2025-09-06), whose mapper noted 'no official letter i think'. The field survey of 2026-09-15 read it as F from the platform, which is the signage evidence that note was missing."
+        "code": "F"
       },
       {
         "station": "Telok Ayer",
         "kind": "MRT",
-        "code": "D",
-        "source": "osm+survey",
-        "evidence": "OSM node 12629717594 (railway=subway_entrance, ref=D, wheelchair=yes, v1 2025-03-02), corroborated by field survey 2026-09-24 naming Exits D and E from the DT18 platform."
+        "code": "D"
       },
       {
         "station": "Telok Ayer",
         "kind": "MRT",
-        "code": "E",
-        "source": "osm+survey",
-        "evidence": "OSM node 13569227098 (railway=subway_entrance, ref=E, 'to ICON Link @ Club Street', v1 2026-02-16) and Wikipedia's Telok Ayer article, which dates that link to February 2026; corroborated by field survey 2026-09-24 naming Exit E from the DT18 platform."
+        "code": "E"
       }
     ]
   },
@@ -763,39 +756,7 @@
       ]
     },
     {
-      "station": "Cashew",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "A",
-          "lng": 103.7642345,
-          "lat": 1.3698333
-        }
-      ]
-    },
-    {
-      "station": "Cc30",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "1",
-          "lng": 103.8295953,
-          "lat": 1.2696653
-        },
-        {
-          "code": "2",
-          "lng": 103.8296248,
-          "lat": 1.2705455
-        },
-        {
-          "code": "3",
-          "lng": 103.8311098,
-          "lat": 1.2709494
-        }
-      ]
-    },
-    {
-      "station": "Cc31",
+      "station": "Cantonment",
       "kind": "MRT",
       "exits": [
         {
@@ -821,34 +782,13 @@
       ]
     },
     {
-      "station": "Cc32",
+      "station": "Cashew",
       "kind": "MRT",
       "exits": [
         {
-          "code": "1",
-          "lng": 103.8455753,
-          "lat": 1.2730338
-        },
-        {
-          "code": "2",
-          "lng": 103.8468612,
-          "lat": 1.2734354
-        }
-      ]
-    },
-    {
-      "station": "Cc9",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "E",
-          "lng": 103.8932344,
-          "lat": 1.3182875
-        },
-        {
-          "code": "F",
-          "lng": 103.8926094,
-          "lat": 1.3167375
+          "code": "A",
+          "lng": 103.7642345,
+          "lat": 1.3698333
         }
       ]
     },
@@ -1277,38 +1217,6 @@
           "code": "F",
           "lng": 103.8524277,
           "lat": 1.2797962
-        }
-      ]
-    },
-    {
-      "station": "Dt18",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "D",
-          "lng": 103.8481,
-          "lat": 1.2826
-        },
-        {
-          "code": "E",
-          "lng": 103.8475,
-          "lat": 1.2827
-        }
-      ]
-    },
-    {
-      "station": "Dt4",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "1",
-          "lng": 103.7686955,
-          "lat": 1.3550633
-        },
-        {
-          "code": "2",
-          "lng": 103.7686517,
-          "lat": 1.3548287
         }
       ]
     },
@@ -1767,6 +1675,22 @@
       ]
     },
     {
+      "station": "Hume",
+      "kind": "MRT",
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.7686955,
+          "lat": 1.3550633
+        },
+        {
+          "code": "2",
+          "lng": 103.7686517,
+          "lat": 1.3548287
+        }
+      ]
+    },
+    {
       "station": "Jalan Besar",
       "kind": "MRT",
       "exits": [
@@ -1965,6 +1889,27 @@
           "code": "D",
           "lng": 103.7845347,
           "lat": 1.2932188
+        }
+      ]
+    },
+    {
+      "station": "Keppel",
+      "kind": "MRT",
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.8295953,
+          "lat": 1.2696653
+        },
+        {
+          "code": "2",
+          "lng": 103.8296248,
+          "lat": 1.2705455
+        },
+        {
+          "code": "3",
+          "lng": 103.8311098,
+          "lat": 1.2709494
         }
       ]
     },
@@ -2565,22 +2510,6 @@
       ]
     },
     {
-      "station": "Ne18",
-      "kind": "MRT",
-      "exits": [
-        {
-          "code": "1",
-          "lng": 103.9095329,
-          "lat": 1.4148361
-        },
-        {
-          "code": "2",
-          "lng": 103.9106813,
-          "lat": 1.4150889
-        }
-      ]
-    },
-    {
       "station": "Newton",
       "kind": "MRT",
       "exits": [
@@ -2877,15 +2806,13 @@
         },
         {
           "code": "E",
-          "lng": 103.8928784,
-          "lat": 1.3178497,
-          "source": "osm+survey"
+          "lng": 103.8932344,
+          "lat": 1.3182875
         },
         {
           "code": "F",
-          "lng": 103.8922981,
-          "lat": 1.3178521,
-          "source": "osm+survey"
+          "lng": 103.8926094,
+          "lat": 1.3167375
         }
       ]
     },
@@ -2960,6 +2887,22 @@
       ]
     },
     {
+      "station": "Prince Edward Road",
+      "kind": "MRT",
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.8455753,
+          "lat": 1.2730338
+        },
+        {
+          "code": "2",
+          "lng": 103.8468612,
+          "lat": 1.2734354
+        }
+      ]
+    },
+    {
       "station": "Promenade",
       "kind": "MRT",
       "exits": [
@@ -3009,6 +2952,22 @@
           "code": "B",
           "lng": 103.9025982,
           "lat": 1.4051862
+        }
+      ]
+    },
+    {
+      "station": "Punggol Coast",
+      "kind": "MRT",
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9095329,
+          "lat": 1.4148361
+        },
+        {
+          "code": "2",
+          "lng": 103.9106813,
+          "lat": 1.4150889
         }
       ]
     },
@@ -3856,15 +3815,13 @@
         },
         {
           "code": "D",
-          "lng": 103.8482623,
-          "lat": 1.2827647,
-          "source": "osm+survey"
+          "lng": 103.8481,
+          "lat": 1.2826
         },
         {
           "code": "E",
-          "lng": 103.8475842,
-          "lat": 1.2827746,
-          "source": "osm+survey"
+          "lng": 103.8475,
+          "lat": 1.2827
         }
       ]
     },
