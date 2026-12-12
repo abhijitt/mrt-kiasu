@@ -11,18 +11,5 @@
     "citedOn": "The date the text above was read from the live feed."
   },
   "_notes": "The SKLRT closure is recorded as effect \"closed\" and is surfaced to the reader, but routing still plans through the inner loop. Removing those edges is a routing change and is deliberately not bundled here.",
-  "adjustments": [
-    {
-      "id": "sklrt-inner-loop-2026",
-      "lines": [
-        "SKLRT"
-      ],
-      "activeFrom": "2026-04-19",
-      "activeTo": "2026-10-18",
-      "effect": "closed",
-      "source": "lta-alert",
-      "sourceNote": "05:00-SK-Planned Service Adjustment. From 19 Apr to 18 Oct 2026, the Sengkang West LRT Inner Loop (i.e. direction of STC Sengkang towards SW1 Cheng Lim) will be closed. Commuters can continue to use the Sengkang West LRT Outer Loop (i.e. direction of STC Sengkang towards SW8 Renjong), peak-hours shuttle bus services, or regular bus services.",
-      "citedOn": "2026-08-26"
-    }
-  ]
+  "adjustments": []
 }

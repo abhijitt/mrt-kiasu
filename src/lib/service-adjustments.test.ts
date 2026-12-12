@@ -44,6 +44,26 @@ const FIXTURE = [
   },
 ] as unknown as ServiceAdjustment[];
 
+/**
+ * A closure, kept here rather than read from the data file: the real one, the
+ * Sengkang West Inner Loop from 19 April to 18 October 2026, has ended and
+ * been removed, and a test that leaned on live data that is meant to expire
+ * broke the day it was tidied away.
+ */
+const CLOSURE = [
+  {
+    id: "fixture-sklrt-inner-loop",
+    lines: ["SKLRT"],
+    activeFrom: "2026-04-19",
+    activeTo: "2026-10-18",
+    effect: "closed",
+    source: "lta-alert",
+    sourceNote:
+      "05:00-SK-Planned Service Adjustment. From 19 Apr to 18 Oct 2026, the Sengkang West LRT Inner Loop (i.e. direction of STC Sengkang towards SW1 Cheng Lim) will be closed.",
+    citedOn: "2026-08-26",
+  },
+] as unknown as ServiceAdjustment[];
+
 describe("in-force window", () => {
   it("includes both ends of the range", () => {
     expect(adjustmentsFor("DTL", at("2026-07-10"), FIXTURE)).toHaveLength(1); // activeFrom
@@ -91,15 +111,15 @@ describe("applyAdjustment replaces only what the alert states", () => {
 
   it("does not touch the same Friday outside the window", () => {
     // 2026-09-11 is a Friday, but the adjustment ended on 5 Sep.
-    const out = applyAdjustment(dtl, "DTL", at("2026-09-11"));
+    const out = applyAdjustment(dtl, "DTL", at("2026-09-11"), FIXTURE);
     expect(out.last).toBe("00:35");
   });
 
   it("never applies a closure as a schedule change", () => {
     const lrt: TrainTime = { towards: "Renjong", first: "05:13", last: "00:23" };
-    const out = applyAdjustment(lrt, "SKLRT", at("2026-08-26"));
+    const out = applyAdjustment(lrt, "SKLRT", at("2026-08-26"), CLOSURE);
     expect(out).toEqual(lrt);
-    expect(closuresFor("SKLRT", at("2026-08-26"))).toHaveLength(1);
+    expect(closuresFor("SKLRT", at("2026-08-26"), CLOSURE)).toHaveLength(1);
   });
 });
 
