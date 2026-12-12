@@ -396,7 +396,16 @@ async function loadStations() {
  */
 async function loadBands() {
   const raw = JSON.parse(await readFile(join(root, "src", "data", "fare-bands.json"), "utf8"));
-  const bands = raw.bands.adult;
+  // Whichever table is in force today, because that is the one LTA's
+  // calculator is charging. After a fare change the main table is out of
+  // date until someone promotes the upcoming one, and checking against it
+  // would flag every pair on the network.
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Singapore" });
+  const inForce = [{ effective: raw._source.effective, bands: raw.bands }, ...(raw.upcoming ?? [])]
+    .filter((t) => t.effective <= today)
+    .sort((a, b) => a.effective.localeCompare(b.effective))
+    .at(-1);
+  const bands = inForce.bands.adult;
   // The PTC's eight fare exceptions are part of what LTA charges, so the
   // self-check prices them in. Otherwise they would be flagged on every run,
   // and a genuinely new disagreement would sit unnoticed among eight known

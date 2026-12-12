@@ -26,6 +26,7 @@ import distanceData from "@/data/fare-distances.json";
 import bandData from "@/data/fare-bands.json";
 import exceptionData from "@/data/fare-exceptions.json";
 import { STATIONS } from "./stations";
+import { sgIsoDate } from "./sg-time";
 import {
   bandFromBands,
   priceFromBands,
@@ -51,10 +52,35 @@ export {
   bandFromBands,
 } from "./fare-types";
 
-/** When the loaded fare table took effect. Shown as provenance, not decoration. */
-export const FARE_TABLE_EFFECTIVE = bandData._source.effective;
+/**
+ * Every fare table we hold, oldest first: the one in force, and any the PTC
+ * has announced but not yet started.
+ *
+ * Fares change on a date, and the page has to be right on both sides of it.
+ * Holding the next table ahead of time, rather than swapping files on the
+ * day, means the switch happens at Singapore midnight whether or not anyone
+ * is awake to deploy it.
+ */
+const TABLES: { effective: string; bands: Record<FareType, Band[]> }[] = [
+  { effective: bandData._source.effective, bands: bandData.bands as Record<FareType, Band[]> },
+  ...((bandData as { upcoming?: { effective: string; bands: unknown }[] }).upcoming ?? []).map(
+    (t) => ({ effective: t.effective, bands: t.bands as Record<FareType, Band[]> }),
+  ),
+].sort((a, b) => a.effective.localeCompare(b.effective));
 
-const BANDS = bandData.bands as Record<FareType, Band[]>;
+/** The table in force on a Singapore calendar date. */
+function tableOn(date: Date) {
+  const today = sgIsoDate(date);
+  let inForce = TABLES[0];
+  for (const t of TABLES) if (t.effective <= today) inForce = t;
+  return inForce;
+}
+
+/** When the fare table in force now took effect. Shown as provenance, not decoration. */
+export function fareTableEffective(on: Date = new Date()): string {
+  return tableOn(on).effective;
+}
+
 const PAIRS = distanceData.pairs as Record<string, number>;
 
 /**
@@ -132,8 +158,12 @@ export function distanceBetween(fromCode: string, toCode: string): number | null
  * ends. That is what "up to" means, and it is what LTA's own calculator does:
  * the import prices every pair as it arrives and reports any disagreement.
  */
-export function fareForDistance(units: number, type: FareType = DEFAULT_FARE_TYPE): number {
-  return priceFromBands(units, BANDS[type]);
+export function fareForDistance(
+  units: number,
+  type: FareType = DEFAULT_FARE_TYPE,
+  on: Date = new Date(),
+): number {
+  return priceFromBands(units, tableOn(on).bands[type]);
 }
 
 /**
@@ -142,20 +172,21 @@ export function fareForDistance(units: number, type: FareType = DEFAULT_FARE_TYP
  * All five rather than one, because the type is a browser setting and this
  * runs on the server. The caller picks; nobody ships a table to do it.
  */
-export function fareBetween(fromCode: string, toCode: string): Fare | null {
+export function fareBetween(fromCode: string, toCode: string, on: Date = new Date()): Fare | null {
   const units = distanceBetween(fromCode, toCode);
   if (units === null) return null;
 
+  const table = tableOn(on);
   const exceptions = exceptionFor(fromCode, toCode);
   const byType = {} as Record<FareType, FarePrice>;
   for (const type of FARE_TYPES) {
-    const [fromKm, toKm, cents] = bandFromBands(units, BANDS[type]);
+    const [fromKm, toKm, cents] = bandFromBands(units, table.bands[type]);
     const off = exceptions?.[type];
     byType[type] = off
       ? { cents: cents + off, band: { fromKm, toKm }, exception: off }
       : { cents, band: { fromKm, toKm } };
   }
-  return { units, effective: FARE_TABLE_EFFECTIVE, byType };
+  return { units, effective: table.effective, byType };
 }
 
 /**

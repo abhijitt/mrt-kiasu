@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import {
   distanceBetween,
   fareBetween,
@@ -10,6 +10,18 @@ import {
 import { stationOf } from "./fare";
 import { STATIONS } from "./stations";
 import distances from "@/data/fare-distances.json";
+
+// The expectations in this file were written against the PTC table effective
+// 27 December 2025. Fares change by date, so without a fixed clock they would
+// all start failing on 26 December 2026 with nothing wrong. The tests of the
+// change itself pass their own dates and are unaffected.
+beforeAll(() => {
+  vi.useFakeTimers({ toFake: ["Date"] });
+  vi.setSystemTime(new Date("2026-09-25T12:00:00+08:00"));
+});
+afterAll(() => {
+  vi.useRealTimers();
+});
 
 /**
  * Fares are the one figure on the page that a commuter can check against the
@@ -169,20 +181,26 @@ describe("formatting", () => {
  * Toa Payoh through: 2.1 km, up-to-3.2 km band, $1.28 adult, less 4 cents.
  */
 describe("fare exceptions", () => {
+  // Pinned to a day under the table the PTC's reply and LTA's calculator were
+  // read against. Unpinned, these priced against whatever table is in force
+  // on the day the tests run, and would have failed on 26 December 2026 with
+  // nothing wrong.
+  const UNDER_2025_TABLE = new Date("2026-09-25T12:00:00+08:00");
+
   it("charges Bishan to Toa Payoh what the PTC says it costs", () => {
-    const fare = fareBetween("NS17", "NS19")!;
+    const fare = fareBetween("NS17", "NS19", UNDER_2025_TABLE)!;
     expect(fare.byType.adult.cents).toBe(124);
     expect(fare.byType.adult.exception).toBe(-4);
   });
 
   it("finds the exception whichever code names the station, either way round", () => {
     for (const [a, b] of [["CC15", "NS19"], ["NS19", "NS17"], ["NS19", "CC15"]]) {
-      expect(fareBetween(a, b)!.byType.adult.cents, `${a}-${b}`).toBe(124);
+      expect(fareBetween(a, b, UNDER_2025_TABLE)!.byType.adult.cents, `${a}-${b}`).toBe(124);
     }
   });
 
   it("discounts Workfare too, and leaves the other concessions on their band", () => {
-    const fare = fareBetween("NS17", "NS19")!;
+    const fare = fareBetween("NS17", "NS19", UNDER_2025_TABLE)!;
     expect(fare.byType.workfare.exception).toBe(-4);
     for (const type of ["student", "senior", "disabilities"] as const) {
       expect(fare.byType[type].exception, type).toBeUndefined();
@@ -190,9 +208,9 @@ describe("fare exceptions", () => {
   });
 
   it("keeps the working honest: band price plus the exception is the price", () => {
-    const fare = fareBetween("EW19", "NS22")!;
+    const fare = fareBetween("EW19", "NS22", UNDER_2025_TABLE)!;
     const p = fare.byType.adult;
-    expect(p.cents - p.exception!).toBe(fareForDistance(fare.units, "adult"));
+    expect(p.cents - p.exception!).toBe(fareForDistance(fare.units, "adult", UNDER_2025_TABLE));
     expect(p.exception).toBe(-6);
   });
 
@@ -200,12 +218,48 @@ describe("fare exceptions", () => {
     // Recorded by the import from LTA's own fares. Each must now come out right.
     for (const m of distances._fareMismatches ?? []) {
       const [a, b] = m.pair.split("|");
-      expect(fareBetween(a, b)!.byType.adult.cents, m.pair).toBe(m.theirs);
+      expect(fareBetween(a, b, UNDER_2025_TABLE)!.byType.adult.cents, m.pair).toBe(m.theirs);
     }
   });
 
   it("touches no other pair", () => {
     // Bishan to Novena shares a station with an exception and has none.
-    expect(fareBetween("NS17", "NS20")!.byType.adult.exception).toBeUndefined();
+    expect(fareBetween("NS17", "NS20", UNDER_2025_TABLE)!.byType.adult.exception).toBeUndefined();
+  });
+});
+
+/**
+ * The PTC's Fare Review Exercise 2026: new train fares from 26 December 2026,
+ * Annex B. The table is held ahead of time and switches at Singapore midnight.
+ */
+describe("the 26 December 2026 fare change", () => {
+  const lastOld = new Date("2026-12-25T15:59:59Z"); // 23:59:59 on the 25th in Singapore
+  const firstNew = new Date("2026-12-25T16:00:00Z"); // midnight on the 26th in Singapore
+
+  it("switches at Singapore midnight, not the server's", () => {
+    expect(fareForDistance(200, "adult", lastOld)).toBe(128);
+    expect(fareForDistance(200, "adult", firstNew)).toBe(140);
+  });
+
+  it("raises adult fares by 12 cents up to 3.2 km and 13 beyond", () => {
+    for (const units of [100, 320, 330, 1000, 2500, 4500]) {
+      const before = fareForDistance(units, "adult", lastOld);
+      const after = fareForDistance(units, "adult", firstNew);
+      expect(after - before, `${units / 100} km`).toBe(units <= 320 ? 12 : 13);
+    }
+  });
+
+  it("raises student, senior and disabilities fares by 5 cents, and leaves Workfare alone", () => {
+    for (const units of [200, 800, 3000]) {
+      for (const type of ["student", "senior", "disabilities"] as const) {
+        expect(fareForDistance(units, type, firstNew) - fareForDistance(units, type, lastOld)).toBe(5);
+      }
+      expect(fareForDistance(units, "workfare", firstNew)).toBe(fareForDistance(units, "workfare", lastOld));
+    }
+  });
+
+  it("names the table it priced from", () => {
+    expect(fareBetween("NS17", "NS20", lastOld)!.effective).toBe("2025-12-27");
+    expect(fareBetween("NS17", "NS20", firstNew)!.effective).toBe("2026-12-26");
   });
 });

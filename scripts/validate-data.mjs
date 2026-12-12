@@ -548,26 +548,49 @@ async function main() {
     }
   }
 
-  for (const [type, bands] of Object.entries(fareBands.bands ?? {})) {
-    if (!Array.isArray(bands) || bands.length === 0) {
-      errors.push(`fare-bands: ${type} has no bands`);
-      continue;
-    }
-    if (bands[0][0] !== 0) errors.push(`fare-bands: ${type} does not start at 0 km`);
-    if (bands[bands.length - 1][1] !== null) {
-      errors.push(`fare-bands: ${type} has no open-ended top band, so a long journey has no price`);
-    }
-    let previousFare = -1;
-    for (const [from, to, cents] of bands) {
-      if (!Number.isInteger(cents) || cents <= 0) {
-        errors.push(`fare-bands: ${type} band ${from}-${to} has fare ${cents}`);
+  // The table in force, and any the PTC has announced for a later date. Each
+  // is checked the same way: a table that only starts next week is still the
+  // one the app will quote from next week.
+  const checkBands = (table, label) => {
+    for (const [type, bands] of Object.entries(table ?? {})) {
+      if (!Array.isArray(bands) || bands.length === 0) {
+        errors.push(`fare-bands${label}: ${type} has no bands`);
+        continue;
       }
-      // A longer journey must never cost less, or the app would price a
-      // detour cheaper than the direct trip.
-      if (cents < previousFare) {
-        errors.push(`fare-bands: ${type} fare falls from ${previousFare} to ${cents} at ${from} km`);
+      if (bands[0][0] !== 0) errors.push(`fare-bands${label}: ${type} does not start at 0 km`);
+      if (bands[bands.length - 1][1] !== null) {
+        errors.push(`fare-bands${label}: ${type} has no open-ended top band, so a long journey has no price`);
       }
-      previousFare = cents;
+      let previousFare = -1;
+      for (const [from, to, cents] of bands) {
+        if (!Number.isInteger(cents) || cents <= 0) {
+          errors.push(`fare-bands${label}: ${type} band ${from}-${to} has fare ${cents}`);
+        }
+        // A longer journey must never cost less, or the app would price a
+        // detour cheaper than the direct trip.
+        if (cents < previousFare) {
+          errors.push(`fare-bands${label}: ${type} fare falls from ${previousFare} to ${cents} at ${from} km`);
+        }
+        previousFare = cents;
+      }
+    }
+  };
+  checkBands(fareBands.bands, "");
+  const sgToday = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Singapore" });
+  for (const next of fareBands.upcoming ?? []) {
+    const label = ` (from ${next.effective})`;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(next.effective ?? "")) errors.push(`fare-bands: an upcoming table has no effective date`);
+    if (!(next.effective > fareBands._source.effective)) {
+      errors.push(`fare-bands${label}: must take effect after the current table's ${fareBands._source.effective}`);
+    }
+    if (!next.source) errors.push(`fare-bands${label}: missing source`);
+    const types = (o) => Object.keys(o ?? {}).sort().join(",");
+    if (types(next.bands) !== types(fareBands.bands)) {
+      errors.push(`fare-bands${label}: covers ${types(next.bands)}, not ${types(fareBands.bands)}`);
+    }
+    checkBands(next.bands, label);
+    if (next.effective <= sgToday) {
+      warnings.push(`fare-bands${label}: now in force — make it the main table and drop it from "upcoming"`);
     }
   }
 
@@ -604,6 +627,20 @@ async function main() {
       `fare-distances: ${m.pair} costs ${m.theirs} at LTA against ${adultBand(m.units)} from the band ` +
         `table, and no fare exception explains it — re-check before trusting the band table`,
     );
+  }
+
+  // A timetable is only good for the dates LTA published it for. Warn while
+  // there is still time to re-import, not after the times have gone wrong.
+  const trainTimes = await read("src/data/train-times.json");
+  const until = trainTimes._source?.feedValidUntil;
+  if (until) {
+    const sgNow = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Singapore" });
+    const daysLeft = Math.round((Date.parse(until) - Date.parse(sgNow)) / 86_400_000);
+    if (daysLeft < 0) {
+      warnings.push(`train-times: LTA's feed ran until ${until} and has expired — run npm run import:train-times`);
+    } else if (daysLeft <= 14) {
+      warnings.push(`train-times: LTA's feed runs until ${until}, ${daysLeft} day(s) away — re-import once the next one is out`);
+    }
   }
 
   for (const w of warnings) console.warn(`  warn  ${w}`);
