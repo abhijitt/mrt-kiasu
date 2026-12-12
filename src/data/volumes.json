@@ -3,2178 +3,2178 @@
     "dataset": "Passenger Volume by Train Stations",
     "agency": "Land Transport Authority",
     "endpoint": "https://datamall2.mytransport.sg/ltaodataservice/PV/Train",
-    "month": "2026-08",
-    "retrieved": "2026-09-23",
-    "derivation": "LTA publishes monthly totals per station, by day type and hour. Summed over the hours, then divided by the number of days of that type in 2026-08 — 20 weekdays and 11 weekends/holidays, with MOM's gazetted holidays counted as the latter, which is how LTA groups them. An interchange is published once under a joined code such as EW8/CC9, since a tap happens at a station rather than a platform; every code naming that station carries the same figure.",
+    "month": "2026-11",
+    "retrieved": "2026-12-12",
+    "derivation": "LTA publishes monthly totals per station, by day type and hour. Summed over the hours, then divided by the number of days of that type in 2026-11 — 20 weekdays and 10 weekends/holidays, with MOM's gazetted holidays counted as the latter, which is how LTA groups them. An interchange is published once under a joined code such as EW8/CC9, since a tap happens at a station rather than a platform; every code naming that station carries the same figure.",
     "caveat": "Taps, not people: a return trip is two taps at two stations. The freshest month LTA has published, so it lags by several weeks.",
     "holidaysInMonth": [
-      "2026-08-09 National Day",
-      "2026-08-10 National Day (Observed)"
+      "2026-11-08 Deepavali",
+      "2026-11-09 Deepavali (Observed)"
     ]
   },
   "days": {
     "weekday": 20,
-    "weekend": 11
+    "weekend": 10
   },
   "stations": {
     "BP1": {
       "weekday": {
-        "in": 39665,
-        "out": 43529
+        "in": 37205,
+        "out": 40803
       },
       "weekend": {
-        "in": 30306,
-        "out": 33047
+        "in": 28383,
+        "out": 31148
       }
     },
     "BP2": {
       "weekday": {
-        "in": 3387,
-        "out": 2618
+        "in": 3138,
+        "out": 2427
       },
       "weekend": {
-        "in": 2270,
-        "out": 1886
+        "in": 2175,
+        "out": 1788
       }
     },
     "BP3": {
       "weekday": {
-        "in": 4776,
-        "out": 4012
+        "in": 4452,
+        "out": 3654
       },
       "weekend": {
-        "in": 3278,
-        "out": 2869
+        "in": 3099,
+        "out": 2691
       }
     },
     "BP4": {
       "weekday": {
-        "in": 4799,
-        "out": 4744
+        "in": 4139,
+        "out": 4145
       },
       "weekend": {
-        "in": 1365,
-        "out": 1289
+        "in": 1276,
+        "out": 1198
       }
     },
     "BP5": {
       "weekday": {
-        "in": 2194,
-        "out": 1934
+        "in": 2106,
+        "out": 1804
       },
       "weekend": {
-        "in": 1644,
-        "out": 1545
+        "in": 1619,
+        "out": 1434
       }
     },
     "BP6": {
       "weekday": {
-        "in": 42470,
-        "out": 44109
+        "in": 41369,
+        "out": 42779
       },
       "weekend": {
-        "in": 29412,
-        "out": 31222
+        "in": 30587,
+        "out": 31330
       }
     },
     "BP7": {
       "weekday": {
-        "in": 1243,
-        "out": 1183
+        "in": 1151,
+        "out": 1070
       },
       "weekend": {
-        "in": 835,
-        "out": 856
+        "in": 805,
+        "out": 830
       }
     },
     "BP8": {
       "weekday": {
-        "in": 2149,
-        "out": 2159
+        "in": 2020,
+        "out": 2084
       },
       "weekend": {
-        "in": 1497,
-        "out": 1485
+        "in": 1438,
+        "out": 1422
       }
     },
     "BP9": {
       "weekday": {
-        "in": 2319,
-        "out": 2331
+        "in": 2193,
+        "out": 2225
       },
       "weekend": {
-        "in": 2037,
-        "out": 1999
+        "in": 1928,
+        "out": 1911
       }
     },
     "BP10": {
       "weekday": {
-        "in": 3439,
-        "out": 3406
+        "in": 3273,
+        "out": 3223
       },
       "weekend": {
-        "in": 2502,
-        "out": 2568
+        "in": 2408,
+        "out": 2449
       }
     },
     "BP11": {
       "weekday": {
-        "in": 4149,
-        "out": 3379
+        "in": 3923,
+        "out": 3199
       },
       "weekend": {
-        "in": 2910,
-        "out": 2511
+        "in": 2732,
+        "out": 2376
       }
     },
     "BP12": {
       "weekday": {
-        "in": 3645,
-        "out": 2908
+        "in": 3092,
+        "out": 2350
       },
       "weekend": {
         "in": 2137,
-        "out": 1719
+        "out": 1706
       }
     },
     "BP13": {
       "weekday": {
-        "in": 1373,
-        "out": 1148
+        "in": 1334,
+        "out": 1097
       },
       "weekend": {
-        "in": 1044,
-        "out": 876
+        "in": 997,
+        "out": 833
       }
     },
     "CC1": {
       "weekday": {
-        "in": 33966,
-        "out": 31291
+        "in": 31516,
+        "out": 29122
       },
       "weekend": {
-        "in": 32736,
-        "out": 31024
+        "in": 29596,
+        "out": 27891
       }
     },
     "CC2": {
       "weekday": {
-        "in": 5109,
-        "out": 5514
+        "in": 5226,
+        "out": 5612
       },
       "weekend": {
-        "in": 3876,
-        "out": 3884
+        "in": 3305,
+        "out": 3525
       }
     },
     "CC3": {
       "weekday": {
-        "in": 7364,
-        "out": 7117
+        "in": 7761,
+        "out": 7383
       },
       "weekend": {
-        "in": 9742,
-        "out": 8761
+        "in": 9292,
+        "out": 8644
       }
     },
     "CC4": {
       "weekday": {
-        "in": 22493,
-        "out": 23128
+        "in": 22134,
+        "out": 22829
       },
       "weekend": {
-        "in": 19870,
-        "out": 20450
+        "in": 18641,
+        "out": 19692
       }
     },
     "CC5": {
       "weekday": {
-        "in": 5173,
-        "out": 5350
+        "in": 4891,
+        "out": 5005
       },
       "weekend": {
-        "in": 6087,
-        "out": 6713
+        "in": 4079,
+        "out": 3977
       }
     },
     "CC6": {
       "weekday": {
-        "in": 6383,
-        "out": 6485
+        "in": 8016,
+        "out": 8182
       },
       "weekend": {
-        "in": 17704,
-        "out": 19637
+        "in": 12084,
+        "out": 11476
       }
     },
     "CC7": {
       "weekday": {
-        "in": 6173,
-        "out": 6536
+        "in": 5733,
+        "out": 6166
       },
       "weekend": {
-        "in": 6757,
-        "out": 6285
+        "in": 5065,
+        "out": 5481
       }
     },
     "CC8": {
       "weekday": {
-        "in": 8771,
-        "out": 7947
+        "in": 7768,
+        "out": 7325
       },
       "weekend": {
-        "in": 6678,
-        "out": 6537
+        "in": 6154,
+        "out": 6090
       }
     },
     "CC9": {
       "weekday": {
-        "in": 47813,
-        "out": 48653
+        "in": 45724,
+        "out": 46402
       },
       "weekend": {
-        "in": 49909,
-        "out": 50470
+        "in": 47975,
+        "out": 48372
       }
     },
     "CC10": {
       "weekday": {
-        "in": 20232,
-        "out": 19268
+        "in": 19951,
+        "out": 19127
       },
       "weekend": {
-        "in": 14833,
-        "out": 14134
+        "in": 14200,
+        "out": 13857
       }
     },
     "CC11": {
       "weekday": {
-        "in": 22405,
-        "out": 22943
+        "in": 22114,
+        "out": 22494
       },
       "weekend": {
-        "in": 11683,
-        "out": 11395
+        "in": 11523,
+        "out": 11349
       }
     },
     "CC12": {
       "weekday": {
-        "in": 10469,
-        "out": 9228
+        "in": 8632,
+        "out": 7727
       },
       "weekend": {
-        "in": 6377,
-        "out": 5979
+        "in": 6090,
+        "out": 5737
       }
     },
     "CC13": {
       "weekday": {
-        "in": 59584,
-        "out": 61695
+        "in": 56275,
+        "out": 58081
       },
       "weekend": {
-        "in": 51331,
-        "out": 52409
+        "in": 48858,
+        "out": 49642
       }
     },
     "CC14": {
       "weekday": {
-        "in": 9458,
-        "out": 8945
+        "in": 8738,
+        "out": 8185
       },
       "weekend": {
-        "in": 5268,
-        "out": 5028
+        "in": 4890,
+        "out": 4650
       }
     },
     "CC15": {
       "weekday": {
-        "in": 37820,
-        "out": 24184
+        "in": 34232,
+        "out": 21319
       },
       "weekend": {
-        "in": 24871,
-        "out": 16347
+        "in": 23390,
+        "out": 15476
       }
     },
     "CC16": {
       "weekday": {
-        "in": 8956,
-        "out": 8808
+        "in": 7857,
+        "out": 7689
       },
       "weekend": {
-        "in": 5145,
-        "out": 5218
+        "in": 4948,
+        "out": 4973
       }
     },
     "CC17": {
       "weekday": {
-        "in": 11044,
-        "out": 9835
+        "in": 9898,
+        "out": 8933
       },
       "weekend": {
-        "in": 5132,
-        "out": 5076
+        "in": 4867,
+        "out": 4809
       }
     },
     "CC19": {
       "weekday": {
-        "in": 6689,
-        "out": 7048
+        "in": 6047,
+        "out": 6374
       },
       "weekend": {
-        "in": 7619,
-        "out": 8112
+        "in": 6675,
+        "out": 7269
       }
     },
     "CC20": {
       "weekday": {
-        "in": 6069,
-        "out": 6089
+        "in": 5427,
+        "out": 5525
       },
       "weekend": {
-        "in": 4315,
-        "out": 4430
+        "in": 4210,
+        "out": 4280
       }
     },
     "CC21": {
       "weekday": {
-        "in": 10822,
-        "out": 11609
+        "in": 10167,
+        "out": 11030
       },
       "weekend": {
-        "in": 9473,
-        "out": 9631
+        "in": 8772,
+        "out": 9013
       }
     },
     "CC22": {
       "weekday": {
-        "in": 33503,
-        "out": 31782
+        "in": 31913,
+        "out": 30621
       },
       "weekend": {
-        "in": 18587,
-        "out": 17675
+        "in": 17843,
+        "out": 16931
       }
     },
     "CC23": {
       "weekday": {
-        "in": 17698,
-        "out": 17620
+        "in": 16701,
+        "out": 16541
       },
       "weekend": {
-        "in": 3619,
-        "out": 3484
+        "in": 3490,
+        "out": 3325
       }
     },
     "CC24": {
       "weekday": {
-        "in": 31602,
-        "out": 30157
+        "in": 28590,
+        "out": 26973
       },
       "weekend": {
-        "in": 9290,
-        "out": 8952
+        "in": 8475,
+        "out": 7962
       }
     },
     "CC25": {
       "weekday": {
-        "in": 8056,
-        "out": 7429
+        "in": 7869,
+        "out": 7241
       },
       "weekend": {
-        "in": 5146,
-        "out": 4531
+        "in": 5200,
+        "out": 4608
       }
     },
     "CC26": {
       "weekday": {
-        "in": 7106,
-        "out": 7328
+        "in": 6884,
+        "out": 7117
       },
       "weekend": {
-        "in": 3273,
-        "out": 3444
+        "in": 3245,
+        "out": 3431
       }
     },
     "CC27": {
       "weekday": {
-        "in": 10385,
-        "out": 10195
+        "in": 10254,
+        "out": 10057
       },
       "weekend": {
-        "in": 2001,
-        "out": 2075
+        "in": 1978,
+        "out": 1967
       }
     },
     "CC28": {
       "weekday": {
-        "in": 4829,
-        "out": 5249
+        "in": 4823,
+        "out": 5197
       },
       "weekend": {
-        "in": 3718,
-        "out": 3690
+        "in": 3695,
+        "out": 3608
       }
     },
     "CC29": {
       "weekday": {
-        "in": 49731,
-        "out": 49229
+        "in": 45159,
+        "out": 45077
       },
       "weekend": {
-        "in": 55854,
-        "out": 54397
+        "in": 50241,
+        "out": 49420
       }
     },
     "CC30": {
       "weekday": {
-        "in": 178,
-        "out": 137
+        "in": 181,
+        "out": 116
       },
       "weekend": {
-        "in": 188,
-        "out": 177
+        "in": 132,
+        "out": 100
       }
     },
     "CC31": {
       "weekday": {
-        "in": 2264,
-        "out": 2239
+        "in": 2364,
+        "out": 2328
       },
       "weekend": {
-        "in": 2254,
-        "out": 2299
+        "in": 2061,
+        "out": 2067
       }
     },
     "CC32": {
       "weekday": {
-        "in": 2095,
-        "out": 2052
+        "in": 2474,
+        "out": 2391
       },
       "weekend": {
-        "in": 1058,
-        "out": 1203
+        "in": 1045,
+        "out": 1153
       }
     },
     "CC33": {
       "weekday": {
-        "in": 7415,
-        "out": 6946
+        "in": 6841,
+        "out": 6588
       },
       "weekend": {
-        "in": 3797,
-        "out": 5327
+        "in": 3341,
+        "out": 4538
       }
     },
     "CC34": {
       "weekday": {
-        "in": 32935,
-        "out": 31076
+        "in": 32345,
+        "out": 31367
       },
       "weekend": {
-        "in": 49265,
-        "out": 44614
+        "in": 49462,
+        "out": 46215
       }
     },
     "DT1": {
       "weekday": {
-        "in": 42470,
-        "out": 44109
+        "in": 41369,
+        "out": 42779
       },
       "weekend": {
-        "in": 29412,
-        "out": 31222
+        "in": 30587,
+        "out": 31330
       }
     },
     "DT2": {
       "weekday": {
-        "in": 4843,
-        "out": 4213
+        "in": 4180,
+        "out": 3826
       },
       "weekend": {
-        "in": 2165,
-        "out": 1687
+        "in": 2116,
+        "out": 1649
       }
     },
     "DT3": {
       "weekday": {
-        "in": 7474,
-        "out": 6651
+        "in": 7016,
+        "out": 6115
       },
       "weekend": {
-        "in": 5551,
-        "out": 4960
+        "in": 5506,
+        "out": 4847
       }
     },
     "DT4": {
       "weekday": {
-        "in": 2424,
-        "out": 2417
+        "in": 2444,
+        "out": 2349
       },
       "weekend": {
-        "in": 1877,
-        "out": 1804
+        "in": 1973,
+        "out": 1796
       }
     },
     "DT5": {
       "weekday": {
-        "in": 16458,
-        "out": 16429
+        "in": 16095,
+        "out": 16012
       },
       "weekend": {
-        "in": 14371,
-        "out": 13675
+        "in": 13786,
+        "out": 13532
       }
     },
     "DT6": {
       "weekday": {
-        "in": 8962,
-        "out": 7975
+        "in": 8530,
+        "out": 7521
       },
       "weekend": {
-        "in": 5008,
-        "out": 4571
+        "in": 4848,
+        "out": 4623
       }
     },
     "DT7": {
       "weekday": {
-        "in": 4503,
-        "out": 5511
+        "in": 4208,
+        "out": 5217
       },
       "weekend": {
-        "in": 2921,
-        "out": 3165
+        "in": 2897,
+        "out": 3209
       }
     },
     "DT8": {
       "weekday": {
-        "in": 6613,
-        "out": 6180
+        "in": 4714,
+        "out": 4572
       },
       "weekend": {
-        "in": 2883,
-        "out": 2899
+        "in": 2789,
+        "out": 2928
       }
     },
     "DT9": {
       "weekday": {
-        "in": 6689,
-        "out": 7048
+        "in": 6047,
+        "out": 6374
       },
       "weekend": {
-        "in": 7619,
-        "out": 8112
+        "in": 6675,
+        "out": 7269
       }
     },
     "DT10": {
       "weekday": {
-        "in": 5117,
-        "out": 3871
+        "in": 4237,
+        "out": 3165
       },
       "weekend": {
-        "in": 3112,
-        "out": 2277
+        "in": 3153,
+        "out": 2290
       }
     },
     "DT11": {
       "weekday": {
-        "in": 57679,
-        "out": 60064
+        "in": 55876,
+        "out": 58134
       },
       "weekend": {
-        "in": 47275,
-        "out": 49253
+        "in": 47701,
+        "out": 49540
       }
     },
     "DT12": {
       "weekday": {
-        "in": 27359,
-        "out": 28974
+        "in": 27058,
+        "out": 29188
       },
       "weekend": {
-        "in": 32014,
-        "out": 35504
+        "in": 34693,
+        "out": 38566
       }
     },
     "DT13": {
       "weekday": {
-        "in": 10957,
-        "out": 11373
+        "in": 10847,
+        "out": 11103
       },
       "weekend": {
-        "in": 10039,
-        "out": 10819
+        "in": 10139,
+        "out": 10536
       }
     },
     "DT14": {
       "weekday": {
-        "in": 54254,
-        "out": 55861
+        "in": 51972,
+        "out": 53539
       },
       "weekend": {
-        "in": 56934,
-        "out": 58095
+        "in": 52659,
+        "out": 53908
       }
     },
     "DT15": {
       "weekday": {
-        "in": 22493,
-        "out": 23128
+        "in": 22134,
+        "out": 22829
       },
       "weekend": {
-        "in": 19870,
-        "out": 20450
+        "in": 18641,
+        "out": 19692
       }
     },
     "DT16": {
       "weekday": {
-        "in": 32935,
-        "out": 31076
+        "in": 32345,
+        "out": 31367
       },
       "weekend": {
-        "in": 49265,
-        "out": 44614
+        "in": 49462,
+        "out": 46215
       }
     },
     "DT17": {
       "weekday": {
-        "in": 25085,
-        "out": 26065
+        "in": 23730,
+        "out": 24480
       },
       "weekend": {
-        "in": 4812,
-        "out": 4915
+        "in": 4395,
+        "out": 4574
       }
     },
     "DT18": {
       "weekday": {
-        "in": 18189,
-        "out": 19369
+        "in": 17235,
+        "out": 18409
       },
       "weekend": {
-        "in": 5196,
-        "out": 5532
+        "in": 4811,
+        "out": 5404
       }
     },
     "DT19": {
       "weekday": {
-        "in": 50202,
-        "out": 49000
+        "in": 46489,
+        "out": 45487
       },
       "weekend": {
-        "in": 49594,
-        "out": 49193
+        "in": 47766,
+        "out": 47342
       }
     },
     "DT20": {
       "weekday": {
-        "in": 6802,
-        "out": 7308
+        "in": 6541,
+        "out": 7024
       },
       "weekend": {
-        "in": 4959,
-        "out": 5282
+        "in": 5121,
+        "out": 5572
       }
     },
     "DT21": {
       "weekday": {
-        "in": 10385,
-        "out": 10554
+        "in": 9689,
+        "out": 9845
       },
       "weekend": {
-        "in": 8169,
-        "out": 8486
+        "in": 7516,
+        "out": 7984
       }
     },
     "DT22": {
       "weekday": {
-        "in": 10004,
-        "out": 10755
+        "in": 9888,
+        "out": 10603
       },
       "weekend": {
-        "in": 11985,
-        "out": 12880
+        "in": 13151,
+        "out": 13737
       }
     },
     "DT23": {
       "weekday": {
-        "in": 5415,
-        "out": 5606
+        "in": 5160,
+        "out": 5314
       },
       "weekend": {
-        "in": 2629,
-        "out": 2824
+        "in": 2549,
+        "out": 2749
       }
     },
     "DT24": {
       "weekday": {
-        "in": 6158,
-        "out": 5761
+        "in": 5843,
+        "out": 5479
       },
       "weekend": {
-        "in": 3548,
-        "out": 3617
+        "in": 3722,
+        "out": 3669
       }
     },
     "DT25": {
       "weekday": {
-        "in": 4987,
-        "out": 5020
+        "in": 4814,
+        "out": 4844
       },
       "weekend": {
-        "in": 3266,
-        "out": 3376
+        "in": 3575,
+        "out": 3568
       }
     },
     "DT26": {
       "weekday": {
-        "in": 20232,
-        "out": 19268
+        "in": 19951,
+        "out": 19127
       },
       "weekend": {
-        "in": 14833,
-        "out": 14134
+        "in": 14200,
+        "out": 13857
       }
     },
     "DT27": {
       "weekday": {
-        "in": 11186,
-        "out": 11142
+        "in": 10589,
+        "out": 10666
       },
       "weekend": {
-        "in": 6903,
-        "out": 6939
+        "in": 7399,
+        "out": 7416
       }
     },
     "DT28": {
       "weekday": {
-        "in": 12942,
-        "out": 12463
+        "in": 12727,
+        "out": 12214
       },
       "weekend": {
-        "in": 8413,
-        "out": 8484
+        "in": 9433,
+        "out": 9225
       }
     },
     "DT29": {
       "weekday": {
-        "in": 8734,
-        "out": 7924
+        "in": 8450,
+        "out": 7709
       },
       "weekend": {
-        "in": 5452,
-        "out": 5248
+        "in": 5741,
+        "out": 5322
       }
     },
     "DT30": {
       "weekday": {
-        "in": 10459,
-        "out": 10016
+        "in": 9863,
+        "out": 9392
       },
       "weekend": {
-        "in": 6698,
-        "out": 6582
+        "in": 6901,
+        "out": 6583
       }
     },
     "DT31": {
       "weekday": {
-        "in": 10349,
-        "out": 10597
+        "in": 10024,
+        "out": 10224
       },
       "weekend": {
-        "in": 6155,
-        "out": 6460
+        "in": 6451,
+        "out": 6534
       }
     },
     "DT32": {
       "weekday": {
-        "in": 56368,
-        "out": 58465
+        "in": 54168,
+        "out": 56002
       },
       "weekend": {
-        "in": 46396,
-        "out": 46017
+        "in": 45157,
+        "out": 45266
       }
     },
     "DT33": {
       "weekday": {
-        "in": 20566,
-        "out": 18836
+        "in": 18964,
+        "out": 17297
       },
       "weekend": {
-        "in": 12078,
-        "out": 11701
+        "in": 12633,
+        "out": 11746
       }
     },
     "DT34": {
       "weekday": {
-        "in": 6267,
-        "out": 5621
+        "in": 6434,
+        "out": 5739
       },
       "weekend": {
-        "in": 3500,
-        "out": 3241
+        "in": 3764,
+        "out": 3602
       }
     },
     "DT35": {
       "weekday": {
-        "in": 16397,
-        "out": 16475
+        "in": 17056,
+        "out": 16786
       },
       "weekend": {
-        "in": 15323,
-        "out": 15400
+        "in": 13925,
+        "out": 14036
       }
     },
     "CG1": {
       "weekday": {
-        "in": 16397,
-        "out": 16475
+        "in": 17056,
+        "out": 16786
       },
       "weekend": {
-        "in": 15323,
-        "out": 15400
+        "in": 13925,
+        "out": 14036
       }
     },
     "CG2": {
       "weekday": {
-        "in": 21258,
-        "out": 19741
+        "in": 19831,
+        "out": 18633
       },
       "weekend": {
-        "in": 25496,
-        "out": 23331
+        "in": 25507,
+        "out": 23804
       }
     },
     "EW1": {
       "weekday": {
-        "in": 32679,
-        "out": 31870
+        "in": 31234,
+        "out": 30220
       },
       "weekend": {
-        "in": 25152,
-        "out": 24860
+        "in": 24116,
+        "out": 24040
       }
     },
     "EW2": {
       "weekday": {
-        "in": 56368,
-        "out": 58465
+        "in": 54168,
+        "out": 56002
       },
       "weekend": {
-        "in": 46396,
-        "out": 46017
+        "in": 45157,
+        "out": 45266
       }
     },
     "EW3": {
       "weekday": {
-        "in": 18306,
-        "out": 18989
+        "in": 17302,
+        "out": 17727
       },
       "weekend": {
-        "in": 14106,
-        "out": 14518
+        "in": 13536,
+        "out": 13853
       }
     },
     "EW4": {
       "weekday": {
-        "in": 18198,
-        "out": 16596
+        "in": 17104,
+        "out": 15645
       },
       "weekend": {
-        "in": 13309,
-        "out": 12456
+        "in": 13009,
+        "out": 12129
       }
     },
     "EW5": {
       "weekday": {
-        "in": 31868,
-        "out": 32412
+        "in": 30544,
+        "out": 31252
       },
       "weekend": {
-        "in": 27144,
-        "out": 27463
+        "in": 25806,
+        "out": 26468
       }
     },
     "EW6": {
       "weekday": {
-        "in": 11136,
-        "out": 12787
+        "in": 10519,
+        "out": 11908
       },
       "weekend": {
-        "in": 9252,
-        "out": 10028
+        "in": 8791,
+        "out": 9536
       }
     },
     "EW7": {
       "weekday": {
-        "in": 14570,
-        "out": 16353
+        "in": 13899,
+        "out": 15616
       },
       "weekend": {
-        "in": 12041,
-        "out": 13174
+        "in": 11542,
+        "out": 12608
       }
     },
     "EW8": {
       "weekday": {
-        "in": 47813,
-        "out": 48653
+        "in": 45724,
+        "out": 46402
       },
       "weekend": {
-        "in": 49909,
-        "out": 50470
+        "in": 47975,
+        "out": 48372
       }
     },
     "EW9": {
       "weekday": {
-        "in": 23434,
-        "out": 23487
+        "in": 22307,
+        "out": 22677
       },
       "weekend": {
-        "in": 23127,
-        "out": 23924
+        "in": 23227,
+        "out": 23951
       }
     },
     "EW10": {
       "weekday": {
-        "in": 11857,
-        "out": 12225
+        "in": 11592,
+        "out": 11897
       },
       "weekend": {
-        "in": 13385,
-        "out": 14113
+        "in": 12390,
+        "out": 12934
       }
     },
     "EW11": {
       "weekday": {
-        "in": 19265,
-        "out": 20179
+        "in": 17570,
+        "out": 18591
       },
       "weekend": {
-        "in": 17125,
-        "out": 17790
+        "in": 14851,
+        "out": 15504
       }
     },
     "EW12": {
       "weekday": {
-        "in": 54254,
-        "out": 55861
+        "in": 51972,
+        "out": 53539
       },
       "weekend": {
-        "in": 56934,
-        "out": 58095
+        "in": 52659,
+        "out": 53908
       }
     },
     "EW13": {
       "weekday": {
-        "in": 45766,
-        "out": 45584
+        "in": 44436,
+        "out": 43995
       },
       "weekend": {
-        "in": 57706,
-        "out": 56687
+        "in": 56827,
+        "out": 55625
       }
     },
     "EW14": {
       "weekday": {
-        "in": 67365,
-        "out": 67143
+        "in": 62901,
+        "out": 62159
       },
       "weekend": {
-        "in": 20084,
-        "out": 21365
+        "in": 17189,
+        "out": 17807
       }
     },
     "EW15": {
       "weekday": {
-        "in": 41966,
-        "out": 43115
+        "in": 39426,
+        "out": 40422
       },
       "weekend": {
-        "in": 16544,
-        "out": 17324
+        "in": 14803,
+        "out": 15465
       }
     },
     "EW16": {
       "weekday": {
-        "in": 40250,
-        "out": 38337
+        "in": 38640,
+        "out": 36783
       },
       "weekend": {
-        "in": 19953,
-        "out": 19220
+        "in": 18849,
+        "out": 18147
       }
     },
     "EW17": {
       "weekday": {
-        "in": 25658,
-        "out": 26977
+        "in": 24419,
+        "out": 25696
       },
       "weekend": {
-        "in": 18957,
-        "out": 20383
+        "in": 17922,
+        "out": 19352
       }
     },
     "EW18": {
       "weekday": {
-        "in": 19313,
-        "out": 20069
+        "in": 18338,
+        "out": 19166
       },
       "weekend": {
-        "in": 12918,
-        "out": 13558
+        "in": 12619,
+        "out": 13192
       }
     },
     "EW19": {
       "weekday": {
-        "in": 18705,
-        "out": 17528
+        "in": 17948,
+        "out": 16688
       },
       "weekend": {
-        "in": 13022,
-        "out": 12916
+        "in": 12424,
+        "out": 12111
       }
     },
     "EW20": {
       "weekday": {
-        "in": 14817,
-        "out": 14995
+        "in": 14060,
+        "out": 14166
       },
       "weekend": {
-        "in": 9785,
-        "out": 10001
+        "in": 9486,
+        "out": 9662
       }
     },
     "EW21": {
       "weekday": {
-        "in": 33503,
-        "out": 31782
+        "in": 31913,
+        "out": 30621
       },
       "weekend": {
-        "in": 18587,
-        "out": 17675
+        "in": 17843,
+        "out": 16931
       }
     },
     "EW22": {
       "weekday": {
-        "in": 13269,
-        "out": 13824
+        "in": 15257,
+        "out": 16042
       },
       "weekend": {
-        "in": 4188,
-        "out": 4821
+        "in": 4133,
+        "out": 4706
       }
     },
     "EW23": {
       "weekday": {
-        "in": 50641,
-        "out": 53124
+        "in": 47922,
+        "out": 50462
       },
       "weekend": {
-        "in": 39271,
-        "out": 40120
+        "in": 37738,
+        "out": 38464
       }
     },
     "EW24": {
       "weekday": {
-        "in": 71875,
-        "out": 73432
+        "in": 70697,
+        "out": 72358
       },
       "weekend": {
-        "in": 65495,
-        "out": 64337
+        "in": 62121,
+        "out": 61165
       }
     },
     "EW25": {
       "weekday": {
-        "in": 15490,
-        "out": 13595
+        "in": 15200,
+        "out": 13251
       },
       "weekend": {
-        "in": 12586,
-        "out": 12114
+        "in": 12693,
+        "out": 12182
       }
     },
     "EW26": {
       "weekday": {
-        "in": 38348,
-        "out": 34418
+        "in": 36261,
+        "out": 32372
       },
       "weekend": {
-        "in": 28274,
-        "out": 25706
+        "in": 26930,
+        "out": 24427
       }
     },
     "EW27": {
       "weekday": {
-        "in": 47260,
-        "out": 57502
+        "in": 45567,
+        "out": 54650
       },
       "weekend": {
-        "in": 40764,
-        "out": 45892
+        "in": 39036,
+        "out": 43927
       }
     },
     "EW28": {
       "weekday": {
-        "in": 39340,
-        "out": 30683
+        "in": 35801,
+        "out": 27822
       },
       "weekend": {
-        "in": 26638,
-        "out": 23126
+        "in": 25369,
+        "out": 21883
       }
     },
     "EW29": {
       "weekday": {
-        "in": 17802,
-        "out": 18568
+        "in": 17855,
+        "out": 18555
       },
       "weekend": {
-        "in": 11250,
-        "out": 12372
+        "in": 11568,
+        "out": 12857
       }
     },
     "EW30": {
       "weekday": {
-        "in": 5117,
-        "out": 4649
+        "in": 5048,
+        "out": 4574
       },
       "weekend": {
-        "in": 2947,
-        "out": 2602
+        "in": 3140,
+        "out": 2752
       }
     },
     "EW31": {
       "weekday": {
-        "in": 5632,
-        "out": 5023
+        "in": 5634,
+        "out": 5010
       },
       "weekend": {
-        "in": 3952,
-        "out": 3200
+        "in": 4107,
+        "out": 3276
       }
     },
     "EW32": {
       "weekday": {
-        "in": 6593,
-        "out": 6059
+        "in": 6699,
+        "out": 6295
       },
       "weekend": {
-        "in": 5411,
-        "out": 5431
+        "in": 5969,
+        "out": 6180
       }
     },
     "EW33": {
       "weekday": {
-        "in": 6826,
-        "out": 5902
+        "in": 6712,
+        "out": 6002
       },
       "weekend": {
-        "in": 5733,
-        "out": 4832
+        "in": 5801,
+        "out": 4808
       }
     },
     "NE1": {
       "weekday": {
-        "in": 49731,
-        "out": 49229
+        "in": 45159,
+        "out": 45077
       },
       "weekend": {
-        "in": 55854,
-        "out": 54397
+        "in": 50241,
+        "out": 49420
       }
     },
     "NE3": {
       "weekday": {
-        "in": 40250,
-        "out": 38337
+        "in": 38640,
+        "out": 36783
       },
       "weekend": {
-        "in": 19953,
-        "out": 19220
+        "in": 18849,
+        "out": 18147
       }
     },
     "NE4": {
       "weekday": {
-        "in": 50202,
-        "out": 49000
+        "in": 46489,
+        "out": 45487
       },
       "weekend": {
-        "in": 49594,
-        "out": 49193
+        "in": 47766,
+        "out": 47342
       }
     },
     "NE5": {
       "weekday": {
-        "in": 15615,
-        "out": 16383
+        "in": 13929,
+        "out": 14706
       },
       "weekend": {
-        "in": 12077,
-        "out": 13373
+        "in": 10030,
+        "out": 11131
       }
     },
     "NE6": {
       "weekday": {
-        "in": 33966,
-        "out": 31291
+        "in": 31516,
+        "out": 29122
       },
       "weekend": {
-        "in": 32736,
-        "out": 31024
+        "in": 29596,
+        "out": 27891
       }
     },
     "NE7": {
       "weekday": {
-        "in": 27359,
-        "out": 28974
+        "in": 27058,
+        "out": 29188
       },
       "weekend": {
-        "in": 32014,
-        "out": 35504
+        "in": 34693,
+        "out": 38566
       }
     },
     "NE8": {
       "weekday": {
-        "in": 27410,
-        "out": 30023
+        "in": 27788,
+        "out": 30472
       },
       "weekend": {
-        "in": 35597,
-        "out": 37492
+        "in": 36749,
+        "out": 38439
       }
     },
     "NE9": {
       "weekday": {
-        "in": 26634,
-        "out": 24356
+        "in": 25468,
+        "out": 23177
       },
       "weekend": {
-        "in": 19620,
-        "out": 17621
+        "in": 19103,
+        "out": 17303
       }
     },
     "NE10": {
       "weekday": {
-        "in": 18014,
-        "out": 18133
+        "in": 16728,
+        "out": 16737
       },
       "weekend": {
-        "in": 12790,
-        "out": 12614
+        "in": 12147,
+        "out": 11928
       }
     },
     "NE11": {
       "weekday": {
-        "in": 16778,
-        "out": 17149
+        "in": 15649,
+        "out": 16094
       },
       "weekend": {
-        "in": 13010,
-        "out": 13260
+        "in": 12250,
+        "out": 12419
       }
     },
     "NE12": {
       "weekday": {
-        "in": 59584,
-        "out": 61695
+        "in": 56275,
+        "out": 58081
       },
       "weekend": {
-        "in": 51331,
-        "out": 52409
+        "in": 48858,
+        "out": 49642
       }
     },
     "NE13": {
       "weekday": {
-        "in": 24267,
-        "out": 24490
+        "in": 22743,
+        "out": 22747
       },
       "weekend": {
-        "in": 21258,
-        "out": 20878
+        "in": 19963,
+        "out": 19601
       }
     },
     "NE14": {
       "weekday": {
-        "in": 31701,
-        "out": 31396
+        "in": 29579,
+        "out": 29302
       },
       "weekend": {
-        "in": 24322,
-        "out": 23719
+        "in": 23076,
+        "out": 22688
       }
     },
     "NE15": {
       "weekday": {
-        "in": 25487,
-        "out": 25593
+        "in": 24126,
+        "out": 24112
       },
       "weekend": {
-        "in": 19790,
-        "out": 20056
+        "in": 18417,
+        "out": 18717
       }
     },
     "NE16": {
       "weekday": {
-        "in": 48436,
-        "out": 49738
+        "in": 44585,
+        "out": 45689
       },
       "weekend": {
-        "in": 37437,
-        "out": 38163
+        "in": 35305,
+        "out": 35685
       }
     },
     "NE17": {
       "weekday": {
-        "in": 46614,
-        "out": 45387
+        "in": 42177,
+        "out": 40998
       },
       "weekend": {
-        "in": 41825,
-        "out": 40558
+        "in": 36794,
+        "out": 35417
       }
     },
     "NE18": {
       "weekday": {
-        "in": 13780,
-        "out": 13563
+        "in": 18017,
+        "out": 17692
       },
       "weekend": {
-        "in": 11814,
-        "out": 11629
+        "in": 11289,
+        "out": 11039
       }
     },
     "NS1": {
       "weekday": {
-        "in": 71875,
-        "out": 73432
+        "in": 70697,
+        "out": 72358
       },
       "weekend": {
-        "in": 65495,
-        "out": 64337
+        "in": 62121,
+        "out": 61165
       }
     },
     "NS2": {
       "weekday": {
-        "in": 30405,
-        "out": 33317
+        "in": 29020,
+        "out": 31797
       },
       "weekend": {
-        "in": 22579,
-        "out": 24461
+        "in": 21521,
+        "out": 23276
       }
     },
     "NS3": {
       "weekday": {
-        "in": 21752,
-        "out": 20393
+        "in": 20795,
+        "out": 19569
       },
       "weekend": {
-        "in": 16843,
-        "out": 16318
+        "in": 16215,
+        "out": 15872
       }
     },
     "NS4": {
       "weekday": {
-        "in": 39665,
-        "out": 43529
+        "in": 37205,
+        "out": 40803
       },
       "weekend": {
-        "in": 30306,
-        "out": 33047
+        "in": 28383,
+        "out": 31148
       }
     },
     "NS5": {
       "weekday": {
-        "in": 31903,
-        "out": 30518
+        "in": 29766,
+        "out": 28457
       },
       "weekend": {
-        "in": 22997,
-        "out": 22790
+        "in": 21833,
+        "out": 21790
       }
     },
     "NS7": {
       "weekday": {
-        "in": 28688,
-        "out": 27085
+        "in": 28457,
+        "out": 27448
       },
       "weekend": {
-        "in": 30696,
-        "out": 26646
+        "in": 30564,
+        "out": 26235
       }
     },
     "NS8": {
       "weekday": {
-        "in": 23239,
-        "out": 18176
+        "in": 22218,
+        "out": 17149
       },
       "weekend": {
-        "in": 16282,
-        "out": 12851
+        "in": 15619,
+        "out": 12450
       }
     },
     "NS9": {
       "weekday": {
-        "in": 57420,
-        "out": 70028
+        "in": 57347,
+        "out": 69385
       },
       "weekend": {
-        "in": 48969,
-        "out": 55185
+        "in": 47904,
+        "out": 53459
       }
     },
     "NS10": {
       "weekday": {
-        "in": 45347,
-        "out": 39894
+        "in": 43008,
+        "out": 37744
       },
       "weekend": {
-        "in": 31968,
-        "out": 29089
+        "in": 30551,
+        "out": 28037
       }
     },
     "NS11": {
       "weekday": {
-        "in": 42810,
-        "out": 43365
+        "in": 40327,
+        "out": 40561
       },
       "weekend": {
-        "in": 33592,
-        "out": 33602
+        "in": 32141,
+        "out": 32115
       }
     },
     "NS12": {
       "weekday": {
-        "in": 23885,
-        "out": 21714
+        "in": 23070,
+        "out": 20802
       },
       "weekend": {
-        "in": 17262,
-        "out": 16082
+        "in": 17184,
+        "out": 15961
       }
     },
     "NS13": {
       "weekday": {
-        "in": 53264,
-        "out": 58103
+        "in": 51555,
+        "out": 56416
       },
       "weekend": {
-        "in": 42899,
-        "out": 45610
+        "in": 41545,
+        "out": 44336
       }
     },
     "NS14": {
       "weekday": {
-        "in": 38245,
-        "out": 34077
+        "in": 35539,
+        "out": 31199
       },
       "weekend": {
-        "in": 27993,
-        "out": 25123
+        "in": 26517,
+        "out": 23539
       }
     },
     "NS15": {
       "weekday": {
-        "in": 24034,
-        "out": 22590
+        "in": 24894,
+        "out": 23291
       },
       "weekend": {
-        "in": 10743,
-        "out": 9772
+        "in": 10457,
+        "out": 9424
       }
     },
     "NS16": {
       "weekday": {
-        "in": 43299,
-        "out": 48062
+        "in": 41677,
+        "out": 46234
       },
       "weekend": {
-        "in": 33859,
-        "out": 36728
+        "in": 32911,
+        "out": 35646
       }
     },
     "NS17": {
       "weekday": {
-        "in": 37820,
-        "out": 24184
+        "in": 34232,
+        "out": 21319
       },
       "weekend": {
-        "in": 24871,
-        "out": 16347
+        "in": 23390,
+        "out": 15476
       }
     },
     "NS18": {
       "weekday": {
-        "in": 16525,
-        "out": 15449
+        "in": 15314,
+        "out": 14465
       },
       "weekend": {
-        "in": 11864,
-        "out": 11492
+        "in": 11467,
+        "out": 11077
       }
     },
     "NS19": {
       "weekday": {
-        "in": 37590,
-        "out": 39376
+        "in": 35866,
+        "out": 37542
       },
       "weekend": {
-        "in": 29248,
-        "out": 30303
+        "in": 28156,
+        "out": 29227
       }
     },
     "NS20": {
       "weekday": {
-        "in": 43112,
-        "out": 42489
+        "in": 41187,
+        "out": 40335
       },
       "weekend": {
-        "in": 26349,
-        "out": 25642
+        "in": 24418,
+        "out": 23799
       }
     },
     "NS21": {
       "weekday": {
-        "in": 57679,
-        "out": 60064
+        "in": 55876,
+        "out": 58134
       },
       "weekend": {
-        "in": 47275,
-        "out": 49253
+        "in": 47701,
+        "out": 49540
       }
     },
     "NS22": {
       "weekday": {
-        "in": 60082,
-        "out": 64121
+        "in": 60626,
+        "out": 64367
       },
       "weekend": {
-        "in": 71975,
-        "out": 74103
+        "in": 72166,
+        "out": 74961
       }
     },
     "NS23": {
       "weekday": {
-        "in": 32796,
-        "out": 34467
+        "in": 33147,
+        "out": 35041
       },
       "weekend": {
-        "in": 34909,
-        "out": 35842
+        "in": 32555,
+        "out": 34011
       }
     },
     "NS24": {
       "weekday": {
-        "in": 33966,
-        "out": 31291
+        "in": 31516,
+        "out": 29122
       },
       "weekend": {
-        "in": 32736,
-        "out": 31024
+        "in": 29596,
+        "out": 27891
       }
     },
     "NS25": {
       "weekday": {
-        "in": 45766,
-        "out": 45584
+        "in": 44436,
+        "out": 43995
       },
       "weekend": {
-        "in": 57706,
-        "out": 56687
+        "in": 56827,
+        "out": 55625
       }
     },
     "NS26": {
       "weekday": {
-        "in": 67365,
-        "out": 67143
+        "in": 62901,
+        "out": 62159
       },
       "weekend": {
-        "in": 20084,
-        "out": 21365
+        "in": 17189,
+        "out": 17807
       }
     },
     "NS27": {
       "weekday": {
-        "in": 7415,
-        "out": 6946
+        "in": 6841,
+        "out": 6588
       },
       "weekend": {
-        "in": 3797,
-        "out": 5327
+        "in": 3341,
+        "out": 4538
       }
     },
     "NS28": {
       "weekday": {
-        "in": 2059,
-        "out": 1826
+        "in": 2472,
+        "out": 2181
       },
       "weekend": {
-        "in": 3714,
-        "out": 3542
+        "in": 4048,
+        "out": 3812
       }
     },
     "PE1": {
       "weekday": {
-        "in": 4057,
-        "out": 4120
+        "in": 3809,
+        "out": 3791
       },
       "weekend": {
-        "in": 3198,
-        "out": 3266
+        "in": 2978,
+        "out": 3014
       }
     },
     "PE2": {
       "weekday": {
-        "in": 6279,
-        "out": 5929
+        "in": 5836,
+        "out": 5418
       },
       "weekend": {
-        "in": 4620,
-        "out": 4433
+        "in": 4392,
+        "out": 4269
       }
     },
     "PE3": {
       "weekday": {
-        "in": 6626,
-        "out": 6906
+        "in": 6124,
+        "out": 6422
       },
       "weekend": {
-        "in": 5266,
-        "out": 5387
+        "in": 4952,
+        "out": 5033
       }
     },
     "PE4": {
       "weekday": {
-        "in": 1914,
-        "out": 1676
+        "in": 1739,
+        "out": 1503
       },
       "weekend": {
-        "in": 1729,
-        "out": 1613
+        "in": 1505,
+        "out": 1369
       }
     },
     "PE5": {
       "weekday": {
-        "in": 6777,
-        "out": 6191
+        "in": 6098,
+        "out": 5459
       },
       "weekend": {
-        "in": 4869,
-        "out": 4562
+        "in": 4328,
+        "out": 4042
       }
     },
     "PE6": {
       "weekday": {
-        "in": 7535,
-        "out": 7477
+        "in": 6951,
+        "out": 6863
       },
       "weekend": {
-        "in": 6108,
-        "out": 5886
+        "in": 5371,
+        "out": 5113
       }
     },
     "PE7": {
       "weekday": {
-        "in": 4141,
-        "out": 4329
+        "in": 3890,
+        "out": 4013
       },
       "weekend": {
-        "in": 3285,
-        "out": 3229
+        "in": 3047,
+        "out": 3063
       }
     },
     "PTC": {
       "weekday": {
-        "in": 46614,
-        "out": 45387
+        "in": 42177,
+        "out": 40998
       },
       "weekend": {
-        "in": 41825,
-        "out": 40558
+        "in": 36794,
+        "out": 35417
       }
     },
     "PW1": {
       "weekday": {
-        "in": 1596,
-        "out": 2017
+        "in": 1957,
+        "out": 2535
       },
       "weekend": {
-        "in": 1978,
-        "out": 2531
+        "in": 2234,
+        "out": 2941
       }
     },
     "PW2": {
       "weekday": {
-        "in": 148,
-        "out": 153
+        "in": 167,
+        "out": 174
       },
       "weekend": {
-        "in": 231,
-        "out": 241
+        "in": 200,
+        "out": 231
       }
     },
     "PW3": {
       "weekday": {
-        "in": 1040,
-        "out": 999
+        "in": 919,
+        "out": 884
       },
       "weekend": {
-        "in": 740,
-        "out": 731
+        "in": 721,
+        "out": 669
       }
     },
     "PW4": {
       "weekday": {
-        "in": 4228,
-        "out": 4067
+        "in": 4246,
+        "out": 4159
       },
       "weekend": {
-        "in": 4152,
-        "out": 3973
+        "in": 4172,
+        "out": 3968
       }
     },
     "PW5": {
       "weekday": {
-        "in": 2843,
-        "out": 3072
+        "in": 2625,
+        "out": 2880
       },
       "weekend": {
-        "in": 2946,
-        "out": 3104
+        "in": 2965,
+        "out": 3141
       }
     },
     "PW6": {
       "weekday": {
-        "in": 1891,
-        "out": 1541
+        "in": 1710,
+        "out": 1400
       },
       "weekend": {
-        "in": 1267,
-        "out": 1061
+        "in": 1217,
+        "out": 1039
       }
     },
     "PW7": {
       "weekday": {
-        "in": 3451,
-        "out": 3803
+        "in": 3183,
+        "out": 3284
       },
       "weekend": {
-        "in": 2787,
-        "out": 2940
+        "in": 2613,
+        "out": 2762
       }
     },
     "SE1": {
       "weekday": {
-        "in": 4745,
-        "out": 4824
+        "in": 4054,
+        "out": 4191
       },
       "weekend": {
-        "in": 3342,
-        "out": 3509
+        "in": 3227,
+        "out": 3387
       }
     },
     "SE2": {
       "weekday": {
-        "in": 5898,
-        "out": 5538
+        "in": 5549,
+        "out": 5161
       },
       "weekend": {
-        "in": 4651,
-        "out": 4550
+        "in": 4288,
+        "out": 4199
       }
     },
     "SE3": {
       "weekday": {
-        "in": 3393,
-        "out": 3244
+        "in": 3288,
+        "out": 3084
       },
       "weekend": {
-        "in": 2448,
-        "out": 2463
+        "in": 2445,
+        "out": 2422
       }
     },
     "SE4": {
       "weekday": {
-        "in": 3896,
-        "out": 3815
+        "in": 3617,
+        "out": 3496
       },
       "weekend": {
-        "in": 3222,
-        "out": 3152
+        "in": 2921,
+        "out": 2835
       }
     },
     "SE5": {
       "weekday": {
-        "in": 3292,
-        "out": 3125
+        "in": 2708,
+        "out": 2568
       },
       "weekend": {
-        "in": 2276,
-        "out": 2254
+        "in": 2137,
+        "out": 2137
       }
     },
     "STC": {
       "weekday": {
-        "in": 48436,
-        "out": 49738
+        "in": 44585,
+        "out": 45689
       },
       "weekend": {
-        "in": 37437,
-        "out": 38163
+        "in": 35305,
+        "out": 35685
       }
     },
     "SW1": {
       "weekday": {
-        "in": 2673,
-        "out": 1291
+        "in": 3202,
+        "out": 2921
       },
       "weekend": {
-        "in": 1707,
-        "out": 844
+        "in": 2021,
+        "out": 1798
       }
     },
     "SW2": {
       "weekday": {
-        "in": 4168,
-        "out": 2245
+        "in": 4385,
+        "out": 3914
       },
       "weekend": {
-        "in": 3977,
-        "out": 2625
+        "in": 4275,
+        "out": 3822
       }
     },
     "SW3": {
       "weekday": {
-        "in": 2179,
-        "out": 1206
+        "in": 2271,
+        "out": 2053
       },
       "weekend": {
-        "in": 1466,
-        "out": 1076
+        "in": 1639,
+        "out": 1554
       }
     },
     "SW4": {
       "weekday": {
-        "in": 3103,
-        "out": 2849
+        "in": 3377,
+        "out": 3292
       },
       "weekend": {
-        "in": 2485,
-        "out": 2618
+        "in": 2757,
+        "out": 2760
       }
     },
     "SW5": {
       "weekday": {
-        "in": 6593,
-        "out": 6412
+        "in": 7264,
+        "out": 6849
       },
       "weekend": {
-        "in": 5802,
-        "out": 5356
+        "in": 5947,
+        "out": 5749
       }
     },
     "SW6": {
       "weekday": {
-        "in": 2061,
-        "out": 3350
+        "in": 3215,
+        "out": 3098
       },
       "weekend": {
-        "in": 1785,
-        "out": 2158
+        "in": 2343,
+        "out": 2294
       }
     },
     "SW7": {
       "weekday": {
-        "in": 1090,
-        "out": 2018
+        "in": 2380,
+        "out": 2217
       },
       "weekend": {
-        "in": 1024,
-        "out": 1530
+        "in": 1786,
+        "out": 1712
       }
     },
     "SW8": {
       "weekday": {
-        "in": 883,
-        "out": 1649
+        "in": 1795,
+        "out": 1871
       },
       "weekend": {
-        "in": 694,
-        "out": 1103
+        "in": 1262,
+        "out": 1261
       }
     },
     "TE1": {
       "weekday": {
-        "in": 9345,
-        "out": 7646
+        "in": 12447,
+        "out": 10296
       },
       "weekend": {
-        "in": 4644,
-        "out": 3972
+        "in": 4843,
+        "out": 4136
       }
     },
     "TE2": {
       "weekday": {
-        "in": 57420,
-        "out": 70028
+        "in": 57347,
+        "out": 69385
       },
       "weekend": {
-        "in": 48969,
-        "out": 55185
+        "in": 47904,
+        "out": 53459
       }
     },
     "TE3": {
       "weekday": {
-        "in": 14487,
-        "out": 13484
+        "in": 13414,
+        "out": 12518
       },
       "weekend": {
-        "in": 8999,
-        "out": 8291
+        "in": 8737,
+        "out": 8043
       }
     },
     "TE4": {
       "weekday": {
-        "in": 6222,
-        "out": 5984
+        "in": 5780,
+        "out": 5528
       },
       "weekend": {
-        "in": 5231,
-        "out": 4998
+        "in": 4780,
+        "out": 4592
       }
     },
     "TE5": {
       "weekday": {
-        "in": 7348,
-        "out": 7430
+        "in": 7189,
+        "out": 7127
       },
       "weekend": {
-        "in": 5492,
-        "out": 5476
+        "in": 5290,
+        "out": 5243
       }
     },
     "TE6": {
       "weekday": {
-        "in": 14061,
-        "out": 13074
+        "in": 12872,
+        "out": 12165
       },
       "weekend": {
-        "in": 9934,
-        "out": 9632
+        "in": 9585,
+        "out": 9296
       }
     },
     "TE7": {
       "weekday": {
-        "in": 7791,
-        "out": 7659
+        "in": 6816,
+        "out": 6668
       },
       "weekend": {
-        "in": 4996,
-        "out": 4928
+        "in": 4729,
+        "out": 4707
       }
     },
     "TE8": {
       "weekday": {
-        "in": 10509,
-        "out": 10399
+        "in": 10187,
+        "out": 9906
       },
       "weekend": {
-        "in": 10412,
-        "out": 9596
+        "in": 9665,
+        "out": 8995
       }
     },
     "TE9": {
       "weekday": {
-        "in": 11044,
-        "out": 9835
+        "in": 9898,
+        "out": 8933
       },
       "weekend": {
-        "in": 5132,
-        "out": 5076
+        "in": 4867,
+        "out": 4809
       }
     },
     "TE11": {
       "weekday": {
-        "in": 5372,
-        "out": 4918
+        "in": 4586,
+        "out": 4393
       },
       "weekend": {
-        "in": 3699,
-        "out": 3707
+        "in": 3189,
+        "out": 3366
       }
     },
     "TE12": {
       "weekday": {
-        "in": 5510,
-        "out": 5910
+        "in": 5258,
+        "out": 5655
       },
       "weekend": {
-        "in": 3826,
-        "out": 3904
+        "in": 3708,
+        "out": 3806
       }
     },
     "TE13": {
       "weekday": {
-        "in": 4865,
-        "out": 5248
+        "in": 4653,
+        "out": 5043
       },
       "weekend": {
-        "in": 3948,
-        "out": 4066
+        "in": 3781,
+        "out": 3988
       }
     },
     "TE14": {
       "weekday": {
-        "in": 60082,
-        "out": 64121
+        "in": 60626,
+        "out": 64367
       },
       "weekend": {
-        "in": 71975,
-        "out": 74103
+        "in": 72166,
+        "out": 74961
       }
     },
     "TE15": {
       "weekday": {
-        "in": 10407,
-        "out": 11093
+        "in": 9827,
+        "out": 10495
       },
       "weekend": {
-        "in": 9218,
-        "out": 9529
+        "in": 8509,
+        "out": 8838
       }
     },
     "TE16": {
       "weekday": {
-        "in": 8735,
-        "out": 8158
+        "in": 8087,
+        "out": 7428
       },
       "weekend": {
-        "in": 7637,
-        "out": 7373
+        "in": 6744,
+        "out": 6444
       }
     },
     "TE17": {
       "weekday": {
-        "in": 40250,
-        "out": 38337
+        "in": 38640,
+        "out": 36783
       },
       "weekend": {
-        "in": 19953,
-        "out": 19220
+        "in": 18849,
+        "out": 18147
       }
     },
     "TE18": {
       "weekday": {
-        "in": 12240,
-        "out": 11836
+        "in": 10596,
+        "out": 10458
       },
       "weekend": {
-        "in": 12395,
-        "out": 11889
+        "in": 9907,
+        "out": 9810
       }
     },
     "TE19": {
       "weekday": {
-        "in": 15824,
-        "out": 16266
+        "in": 14915,
+        "out": 15328
       },
       "weekend": {
-        "in": 3763,
-        "out": 3703
+        "in": 3304,
+        "out": 3158
       }
     },
     "TE20": {
       "weekday": {
-        "in": 7415,
-        "out": 6946
+        "in": 6841,
+        "out": 6588
       },
       "weekend": {
-        "in": 3797,
-        "out": 5327
+        "in": 3341,
+        "out": 4538
       }
     },
     "TE22": {
       "weekday": {
-        "in": 3122,
-        "out": 4225
+        "in": 1796,
+        "out": 2736
       },
       "weekend": {
-        "in": 6970,
-        "out": 8359
+        "in": 3830,
+        "out": 5402
       }
     },
     "TE23": {
       "weekday": {
-        "in": 2940,
-        "out": 3056
+        "in": 2928,
+        "out": 2969
       },
       "weekend": {
-        "in": 5709,
-        "out": 5834
+        "in": 3058,
+        "out": 2885
       }
     },
     "TE24": {
       "weekday": {
-        "in": 3674,
-        "out": 3608
+        "in": 3237,
+        "out": 3249
       },
       "weekend": {
-        "in": 3255,
-        "out": 3031
+        "in": 2829,
+        "out": 2862
       }
     },
     "TE25": {
       "weekday": {
-        "in": 3107,
-        "out": 3246
+        "in": 2877,
+        "out": 3001
       },
       "weekend": {
-        "in": 2813,
-        "out": 2786
+        "in": 2556,
+        "out": 2535
       }
     },
     "TE26": {
       "weekday": {
-        "in": 11712,
-        "out": 12138
+        "in": 11063,
+        "out": 11257
       },
       "weekend": {
-        "in": 13910,
-        "out": 13308
+        "in": 12338,
+        "out": 11883
       }
     },
     "TE27": {
       "weekday": {
-        "in": 7076,
-        "out": 6571
+        "in": 6144,
+        "out": 5754
       },
       "weekend": {
-        "in": 5175,
-        "out": 5219
+        "in": 4788,
+        "out": 4668
       }
     },
     "TE28": {
       "weekday": {
-        "in": 4472,
-        "out": 4819
+        "in": 3996,
+        "out": 4355
       },
       "weekend": {
-        "in": 3415,
-        "out": 3824
+        "in": 3189,
+        "out": 3527
       }
     },
     "TE29": {
       "weekday": {
-        "in": 4011,
-        "out": 3988
+        "in": 3773,
+        "out": 3672
       },
       "weekend": {
-        "in": 3319,
-        "out": 3380
+        "in": 3166,
+        "out": 3172
       }
     }
   }
