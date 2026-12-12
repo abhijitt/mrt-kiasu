@@ -110,6 +110,36 @@ try {
   const stops = parseCsv(readFileSync(join(dir, "stops.txt"), "utf8"));
   const trips = parseCsv(readFileSync(join(dir, "trips.txt"), "utf8"));
   const stopTimes = parseCsv(readFileSync(join(dir, "stop_times.txt"), "utf8"));
+  // The feed's own validity window. LTA republishes it, and a timetable whose
+  // window has closed is not a timetable for today; recording it is what lets
+  // validate-data say so before anyone notices the times are wrong.
+  const feedInfo = parseCsv(readFileSync(join(dir, "feed_info.txt"), "utf8"))[0] ?? {};
+  const isoOf = (yyyymmdd) =>
+    /^\d{8}$/.test(yyyymmdd ?? "")
+      ? `${yyyymmdd.slice(0, 4)}-${yyyymmdd.slice(4, 6)}-${yyyymmdd.slice(6, 8)}`
+      : null;
+  const validFrom = isoOf(feedInfo.feed_start_date);
+  const validUntil = isoOf(feedInfo.feed_end_date);
+
+  // Which services make up the timetable today. A service's name says what
+  // kind of day it runs on, but calendar.txt says WHEN, and the two used to
+  // be confused: the December 2026 feed carries the Downtown Line's weekday
+  // service twice, SERVICE_WD_DTL until 1 December and SERVICE_WD_DTL_NEW from
+  // the 2nd, and one-day specials for 5 and 6 December. Grouping by name
+  // alone merged all of them, so the "weekday" Downtown Line had both
+  // timetables' trains in it and every Saturday had a special's. Only the
+  // services running on the reference date count: today, held inside the
+  // feed's own window.
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Singapore" });
+  const notBefore = validFrom && validFrom > today ? validFrom : today;
+  const reference = validUntil && notBefore > validUntil ? validUntil : notBefore;
+  const calendar = parseCsv(readFileSync(join(dir, "calendar.txt"), "utf8"));
+  const active = new Set(
+    calendar
+      .filter((c) => (isoOf(c.start_date) ?? "") <= reference && reference <= (isoOf(c.end_date) ?? ""))
+      .map((c) => c.service_id),
+  );
+  const notRunning = calendar.filter((c) => !active.has(c.service_id)).map((c) => c.service_id);
 
   // stop_id carries a platform suffix (NS1_A); stop_code is the station code
   // printed on the signage, which is what the rest of the app keys on.
@@ -122,7 +152,7 @@ try {
   const tripInfo = new Map();
   for (const t of trips) {
     const kind = serviceKind(t.service_id);
-    if (!kind) continue;
+    if (!kind || !active.has(t.service_id)) continue;
     tripInfo.set(t.trip_id, {
       kind,
       headsign: t.trip_headsign?.trim() || null,
@@ -479,7 +509,14 @@ try {
         _source: {
           dataset: "GTFS Schedule (Train), LTA DataMall",
           endpoint: ENDPOINT,
+          // When LTA generated the download link, which is roughly when it
+          // was fetched; not when the feed itself was published.
           feedTimestamp: timestamp,
+          feedValidFrom: validFrom,
+          feedValidUntil: validUntil,
+          servicesAsOf: reference,
+          servicesUsed: [...active].sort(),
+          servicesSkipped: notRunning.sort(),
           importedAt: new Date().toISOString().slice(0, 10),
           derivation:
             "First and last are the earliest and latest departure_time in stop_times.txt for that station, grouped by service day (calendar.txt) and by trip_headsign. `towards` is the headsign the train actually displays, which is why the Circle Line reads Clockwise and the LRT loops read Inner and Outer — no derivation from station codes could produce those. `direction` maps that onto the app's asc/desc. Times past midnight are expressed by GTFS as 24:xx and later; they are wrapped for display but belong to the previous operating day.",
@@ -500,6 +537,9 @@ try {
   const stationCount = Object.keys(out).length;
   console.log(`train-times.json: ${stationCount} stations`);
   console.log(`  feed timestamp: ${timestamp}`);
+  console.log(`  feed valid: ${validFrom ?? "?"} to ${validUntil ?? "?"}`);
+  console.log(`  services running on ${reference}: ${[...active].sort().join(", ")}`);
+  if (notRunning.length) console.log(`  not running then, so left out: ${notRunning.sort().join(", ")}`);
   console.log(`  stop_times rows skipped (no headsign or unknown stop): ${skipped}`);
   const pct = departureCount ? ((shortWorkings / departureCount) * 100).toFixed(1) : "0";
   console.log(

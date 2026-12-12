@@ -2,6 +2,13 @@ import { describe, expect, it } from "vitest";
 import { planRoute, planRouteBetweenStations } from "./routing";
 import { GRAPH, RIDE_MINUTES, TRANSFER_MINUTES, neighbours, rideMinutes } from "./network";
 import { STATIONS, getStation } from "./stations";
+import trainTimes from "@/data/train-times.json";
+
+// Figures are read from the timetable rather than written in: LTA republishes
+// it, and a test that pins one feed's run times fails on the next with nothing
+// wrong. What these tests guard is how the figures are USED.
+const HOP = trainTimes.hopSeconds as Record<string, number>;
+const DWELL = trainTimes.dwellSeconds as Record<string, number>;
 
 /** Every station should be reachable from every other on a connected network. */
 function reachableFrom(start: string): Set<string> {
@@ -168,8 +175,7 @@ describe("planRouteBetweenStations", () => {
  */
 describe("ride costs come from the timetable", () => {
   it("prices a hop at its scheduled run time plus the dwell it ends in", () => {
-    // CC21 to CC22 is 120s in the feed, and every dwell on the network is 40s.
-    expect(rideMinutes("CC21", "CC22")).toBeCloseTo((120 + 40) / 60, 5);
+    expect(rideMinutes("CC21", "CC22")).toBeCloseTo((HOP["CC21|CC22"] + DWELL["CC22"]) / 60, 5);
   });
 
   it("charges the dwell of the station you pull into, each way", () => {
@@ -185,8 +191,16 @@ describe("ride costs come from the timetable", () => {
   });
 
   it("tells hops of different lengths apart", () => {
-    // The flat rate could not: TE3 to TE4 is 420s, TE12 to TE13 is 60s.
-    expect(rideMinutes("TE3", "TE4")).toBeGreaterThan(rideMinutes("TE12", "TE13") * 4);
+    // The flat rate could not. Whatever the feed says, a longer run must cost
+    // more than a shorter one into a station with the same dwell.
+    const runs = Object.entries(HOP)
+      .filter(([k]) => GRAPH.get(k.split("|")[0])?.some((e) => e.kind === "ride" && e.to === k.split("|")[1]))
+      .sort((a, b) => a[1] - b[1]);
+    const [shortest, longest] = [runs[0][0].split("|"), runs[runs.length - 1][0].split("|")];
+    expect(HOP[longest.join("|")]).toBeGreaterThan(HOP[shortest.join("|")] * 2);
+    expect(rideMinutes(longest[0], longest[1]) - DWELL[longest[1]] / 60).toBeGreaterThan(
+      rideMinutes(shortest[0], shortest[1]) - DWELL[shortest[1]] / 60,
+    );
   });
 
   it("reports a duration the graph would agree with", () => {
@@ -219,27 +233,43 @@ describe("ride costs come from the timetable", () => {
  */
 describe("hop times are kept per direction", () => {
   it("gives each way its own figure where the timetable does", () => {
-    const clockwise = rideMinutes("CC14", "CC15");
-    const other = rideMinutes("CC15", "CC14");
-    expect(clockwise).not.toBeCloseTo(other, 5);
-    // Dwell is the same at both ends, so the gap is the run time itself.
-    expect(Math.abs(clockwise - other) * 60).toBeCloseTo(60, 5);
+    // Every adjacent pair the feed times differently each way must come out
+    // differently, by exactly the difference in run and arriving dwell.
+    let checked = 0;
+    for (const [key, run] of Object.entries(HOP)) {
+      const [a, b] = key.split("|");
+      const back = HOP[`${b}|${a}`];
+      if (back === undefined || back === run) continue;
+      if (!GRAPH.get(a)?.some((e) => e.kind === "ride" && e.to === b)) continue;
+      expect(rideMinutes(a, b) * 60, key).toBeCloseTo(run + (DWELL[b] ?? 0), 5);
+      expect(rideMinutes(b, a) * 60, `${b}|${a}`).toBeCloseTo(back + (DWELL[a] ?? 0), 5);
+      checked++;
+    }
+    expect(checked).toBeGreaterThan(0);
   });
 
   it("agrees both ways where the timetable does", () => {
-    expect(rideMinutes("EW20", "EW21")).toBeCloseTo(rideMinutes("EW21", "EW20"), 5);
+    // A pair timed the same each way differs only by the dwell it pulls into.
+    const same = Object.entries(HOP).find(([k, run]) => {
+      const [a, b] = k.split("|");
+      return HOP[`${b}|${a}`] === run && GRAPH.get(a)?.some((e) => e.kind === "ride" && e.to === b);
+    });
+    expect(same).toBeDefined();
+    const [a, b] = same![0].split("|");
+    expect((rideMinutes(a, b) - rideMinutes(b, a)) * 60).toBeCloseTo((DWELL[b] ?? 0) - (DWELL[a] ?? 0), 5);
   });
 
   it("falls back to the other direction rather than to the flat rate", () => {
-    // Nothing should reach RIDE_MINUTES except the one pair with no figure at
-    // all; a pair ridden only one way must borrow from that way.
-    let flat = 0;
+    // Only a pair the feed never times, either way, may cost RIDE_MINUTES; a
+    // pair ridden only one way must borrow that way's figure. Checked by what
+    // the feed holds rather than by cost: a real run plus dwell can land on
+    // RIDE_MINUTES exactly, as CC24 to CC23 does in the December 2026 feed.
     for (const [from, edges] of GRAPH)
-      for (const e of edges)
-        if (e.kind === "ride" && Math.abs(e.cost - RIDE_MINUTES) < 1e-9) {
-          expect(`${from}|${e.to}`).toMatch(/^(CG1\|EW4|EW4\|CG1)$/);
-          flat++;
-        }
-    expect(flat).toBe(2);
+      for (const e of edges) {
+        if (e.kind !== "ride") continue;
+        const run = HOP[`${from}|${e.to}`] ?? HOP[`${e.to}|${from}`];
+        if (run === undefined) expect(e.cost, `${from}|${e.to}`).toBe(RIDE_MINUTES);
+        else expect(e.cost * 60, `${from}|${e.to}`).toBeCloseTo(run + (DWELL[e.to] ?? 0), 5);
+      }
   });
 });
