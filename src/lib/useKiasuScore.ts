@@ -50,18 +50,66 @@ function commit(next: KiasuScore): void {
   for (const l of listeners) l();
 }
 
+const COUNTED_KEY = "mrt-kiasu:score-counted";
+
+/**
+ * Claims a route for counting, once per browser session.
+ *
+ * Returns false when this route was already counted, so the same trip is not
+ * counted again by a reload, by going back to it, or by React running the
+ * effect twice in development. It is per session rather than forever, because
+ * planning the same commute again tomorrow is a new trip. If session storage
+ * is unavailable, an in-memory set does the same job for this page's life.
+ */
+const countedInMemory = new Set<string>();
+
+function claimRoute(routeKey: string): boolean {
+  if (countedInMemory.has(routeKey)) return false;
+  try {
+    const raw = window.sessionStorage.getItem(COUNTED_KEY);
+    const counted: string[] = raw ? (JSON.parse(raw) as string[]) : [];
+    if (counted.includes(routeKey)) {
+      countedInMemory.add(routeKey);
+      return false;
+    }
+    counted.push(routeKey);
+    window.sessionStorage.setItem(COUNTED_KEY, JSON.stringify(counted));
+  } catch {
+    // Blocked or corrupt storage: fall back to the in-memory set alone.
+  }
+  countedInMemory.add(routeKey);
+  return true;
+}
+
 export function useKiasuScore() {
   const score = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
-  const record = useCallback((seconds: number) => {
+  /**
+   * Counts one planned trip, made of the walking saved on each of its legs.
+   * `routeKey` identifies the trip, so seeing it again does not count twice.
+   */
+  const record = useCallback((routeKey: string, legSeconds: readonly number[]) => {
     const today = new Date().toISOString().slice(0, 10);
-    const next = addJourney(getSnapshot(), seconds, today);
+    const next = addJourney(getSnapshot(), legSeconds, today);
     // addJourney returns the same object when it rejects the input, so a
-    // rejected figure writes nothing and notifies nobody.
-    if (next !== getSnapshot()) commit(next);
+    // rejected figure writes nothing, notifies nobody, and does not use up
+    // the route's one count.
+    if (next === getSnapshot()) return;
+    if (!claimRoute(routeKey)) return;
+    commit(next);
   }, []);
 
-  const reset = useCallback(() => commit(EMPTY_SCORE), []);
+  const reset = useCallback(() => {
+    // A reset starts the count over, so routes already seen this session may
+    // be counted again rather than silently ignored.
+    countedInMemory.clear();
+    try {
+      window.sessionStorage.removeItem(COUNTED_KEY);
+    } catch {
+      // Nothing stored to clear.
+    }
+    commit(EMPTY_SCORE);
+  }, []);
 
   return { score, record, reset };
 }

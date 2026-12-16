@@ -85,7 +85,6 @@ function Guidance({
   preference,
   showPreferenceNote,
   targetMissed,
-  legKey,
   doorSide,
   arrivalDoor,
   features,
@@ -108,8 +107,6 @@ function Guidance({
    * labelled for display. Null when we matched it, or when none was asked for.
    */
   targetMissed: string | null;
-  /** Identifies this leg, so revisiting a route does not count it twice. */
-  legKey: string;
   /** Which side the doors open where you board — it orients the diagram. */
   doorSide?: "left" | "right";
   /** The arrival note, rendered under the diagram it refers to. */
@@ -117,23 +114,9 @@ function Guidance({
 }) {
   const t = useT();
   const { settings } = useSettings();
-  const { record } = useKiasuScore();
   // Per leg, because each card explains its own door.
   const [showDetails, setShowDetails] = useState(false);
   const detailsId = useId();
-
-  // Above the early return, because hooks must run in the same order on every
-  // render. The figure is recomputed here rather than reused below so this
-  // does not depend on where the render happens to bail out.
-  const savedForScore =
-    feature?.offsetM !== undefined ? secondsSaved(feature.offsetM, line) : null;
-
-  useEffect(() => {
-    if (savedForScore !== null && savedForScore > 0) record(savedForScore);
-    // Keyed on the leg alone: a re-render from a settings tweak or a language
-    // switch must not count the same walk again.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [legKey]);
 
   if (!feature) {
     return (
@@ -448,6 +431,48 @@ export function RouteScreen(p: Props) {
 
   const preference = settings.preferredExitMode;
   const prefersLift = usePrefersLift();
+  const { record } = useKiasuScore();
+
+  // One axis. On the last leg you are heading for an exit; at an
+  // interchange you are heading for the next line. The data no longer
+  // distinguishes the two, so neither does the lookup — an escalator
+  // recorded as serving both is found by either question.
+  //
+  // The next line is asked for with its direction, because at a
+  // stacked interchange the two directions are different levels
+  // reached by different escalators. A record naming only the line
+  // still answers, so this narrows nothing that was not recorded.
+  //
+  // A function rather than inline in the cards, because the kiasu score
+  // needs the same answer for every leg at once.
+  function planLeg(i: number, exit: string | null) {
+    const leg = p.legs[i];
+    const isFinalLeg = i === p.legs.length - 1;
+    const nextLeg = p.legs[i + 1];
+    const target = isFinalLeg
+      ? exit
+      : nextLeg
+        ? transferTarget(nextLeg.line, nextLeg.direction)
+        : null;
+    const targeted = target ? chooseFeature(leg.features, preference, target) : null;
+    const feature = targeted ?? chooseFeature(leg.features, preference, null);
+    return { target, targeted, feature };
+  }
+
+  // The whole route counts as one trip, made of what each leg saves. It waits
+  // for settings to load, so the figure uses the commuter's own preference
+  // rather than the default, and is keyed on the route alone: a settings tweak
+  // or a language switch must not count the same walk again.
+  const routeKey = `${p.originName}|${p.destinationName}`;
+  useEffect(() => {
+    if (!loaded) return;
+    const legSeconds = p.legs.map((leg, i) => {
+      const { feature } = planLeg(i, null);
+      return feature?.offsetM !== undefined ? (secondsSaved(feature.offsetM, leg.line) ?? 0) : 0;
+    });
+    record(routeKey, legSeconds);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [routeKey, loaded]);
 
   return (
     <div className="min-h-dvh">
@@ -500,23 +525,7 @@ export function RouteScreen(p: Props) {
         const isFinalLeg = i === p.legs.length - 1;
         const nextLeg = p.legs[i + 1];
         const line = LINES[leg.line];
-
-        // One axis. On the last leg you are heading for an exit; at an
-        // interchange you are heading for the next line. The data no longer
-        // distinguishes the two, so neither does the lookup — an escalator
-        // recorded as serving both is found by either question.
-        //
-        // The next line is asked for with its direction, because at a
-        // stacked interchange the two directions are different levels
-        // reached by different escalators. A record naming only the line
-        // still answers, so this narrows nothing that was not recorded.
-        const target = isFinalLeg
-          ? selectedExit
-          : nextLeg
-            ? transferTarget(nextLeg.line, nextLeg.direction)
-            : null;
-        const targeted = target ? chooseFeature(leg.features, preference, target) : null;
-        const feature = targeted ?? chooseFeature(leg.features, preference, null);
+        const { target, targeted, feature } = planLeg(i, selectedExit);
         const targetMissed =
           target && !targeted && feature
             ? isFinalLeg
@@ -598,7 +607,6 @@ export function RouteScreen(p: Props) {
               targetMissed={targetMissed}
               features={leg.features}
               target={target}
-              legKey={`${p.originName}|${p.destinationName}|${i}`}
               doorSide={leg.boardingSide ?? undefined}
               arrivalDoor={
                 settings.kiasuLevel === "gao" && leg.doorSide ? (
