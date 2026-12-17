@@ -8,6 +8,8 @@ vi.mock("server-only", () => ({}));
 const { indexedRoutes, isIndexedRoute } = await import("@/lib/indexed-routes");
 const { newestOf, stationModified } = await import("@/lib/last-modified");
 const { proxy } = await import("@/proxy");
+const { default: sitemap } = await import("@/app/sitemap");
+const { default: robots } = await import("@/app/robots");
 
 describe("one listed page per interchange", () => {
   it("has every code at a station name the same canonical", () => {
@@ -116,6 +118,34 @@ describe("the proxy settles existence before anything streams", () => {
     for (const path of ["/station/EW8", "/station/CC9", "/line/EWL", "/route/paya-lebar/bugis"]) {
       const r = run(path);
       expect(r.headers.get("x-middleware-next"), path).toBe("1");
+    }
+  });
+});
+
+describe("the sitemap agrees with robots on every deployment", () => {
+  it("lists the indexed routes on production, and robots points to it", () => {
+    vi.stubEnv("NEXT_PUBLIC_VERCEL_ENV", "production");
+    try {
+      const urls = sitemap().map((e) => e.url);
+      expect(urls.filter((u) => u.includes("/route/")).length).toBe(indexedRoutes().length);
+      expect(robots().sitemap).toBeDefined();
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
+
+  it("lists nothing where every page is noindex and robots disallows all", () => {
+    // Beta and pull-request previews. The 16 Dec review found beta's sitemap
+    // offering 350 routes to index while every one of them said noindex.
+    for (const env of ["preview", "development", ""]) {
+      vi.stubEnv("NEXT_PUBLIC_VERCEL_ENV", env);
+      try {
+        expect(sitemap(), env || "unset").toEqual([]);
+        expect(robots().rules).toEqual({ userAgent: "*", disallow: "/" });
+        expect(robots().sitemap).toBeUndefined();
+      } finally {
+        vi.unstubAllEnvs();
+      }
     }
   });
 });

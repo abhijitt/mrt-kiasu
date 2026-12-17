@@ -169,7 +169,18 @@ function Guidance({
           <span className="font-pixel text-base text-fg-muted">
             / {position.totalCars}
           </span>
-          {!isEstimate && (
+          {isEstimate ? (
+            // At every level, beside the number it qualifies. About nine in
+            // ten answers are estimates, and the 16 Dec review found kopi
+            // stating each of them as plainly as a surveyed door: the only
+            // mark was the whole-car highlight, which reads as emphasis.
+            <span
+              className="pixel-box-sm font-pixel ml-auto px-2 py-1 text-[10px] uppercase"
+              style={{ borderColor: "var(--candidate)", color: "var(--candidate)" }}
+            >
+              {t("route.estimateTitle")}
+            </span>
+          ) : (
             <span className="font-pixel ml-auto text-xs text-fg">
               {t("route.door", {
                 ordinal: ORDINALS[position.doorInCar - 1] ?? position.doorInCar,
@@ -387,10 +398,17 @@ function Guidance({
         </div>
       )}
 
-      {/* Gao only, by request: kopi carries the answer and nothing around it.
-          The whole-car highlight on the diagram is now the only thing marking
-          an estimate as an estimate at that level. */}
-      {!gao ? null : isEstimate ? (
+      {/* Kopi carries the answer and little around it, but not so little that
+          a guess reads as a fact: one plain line says the car is a best guess.
+          Verified answers need no line there, since the car number already
+          reads as certain and is. Gao keeps the full explanation below. */}
+      {!gao ? (
+        isEstimate ? (
+          <p className="mt-2 text-xs leading-relaxed text-fg-muted">
+            {t("route.estimateKopi")}
+          </p>
+        ) : null
+      ) : isEstimate ? (
         <p className="mt-2 text-xs leading-relaxed text-fg-faint">
           <span className="font-pixel uppercase" style={{ color: "var(--candidate)" }}>
             {t("route.estimateTitle")}
@@ -457,6 +475,32 @@ export function RouteScreen(p: Props) {
     const targeted = target ? chooseFeature(leg.features, preference, target) : null;
     const feature = targeted ?? chooseFeature(leg.features, preference, null);
     return { target, targeted, feature };
+  }
+
+  /**
+   * What choosing an exit changed, said where the choice is made.
+   *
+   * The exit list sits below every leg card, so the car it re-targets is a
+   * screen or more above it. The 16 Dec review tapped exits and saw nothing
+   * change, though the last card had moved: from Jurong East, Dhoby Ghaut's
+   * Exit D is car 1 and Exit C car 3. This line answers in place, and is a
+   * live region so a screen reader hears the new car too.
+   */
+  let exitResult: string | null = null;
+  const lastIndex = p.legs.length - 1;
+  const lastLeg = p.legs[lastIndex];
+  if (selectedExit && lastLeg) {
+    const exit = t("route.exitLabel", { code: selectedExit });
+    const { targeted } = planLeg(lastIndex, selectedExit);
+    if (targeted) {
+      const at = toCarPosition(targeted.doorIndex, lastLeg.line, lastLeg.direction);
+      exitResult = t(
+        targeted.confidence === "estimate" ? "route.exitResultEstimate" : "route.exitResult",
+        { exit, car: at.car, total: at.totalCars },
+      );
+    } else {
+      exitResult = t("route.exitResultMissed", { exit });
+    }
   }
 
   // The whole route counts as one trip, made of what each leg saves. It waits
@@ -581,9 +625,17 @@ export function RouteScreen(p: Props) {
               )}
               <span>
                 {isFinalLeg
-                  ? t("route.standHereFor", {
-                      target: t(`mode.${preference}.target` as MessageKey),
-                    })
+                  ? // Named once an exit is chosen and something leads there, so
+                    // the heading changes with the car under it. Left alone when
+                    // nothing does: the car below is then the default answer,
+                    // and calling it the way to that exit would be false.
+                    selectedExit && targeted
+                    ? t("route.standHereForExit", {
+                        exit: t("route.exitLabel", { code: selectedExit }),
+                      })
+                    : t("route.standHereFor", {
+                        target: t(`mode.${preference}.target` as MessageKey),
+                      })
                   : t("route.standHereChange", {
                       line: nextLeg ? lineName(nextLeg.line) : "",
                     })}
@@ -671,12 +723,19 @@ export function RouteScreen(p: Props) {
         )}
         <div className="mt-3">
           {p.destinationExits.length > 0 ? (
-            <ExitPicker
-              exits={p.destinationExits}
-              landmarks={p.destinationLandmarks}
-              selected={selectedExit}
-              onSelect={setSelectedExit}
-            />
+            <>
+              <ExitPicker
+                exits={p.destinationExits}
+                landmarks={p.destinationLandmarks}
+                selected={selectedExit}
+                onSelect={setSelectedExit}
+              />
+              {/* Always rendered, so the live region exists before the first
+                  choice and a screen reader announces the change into it. */}
+              <p aria-live="polite" className="mt-3 text-sm leading-relaxed text-fg empty:hidden">
+                {exitResult}
+              </p>
+            </>
           ) : (
             <p className="text-sm text-fg-muted">{t("route.noExits")}</p>
           )}
