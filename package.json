@@ -22,6 +22,7 @@
     "build:map": "node scripts/build-map-data.mjs",
     "build:schematic": "node scripts/build-schematic.mjs",
     "import:times": "node scripts/import-train-times.mjs",
+    "check:times": "node scripts/check-train-times-feed.mjs",
     "import:fares": "node scripts/import-fare-distances.mjs",
     "import:layouts": "node scripts/import-platform-layouts.mjs",
     "import:holidays": "node scripts/import-holidays.mjs",
