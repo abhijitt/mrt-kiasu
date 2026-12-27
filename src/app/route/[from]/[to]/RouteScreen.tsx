@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { Hud } from "@/components/Hud";
 import { ExitPicker } from "@/components/ExitPicker";
@@ -445,7 +446,21 @@ export function RouteScreen(p: Props) {
   const { t, locale } = useI18n();
   const lineName = useLineName();
   const { settings, loaded } = useSettings();
-  const [selectedExit, setSelectedExit] = useState<string | null>(null);
+  // The chosen exit lives in the address, so a copied link (?exit=B) opens
+  // with that exit picked. A code the station does not have is ignored rather
+  // than shown as a choice nobody can make.
+  const searchParams = useSearchParams();
+  const linkedExit = searchParams.get("exit");
+  const selectedExit =
+    p.destinationExits.find((code) => code.toUpperCase() === linkedExit?.toUpperCase()) ?? null;
+  function setSelectedExit(code: string | null) {
+    const url = new URL(window.location.href);
+    if (code) url.searchParams.set("exit", code);
+    else url.searchParams.delete("exit");
+    // replaceState, not push: picking exits is not a trail Back should walk.
+    // Next syncs useSearchParams with it, so this re-renders the advice.
+    window.history.replaceState(null, "", url);
+  }
 
   const preference = settings.preferredExitMode;
   const prefersLift = usePrefersLift();
