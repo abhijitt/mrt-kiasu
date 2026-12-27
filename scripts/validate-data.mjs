@@ -619,12 +619,18 @@ async function main() {
     }
     return fareBands.bands.adult.at(-1)[2];
   };
+  // LTA's fares were recorded on the day of the import, under the table in
+  // force then. Once a newer table takes over, today's bands no longer price
+  // what LTA charged that day; the band price the import recorded beside it
+  // ("ours") still does, and the exception is the gap between the two.
+  const pricedUnderCurrent = (fareDistances._source?.fetched ?? "") >= fareBands._source.effective;
+  const bandAtImport = (m) => (pricedUnderCurrent ? adultBand(m.units) : m.ours);
   const unexplained = (fareDistances._fareMismatches ?? []).filter(
-    (m) => adultBand(m.units) + (exceptionPairs[m.pair]?.adult ?? 0) !== m.theirs,
+    (m) => bandAtImport(m) + (exceptionPairs[m.pair]?.adult ?? 0) !== m.theirs,
   );
   for (const m of unexplained) {
     warnings.push(
-      `fare-distances: ${m.pair} costs ${m.theirs} at LTA against ${adultBand(m.units)} from the band ` +
+      `fare-distances: ${m.pair} costs ${m.theirs} at LTA against ${bandAtImport(m)} from the band ` +
         `table, and no fare exception explains it — re-check before trusting the band table`,
     );
   }

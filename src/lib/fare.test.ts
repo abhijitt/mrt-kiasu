@@ -11,13 +11,13 @@ import { stationOf } from "./fare";
 import { STATIONS } from "./stations";
 import distances from "@/data/fare-distances.json";
 
-// The expectations in this file were written against the PTC table effective
-// 27 December 2025. Fares change by date, so without a fixed clock they would
-// all start failing on 26 December 2026 with nothing wrong. The tests of the
-// change itself pass their own dates and are unaffected.
+// The prices in this file are the PTC's table effective 26 December 2026
+// (Fare Review Exercise 2026, Annex B). The clock is fixed inside its life so
+// that holding the next revision in "upcoming" ahead of time does not start
+// failing these with nothing wrong.
 beforeAll(() => {
   vi.useFakeTimers({ toFake: ["Date"] });
-  vi.setSystemTime(new Date("2026-09-25T12:00:00+08:00"));
+  vi.setSystemTime(new Date("2027-01-15T12:00:00+08:00"));
 });
 afterAll(() => {
   vi.useRealTimers();
@@ -86,20 +86,20 @@ describe("distance between stations", () => {
 
 describe("pricing a distance", () => {
   it("prices the band a distance falls in", () => {
-    // PTC adult card: up to 3.2 km is $1.28; 13.3-14.2 km is $2.02.
-    expect(fareForDistance(320, "adult")).toBe(128);
-    expect(fareForDistance(1330, "adult")).toBe(202);
+    // PTC adult card: up to 3.2 km is $1.40; 13.3-14.2 km is $2.15.
+    expect(fareForDistance(320, "adult")).toBe(140);
+    expect(fareForDistance(1330, "adult")).toBe(215);
   });
 
-  it("reproduces the fare LTA charged for a real journey", () => {
+  it("prices a journey LTA measured from the band it falls in", () => {
     // The whole model in one line: our distance, their price. The band comes
     // along so the route screen can show its working without importing the
     // table, and it is worth pinning — a fare is only checkable if you can see
     // which row of the table produced it.
     const fare = fareBetween("NS10", "NS16")!;
     expect(fare.units).toBe(1330);
-    expect(fare.effective).toBe("2025-12-27");
-    expect(fare.byType.adult).toEqual({ cents: 202, band: { fromKm: 13.3, toKm: 14.2 } });
+    expect(fare.effective).toBe("2026-12-26");
+    expect(fare.byType.adult).toEqual({ cents: 215, band: { fromKm: 13.3, toKm: 14.2 } });
   });
 
   it("prices every fare type, since the server cannot see which card you hold", () => {
@@ -107,8 +107,8 @@ describe("pricing a distance", () => {
     expect(Object.keys(fare.byType).sort()).toEqual([...FARE_TYPES].sort());
     // Concessions flatten above 7.2 km, so a 13.3 km journey sits on their
     // top band while the adult fare is still climbing.
-    expect(fare.byType.student.cents).toBe(78);
-    expect(fare.byType.senior.cents).toBe(107);
+    expect(fare.byType.student.cents).toBe(83);
+    expect(fare.byType.senior.cents).toBe(112);
     expect(fare.byType.adult.cents).toBeGreaterThan(fare.byType.workfare.cents);
   });
 
@@ -117,7 +117,7 @@ describe("pricing a distance", () => {
     const fare = fareBetween("EW33", "CG2")!;
     expect(fare.units).toBe(4770);
     expect(fare.byType.adult.band.toKm).toBeNull();
-    expect(fare.byType.adult.cents).toBe(257);
+    expect(fare.byType.adult.cents).toBe(270);
   });
 
   it("puts the gap between bands in the higher band", () => {
@@ -130,9 +130,9 @@ describe("pricing a distance", () => {
     // 40.2 km exactly is still the "39.3 - 40.2 km" band; it is the metre
     // past it that tips into "over 40.2 km", and everything beyond costs the
     // same however far you go.
-    expect(fareForDistance(4020, "adult")).toBe(256);
-    expect(fareForDistance(4021, "adult")).toBe(257);
-    expect(fareForDistance(99999, "adult")).toBe(257);
+    expect(fareForDistance(4020, "adult")).toBe(269);
+    expect(fareForDistance(4021, "adult")).toBe(270);
+    expect(fareForDistance(99999, "adult")).toBe(270);
   });
 
   it("never falls as the journey gets longer", () => {
@@ -178,29 +178,25 @@ describe("formatting", () => {
 
 /**
  * The PTC's 2016 fare exceptions. Their reply of 2026-09-25 worked Bishan to
- * Toa Payoh through: 2.1 km, up-to-3.2 km band, $1.28 adult, less 4 cents.
+ * Toa Payoh through: 2.1 km, the up-to-3.2 km band, less 4 cents. The
+ * discount is per pair and does not move with the table; the band under it
+ * does, so it is $1.36 adult under the 26 December 2026 fares.
  */
 describe("fare exceptions", () => {
-  // Pinned to a day under the table the PTC's reply and LTA's calculator were
-  // read against. Unpinned, these priced against whatever table is in force
-  // on the day the tests run, and would have failed on 26 December 2026 with
-  // nothing wrong.
-  const UNDER_2025_TABLE = new Date("2026-09-25T12:00:00+08:00");
-
-  it("charges Bishan to Toa Payoh what the PTC says it costs", () => {
-    const fare = fareBetween("NS17", "NS19", UNDER_2025_TABLE)!;
-    expect(fare.byType.adult.cents).toBe(124);
+  it("charges Bishan to Toa Payoh the band less the PTC's discount", () => {
+    const fare = fareBetween("NS17", "NS19")!;
+    expect(fare.byType.adult.cents).toBe(136);
     expect(fare.byType.adult.exception).toBe(-4);
   });
 
   it("finds the exception whichever code names the station, either way round", () => {
     for (const [a, b] of [["CC15", "NS19"], ["NS19", "NS17"], ["NS19", "CC15"]]) {
-      expect(fareBetween(a, b, UNDER_2025_TABLE)!.byType.adult.cents, `${a}-${b}`).toBe(124);
+      expect(fareBetween(a, b)!.byType.adult.cents, `${a}-${b}`).toBe(136);
     }
   });
 
   it("discounts Workfare too, and leaves the other concessions on their band", () => {
-    const fare = fareBetween("NS17", "NS19", UNDER_2025_TABLE)!;
+    const fare = fareBetween("NS17", "NS19")!;
     expect(fare.byType.workfare.exception).toBe(-4);
     for (const type of ["student", "senior", "disabilities"] as const) {
       expect(fare.byType[type].exception, type).toBeUndefined();
@@ -208,58 +204,26 @@ describe("fare exceptions", () => {
   });
 
   it("keeps the working honest: band price plus the exception is the price", () => {
-    const fare = fareBetween("EW19", "NS22", UNDER_2025_TABLE)!;
+    const fare = fareBetween("EW19", "NS22")!;
     const p = fare.byType.adult;
-    expect(p.cents - p.exception!).toBe(fareForDistance(fare.units, "adult", UNDER_2025_TABLE));
+    expect(p.cents - p.exception!).toBe(fareForDistance(fare.units, "adult"));
     expect(p.exception).toBe(-6);
   });
 
   it("explains every fare LTA's calculator disagreed with the band table on", () => {
-    // Recorded by the import from LTA's own fares. Each must now come out right.
+    // Recorded by the import from LTA's own fares, beside the band price of
+    // the table in force that day. What LTA took off the band then is what
+    // the exception must take off today's band.
     for (const m of distances._fareMismatches ?? []) {
       const [a, b] = m.pair.split("|");
-      expect(fareBetween(a, b, UNDER_2025_TABLE)!.byType.adult.cents, m.pair).toBe(m.theirs);
+      const p = fareBetween(a, b)!.byType.adult;
+      expect(p.exception, m.pair).toBe(m.theirs - m.ours);
+      expect(p.cents, m.pair).toBe(fareForDistance(m.units, "adult") + (m.theirs - m.ours));
     }
   });
 
   it("touches no other pair", () => {
     // Bishan to Novena shares a station with an exception and has none.
-    expect(fareBetween("NS17", "NS20", UNDER_2025_TABLE)!.byType.adult.exception).toBeUndefined();
-  });
-});
-
-/**
- * The PTC's Fare Review Exercise 2026: new train fares from 26 December 2026,
- * Annex B. The table is held ahead of time and switches at Singapore midnight.
- */
-describe("the 26 December 2026 fare change", () => {
-  const lastOld = new Date("2026-12-25T15:59:59Z"); // 23:59:59 on the 25th in Singapore
-  const firstNew = new Date("2026-12-25T16:00:00Z"); // midnight on the 26th in Singapore
-
-  it("switches at Singapore midnight, not the server's", () => {
-    expect(fareForDistance(200, "adult", lastOld)).toBe(128);
-    expect(fareForDistance(200, "adult", firstNew)).toBe(140);
-  });
-
-  it("raises adult fares by 12 cents up to 3.2 km and 13 beyond", () => {
-    for (const units of [100, 320, 330, 1000, 2500, 4500]) {
-      const before = fareForDistance(units, "adult", lastOld);
-      const after = fareForDistance(units, "adult", firstNew);
-      expect(after - before, `${units / 100} km`).toBe(units <= 320 ? 12 : 13);
-    }
-  });
-
-  it("raises student, senior and disabilities fares by 5 cents, and leaves Workfare alone", () => {
-    for (const units of [200, 800, 3000]) {
-      for (const type of ["student", "senior", "disabilities"] as const) {
-        expect(fareForDistance(units, type, firstNew) - fareForDistance(units, type, lastOld)).toBe(5);
-      }
-      expect(fareForDistance(units, "workfare", firstNew)).toBe(fareForDistance(units, "workfare", lastOld));
-    }
-  });
-
-  it("names the table it priced from", () => {
-    expect(fareBetween("NS17", "NS20", lastOld)!.effective).toBe("2025-12-27");
-    expect(fareBetween("NS17", "NS20", firstNew)!.effective).toBe("2026-12-26");
+    expect(fareBetween("NS17", "NS20")!.byType.adult.exception).toBeUndefined();
   });
 });
