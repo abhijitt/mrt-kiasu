@@ -3,7 +3,8 @@
     "summaries": "English Wikipedia page summaries (REST API)",
     "facts": "English Wikipedia infobox fields (depth, platforms, structure)",
     "note": "Every entry links to the article it came from; nothing is paraphrased by us.",
-    "importedAt": "2026-08-24"
+    "importedAt": "2026-08-24",
+    "addedLater": "Xilin, Sungei Bedok and Bedok South (opened 2026-12-26) fetched 2026-12-27 with the same importer functions; every other entry is from the 2026-08-24 import."
   },
   "stations": {
     "Admiralty": {
@@ -1008,6 +1009,27 @@
       "summary": "one-north MRT station is an underground Mass Rapid Transit station on the Circle Line in Queenstown, Singapore. Located along Ayer Rajah Avenue underneath Fusionpolis One, the station serves the business park of one-north.",
       "url": "https://en.wikipedia.org/wiki/One-north_MRT_station",
       "title": "one-north MRT station",
+      "structure": "Underground"
+    },
+    "Xilin": {
+      "summary": "Xilin MRT station is an underground Mass Rapid Transit station on the Downtown Line in Singapore. Located in the Xilin subzone of Tampines, the station serves industries around Changi South, as well as the nearby Tanah Merah Country Club.",
+      "url": "https://en.wikipedia.org/wiki/Xilin_MRT_station",
+      "title": "Xilin MRT station",
+      "depth": "25 m below ground",
+      "structure": "Underground"
+    },
+    "Sungei Bedok": {
+      "summary": "Sungei Bedok MRT station is an underground Mass Rapid Transit interchange and terminal station on the Downtown and Thomson–East Coast Lines, located in the Bedok planning area of Singapore. It is east of where Upper East Coast Road becomes Bedok Road, and serves residents of the Eastwood estate.",
+      "url": "https://en.wikipedia.org/wiki/Sungei_Bedok_MRT_station",
+      "title": "Sungei Bedok MRT station",
+      "depth": "27 m below ground",
+      "structure": "Underground"
+    },
+    "Bedok South": {
+      "summary": "Bedok South MRT station is an underground Mass Rapid Transit station on the Thomson–East Coast Line in the Bedok planning area of Singapore. It is located next to Temasek Secondary School, at the intersection of Upper East Coast Road and Bedok South Road.",
+      "url": "https://en.wikipedia.org/wiki/Bedok_South_MRT_station",
+      "title": "Bedok South MRT station",
+      "depth": "22 m below ground",
       "structure": "Underground"
     }
   }

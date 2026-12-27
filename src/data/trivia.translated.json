@@ -3,7 +3,8 @@
     "method": "Machine translation via OpenRouter (anthropic/claude-opus-5)",
     "sourceContent": "English Wikipedia summaries and infobox values",
     "caveat": "Machine translated and not reviewed by native speakers. The English original remains the source of truth; each station page links to the Wikipedia article it came from.",
-    "generatedAt": "2026-08-24"
+    "generatedAt": "2026-08-24",
+    "addedLater": "Xilin, Sungei Bedok and Bedok South translated 2026-12-27 by Claude (claude-opus-5-5) in Claude Code, following the same rules as scripts/translate_content.py, without OpenRouter. Not reviewed by native speakers."
   },
   "locales": {
     "zh": {
@@ -643,6 +644,18 @@
       },
       "one-north": {
         "summary": "纬壹地铁站是位于新加坡女皇镇的环线地下地铁站。该站位于亚逸拉惹大道旁、Fusionpolis One地下，服务纬壹商业园。",
+        "structure": "地下"
+      },
+      "Xilin": {
+        "summary": "锡林地铁站是新加坡的一座地铁地下车站，位于滨海市区线。该站坐落于淡滨尼的锡林分区，服务樟宜南一带的工业区，以及邻近的丹那美拉乡村俱乐部。",
+        "structure": "地下"
+      },
+      "Sungei Bedok": {
+        "summary": "双溪勿洛地铁站是位于新加坡勿洛规划区的一座地铁地下转换站兼终点站，属滨海市区线与汤申—东海岸线。该站位于上东海岸路转为勿洛路之处以东，服务Eastwood住宅区的居民。",
+        "structure": "地下"
+      },
+      "Bedok South": {
+        "summary": "勿洛南地铁站是新加坡勿洛规划区的一座地铁地下车站，位于汤申—东海岸线。该站坐落于淡马锡中学旁，位于上东海岸路与勿洛南路交界处。",
         "structure": "地下"
       }
     },
@@ -1284,6 +1297,18 @@
       "one-north": {
         "summary": "Stesen MRT one-north ialah sebuah stesen Mass Rapid Transit bawah tanah di Laluan Circle di Queenstown, Singapura. Terletak di sepanjang Ayer Rajah Avenue di bawah Fusionpolis One, stesen ini melayani taman perniagaan one-north.",
         "structure": "Bawah tanah"
+      },
+      "Xilin": {
+        "summary": "Stesen MRT Xilin ialah stesen Mass Rapid Transit bawah tanah di Laluan Downtown di Singapura. Terletak di subzon Xilin di Tampines, stesen ini melayani kawasan industri di sekitar Changi South, serta Tanah Merah Country Club yang berdekatan.",
+        "structure": "Bawah tanah"
+      },
+      "Sungei Bedok": {
+        "summary": "Stesen MRT Sungei Bedok ialah stesen pertukaran dan stesen terminal Mass Rapid Transit bawah tanah di Laluan Downtown dan Laluan Thomson–East Coast, terletak di kawasan perancangan Bedok, Singapura. Stesen ini berada di sebelah timur tempat Upper East Coast Road menjadi Bedok Road, dan melayani penduduk estet Eastwood.",
+        "structure": "Bawah tanah"
+      },
+      "Bedok South": {
+        "summary": "Stesen MRT Bedok South ialah stesen Mass Rapid Transit bawah tanah di Laluan Thomson–East Coast di kawasan perancangan Bedok, Singapura. Ia terletak bersebelahan Temasek Secondary School, di persimpangan Upper East Coast Road dan Bedok South Road.",
+        "structure": "Bawah tanah"
       }
     },
     "ta": {
@@ -1923,6 +1948,18 @@
       },
       "one-north": {
         "summary": "ஒன்-நார்த் MRT நிலையம் சிங்கப்பூரின் குவீன்ஸ்டவுன் பகுதியில், சர்க்கிள் வழித்தடத்தில் அமைந்துள்ள ஒரு நிலத்தடி வெகுசன விரைவுப் போக்குவரத்து நிலையம். ஆயர் ராஜா அவென்யூவில் ஃபியூஷனோபோலிஸ் ஒன் கட்டிடத்தின் அடியில் அமைந்துள்ள இந்நிலையம், ஒன்-நார்த் வணிகப் பூங்காவுக்கு சேவை வழங்குகிறது.",
+        "structure": "நிலத்தடி"
+      },
+      "Xilin": {
+        "summary": "Xilin எம்ஆர்டி நிலையம், சிங்கப்பூரில் டவுன்டவுன் வழித்தடத்தில் அமைந்துள்ள ஒரு நிலத்தடி விரைவுப் பெருந்திரள் போக்குவரத்து நிலையம். தெம்பினிஸின் Xilin துணைப் பகுதியில் அமைந்துள்ள இந்நிலையம், சாங்கி சவுத் பகுதியைச் சுற்றியுள்ள தொழில்துறைகளுக்கும், அருகிலுள்ள தானா மேரா கன்ட்ரி கிளப்புக்கும் சேவை வழங்குகிறது.",
+        "structure": "நிலத்தடி"
+      },
+      "Sungei Bedok": {
+        "summary": "சுங்கை பிடோக் எம்ஆர்டி நிலையம், சிங்கப்பூரின் பிடோக் திட்டமிடல் பகுதியில் டவுன்டவுன் வழித்தடம் மற்றும் தாம்சன்–கிழக்குக் கடற்கரை வழித்தடத்தில் அமைந்துள்ள ஒரு நிலத்தடி விரைவுப் பெருந்திரள் போக்குவரத்து இடைமாற்று மற்றும் முனைய நிலையம். அப்பர் ஈஸ்ட் கோஸ்ட் சாலை பிடோக் சாலையாக மாறும் இடத்துக்குக் கிழக்கே அமைந்துள்ள இந்நிலையம், ஈஸ்ட்வுட் குடியிருப்புப் பகுதியில் வசிப்பவர்களுக்குச் சேவை வழங்குகிறது.",
+        "structure": "நிலத்தடி"
+      },
+      "Bedok South": {
+        "summary": "பிடோக் தெற்கு எம்ஆர்டி நிலையம், சிங்கப்பூரின் பிடோக் திட்டமிடல் பகுதியில் தாம்சன்–கிழக்குக் கடற்கரை வழித்தடத்தில் அமைந்துள்ள ஒரு நிலத்தடி விரைவுப் பெருந்திரள் போக்குவரத்து நிலையம். இது அப்பர் ஈஸ்ட் கோஸ்ட் சாலையும் பிடோக் சவுத் சாலையும் சந்திக்கும் இடத்தில், தெமாசெக் உயர்நிலைப் பள்ளிக்கு அருகில் அமைந்துள்ளது.",
         "structure": "நிலத்தடி"
       }
     }
