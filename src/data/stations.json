@@ -8,9 +8,10 @@
     "interchanges": "Derived: a station name with more than one official code.",
     "note": "Codes follow LTA signage. The Circle Line Extension was renumbered into the closed loop when Stage 6 opened: CE1 and CE2 are now CC34 and CC33. LTA's own station code file still lists the old codes and omits CC30-CC32 entirely, so those three come from LTA's GTFS Schedule (Train) feed, which carries the current numbering, with opening dates and Chinese names from Wikidata.",
     "stage6": "CC30 Keppel, CC31 Cantonment and CC32 Prince Edward Road: names and codes from LTA GTFS stops.txt; opened 2026-07-12 per Wikidata (P1619). Not in LTA's station exit dataset, so they carry no exits, like Punggol Coast and Hume. Applied by apply_stage6() in scripts/import_stations.py.",
+    "east2026": "DT36 Xilin, DT37/TE31 Sungei Bedok and TE30 Bedok South: names and codes from LTA GTFS stops.txt, Chinese names from Wikidata; opened 2026-12-26. Not in LTA's station code file yet. LTA's exit dataset has their exits, so the GTFS stop coordinate is not used. Applied by apply_east_2026() in scripts/import_stations.py.",
     "coord": "Only present where LTA's station exit dataset has no entry yet, so the map has somewhere to draw the station: the stop coordinate from LTA GTFS Schedule (Train). Everywhere else the map uses the mean of the real exits.",
     "exitSupplement": "An exit carrying a \"source\" field is not in LTA's exit dataset and was added from the sources recorded under _source.supplement in exits.json.",
-    "importedAt": "2026-12-12"
+    "importedAt": "2026-12-27"
   },
   "stations": [
     {
@@ -2384,6 +2385,65 @@
           "code": "G",
           "lng": 103.963049,
           "lat": 1.3350193
+        }
+      ],
+      "dataGaps": []
+    },
+    {
+      "code": "DT36",
+      "name": "Xilin",
+      "nameZh": "锡林",
+      "line": "DTL",
+      "lineName": "Downtown Line",
+      "opened": "2026-12-26",
+      "interchanges": [],
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9642673,
+          "lat": 1.3288293
+        },
+        {
+          "code": "2",
+          "lng": 103.9644403,
+          "lat": 1.3293511
+        },
+        {
+          "code": "3",
+          "lng": 103.9654623,
+          "lat": 1.3287903
+        }
+      ],
+      "dataGaps": []
+    },
+    {
+      "code": "DT37",
+      "name": "Sungei Bedok",
+      "nameZh": "双溪勿洛",
+      "line": "DTL",
+      "lineName": "Downtown Line",
+      "opened": "2026-12-26",
+      "interchanges": [
+        {
+          "code": "TE31",
+          "line": "TEL"
+        }
+      ],
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9556913,
+          "lat": 1.3196038
+        },
+        {
+          "code": "2",
+          "lng": 103.9554612,
+          "lat": 1.3200676
+        },
+        {
+          "code": "3",
+          "lng": 103.9581073,
+          "lat": 1.3209739
         }
       ],
       "dataGaps": []
@@ -6837,6 +6897,75 @@
           "code": "5",
           "lng": 103.9425844,
           "lat": 1.3128967
+        }
+      ],
+      "dataGaps": []
+    },
+    {
+      "code": "TE30",
+      "name": "Bedok South",
+      "nameZh": "勿洛南",
+      "line": "TEL",
+      "lineName": "Thomson-East Coast Line",
+      "opened": "2026-12-26",
+      "interchanges": [],
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9499661,
+          "lat": 1.3179778
+        },
+        {
+          "code": "2",
+          "lng": 103.9500728,
+          "lat": 1.3153923
+        },
+        {
+          "code": "3",
+          "lng": 103.948719,
+          "lat": 1.3149028
+        },
+        {
+          "code": "4",
+          "lng": 103.9480031,
+          "lat": 1.3170433
+        },
+        {
+          "code": "5",
+          "lng": 103.9476551,
+          "lat": 1.3174653
+        }
+      ],
+      "dataGaps": []
+    },
+    {
+      "code": "TE31",
+      "name": "Sungei Bedok",
+      "nameZh": "双溪勿洛",
+      "line": "TEL",
+      "lineName": "Thomson-East Coast Line",
+      "opened": "2026-12-26",
+      "interchanges": [
+        {
+          "code": "DT37",
+          "line": "DTL"
+        }
+      ],
+      "exits": [
+        {
+          "code": "1",
+          "lng": 103.9556913,
+          "lat": 1.3196038
+        },
+        {
+          "code": "2",
+          "lng": 103.9554612,
+          "lat": 1.3200676
+        },
+        {
+          "code": "3",
+          "lng": 103.9581073,
+          "lat": 1.3209739
         }
       ],
       "dataGaps": []

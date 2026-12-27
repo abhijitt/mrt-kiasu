@@ -11,7 +11,7 @@
  * Usage: node scripts/import-exits.mjs
  */
 
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -37,6 +37,33 @@ function parseStationName(raw) {
   const match = name.match(/^(.*?)\s+(MRT|LRT)\s+STATION$/i);
   if (!match) return { name: toTitleCase(name), kind: null };
   return { name: toTitleCase(match[1]), kind: match[2].toUpperCase() };
+}
+
+/**
+ * Since its 16 Dec 2026 update LTA's file names the stations it added last by
+ * code ("CC30", "DT37 / TE31") rather than as "KEPPEL MRT STATION". Read
+ * literally that makes a station called "Dt37 / Te31" and loses the real one,
+ * so a code is resolved to the name on the signs.
+ *
+ * Codes come from stations.json, and from CODE_NAMES for stations newer than
+ * it: those opened on 2026-12-26, named as in LTA GTFS Schedule (Train)
+ * stops.txt. Drop an entry once stations.json has it.
+ */
+const CODE_NAMES = { DT36: "Xilin", DT37: "Sungei Bedok", TE30: "Bedok South", TE31: "Sungei Bedok" };
+const CODE_LABEL = /^[A-Z]{2,3}\d+[A-Z]?(\s*\/\s*[A-Z]{2,3}\d+[A-Z]?)*$/i;
+
+async function loadCodeNames() {
+  const path = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "stations.json");
+  const { stations } = JSON.parse(await readFile(path, "utf8"));
+  return { ...Object.fromEntries(stations.map((s) => [s.code, s.name])), ...CODE_NAMES };
+}
+
+/** A code-named row's station, or null if any of its codes is unknown or they disagree. */
+function nameForCodes(raw, codeNames) {
+  const names = new Set(
+    String(raw).split("/").map((c) => codeNames[c.trim().toUpperCase()] ?? null),
+  );
+  return names.size === 1 && !names.has(null) ? [...names][0] : null;
 }
 
 function toTitleCase(s) {
@@ -129,12 +156,24 @@ async function main() {
 
   const stations = new Map();
   const skipped = [];
+  const codeNames = await loadCodeNames();
+  const unresolved = new Set();
 
   for (const f of features) {
     const props = f.properties ?? {};
     const coords = f.geometry?.coordinates;
     const code = normaliseExitCode(props.EXIT_CODE);
-    const { name, kind } = parseStationName(props.STATION_NA);
+    let { name, kind } = parseStationName(props.STATION_NA);
+    if (CODE_LABEL.test(String(props.STATION_NA ?? "").trim())) {
+      const resolved = nameForCodes(props.STATION_NA, codeNames);
+      if (!resolved) {
+        unresolved.add(String(props.STATION_NA));
+        continue;
+      }
+      // Keyed as LTA keys named rows: "<name>|MRT", or "|LRT" for an LRT-only station.
+      const lrtOnly = String(props.STATION_NA).split("/").every((c) => /^(BP|SE|SW|PE|PW|STC|PTC)\d/i.test(c.trim()));
+      ({ name, kind } = { name: resolved, kind: lrtOnly ? "LRT" : "MRT" });
+    }
 
     if (!code || !name || !Array.isArray(coords)) {
       skipped.push(props);
@@ -215,6 +254,11 @@ async function main() {
   );
   if (supplemented.length) console.log(`  supplemented: ${supplemented.join(", ")}`);
   if (skipped.length) console.warn(`  skipped ${skipped.length} malformed features`);
+  if (unresolved.size) {
+    // Loud, because a station silently missing its exits is the failure this guards.
+    console.error(`  unresolved station codes, exits dropped: ${[...unresolved].join(", ")}`);
+    process.exitCode = 1;
+  }
 }
 
 main().catch((err) => {

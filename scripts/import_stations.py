@@ -107,6 +107,37 @@ def apply_stage6(stations: list[dict]) -> list[dict]:
     return stations
 
 
+# Downtown Line 3 Extension and Thomson-East Coast Line Stage 5, opened
+# 2026-12-26: Xilin (DT36), Sungei Bedok (DT37/TE31) and Bedok South (TE30).
+# LTA's station-code file predates them. Codes, names and coordinates from
+# LTA GTFS Schedule (Train) stops.txt (feed of 2026-12-27); Chinese names
+# from Wikidata (Q18395717, Q18386327, Q18209229). TE31 has no stop row of
+# its own in GTFS: its platforms hang off DT37, so its coordinate is theirs.
+# Drop each entry once LTA publishes it.
+EAST_2026_ADDITIONS = [
+    {"code": "DT36", "name": "Xilin", "nameZh": "锡林", "line": "DTL",
+     "lineName": "Downtown Line", "coord": {"lat": 1.32877, "lng": 103.96488}},
+    {"code": "DT37", "name": "Sungei Bedok", "nameZh": "双溪勿洛", "line": "DTL",
+     "lineName": "Downtown Line", "coord": {"lat": 1.32094, "lng": 103.95811}},
+    {"code": "TE30", "name": "Bedok South", "nameZh": "勿洛南", "line": "TEL",
+     "lineName": "Thomson-East Coast Line", "coord": {"lat": 1.3168, "lng": 103.94952}},
+    {"code": "TE31", "name": "Sungei Bedok", "nameZh": "双溪勿洛", "line": "TEL",
+     "lineName": "Thomson-East Coast Line", "coord": {"lat": 1.32017, "lng": 103.95666}},
+]
+
+
+def apply_east_2026(stations: list[dict]) -> list[dict]:
+    """Adds the stations that opened on 2026-12-26. See above."""
+    have = {s["code"].upper() for s in stations}
+    for extra in EAST_2026_ADDITIONS:
+        if extra["code"] in have:
+            print(f"  east 2026: LTA now publishes {extra['code']} — dropping ours")
+            continue
+        stations.append(dict(extra))
+        print(f"  east 2026: added {extra['code']} {extra['name']}")
+    return stations
+
+
 def fetch(url: str) -> bytes:
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()
 
@@ -309,7 +340,7 @@ def opening_date_from_wikipedia(name: str, kind: str) -> str | None:
 
 
 def main() -> None:
-    lta = apply_stage6(load_lta_codes())
+    lta = apply_east_2026(apply_stage6(load_lta_codes()))
     dates_by_code, dates_by_name = load_wikidata()
 
     exits_payload = json.loads(EXITS.read_text())
@@ -400,6 +431,13 @@ def main() -> None:
                 "from LTA GTFS stops.txt; opened 2026-07-12 per Wikidata (P1619). Not in "
                 "LTA's station exit dataset, so they carry no exits, like Punggol Coast and "
                 "Hume. Applied by apply_stage6() in scripts/import_stations.py."
+            ),
+            "east2026": (
+                "DT36 Xilin, DT37/TE31 Sungei Bedok and TE30 Bedok South: names and codes "
+                "from LTA GTFS stops.txt, Chinese names from Wikidata; opened 2026-12-26. "
+                "Not in LTA's station code file yet. LTA's exit dataset has their exits, "
+                "so the GTFS stop coordinate is not used. Applied by apply_east_2026() in "
+                "scripts/import_stations.py."
             ),
             "coord": (
                 "Only present where LTA's station exit dataset has no entry yet, so the map "

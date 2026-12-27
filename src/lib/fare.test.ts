@@ -80,7 +80,7 @@ describe("distance between stations", () => {
       }
     }
     expect({ missing: missing.length, of: (stations.length * (stations.length - 1)) / 2 })
-      .toEqual({ missing: 0, of: 16836 });
+      .toEqual({ missing: 0, of: 17391 });
   });
 });
 

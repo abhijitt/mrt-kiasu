@@ -8,7 +8,7 @@
       "The escalator serving an exit is near where that exit surfaces."
     ],
     "warning": "These are estimates, not observations. They are labelled as such in the UI and must be replaced by field surveys before being trusted.",
-    "generatedAt": "2026-08-24"
+    "generatedAt": "2026-12-27"
   },
   "platforms": {
     "CC1:asc": [
@@ -642,8 +642,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 77 m along the line bearing from the station's exit centroid",
-        "offsetM": 77.5
+        "sourceNote": "Estimated: Exit A projected 78 m along the line bearing from the station's exit centroid",
+        "offsetM": 78.0
       },
       {
         "type": "exit",
@@ -653,8 +653,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -77 m along the line bearing from the station's exit centroid",
-        "offsetM": -77.5
+        "sourceNote": "Estimated: Exit B projected -78 m along the line bearing from the station's exit centroid",
+        "offsetM": -78.0
       }
     ],
     "CC8:desc": [
@@ -666,8 +666,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 77 m along the line bearing from the station's exit centroid",
-        "offsetM": 77.5
+        "sourceNote": "Estimated: Exit A projected 78 m along the line bearing from the station's exit centroid",
+        "offsetM": 78.0
       },
       {
         "type": "exit",
@@ -677,8 +677,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -77 m along the line bearing from the station's exit centroid",
-        "offsetM": -77.5
+        "sourceNote": "Estimated: Exit B projected -78 m along the line bearing from the station's exit centroid",
+        "offsetM": -78.0
       }
     ],
     "CC9:asc": [
@@ -690,8 +690,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 47 m along the line bearing from the station's exit centroid",
-        "offsetM": 46.8
+        "sourceNote": "Estimated: Exit A projected 57 m along the line bearing from the station's exit centroid",
+        "offsetM": 57.0
       },
       {
         "type": "exit",
@@ -701,8 +701,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 58 m along the line bearing from the station's exit centroid",
-        "offsetM": 58.1
+        "sourceNote": "Estimated: Exit B projected 68 m along the line bearing from the station's exit centroid",
+        "offsetM": 68.3
       },
       {
         "type": "exit",
@@ -712,8 +712,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 33 m along the line bearing from the station's exit centroid",
-        "offsetM": 33.2
+        "sourceNote": "Estimated: Exit C projected 43 m along the line bearing from the station's exit centroid",
+        "offsetM": 43.4
       },
       {
         "type": "exit",
@@ -723,8 +723,30 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -138 m along the line bearing from the station's exit centroid",
-        "offsetM": -138.1
+        "sourceNote": "Estimated: Exit D projected -128 m along the line bearing from the station's exit centroid",
+        "offsetM": -128.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected 68 m along the line bearing from the station's exit centroid",
+        "offsetM": 67.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "F"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit F projected -108 m along the line bearing from the station's exit centroid",
+        "offsetM": -108.2
       }
     ],
     "CC9:desc": [
@@ -736,8 +758,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 47 m along the line bearing from the station's exit centroid",
-        "offsetM": 46.8
+        "sourceNote": "Estimated: Exit A projected 57 m along the line bearing from the station's exit centroid",
+        "offsetM": 57.0
       },
       {
         "type": "exit",
@@ -747,8 +769,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 58 m along the line bearing from the station's exit centroid",
-        "offsetM": 58.1
+        "sourceNote": "Estimated: Exit B projected 68 m along the line bearing from the station's exit centroid",
+        "offsetM": 68.3
       },
       {
         "type": "exit",
@@ -758,8 +780,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 33 m along the line bearing from the station's exit centroid",
-        "offsetM": 33.2
+        "sourceNote": "Estimated: Exit C projected 43 m along the line bearing from the station's exit centroid",
+        "offsetM": 43.4
       },
       {
         "type": "exit",
@@ -769,54 +791,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -138 m along the line bearing from the station's exit centroid",
-        "offsetM": -138.1
-      }
-    ],
-    "CC34:asc": [
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "A"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 134 m along the line bearing from the station's exit centroid",
-        "offsetM": 133.8
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "B"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -91 m along the line bearing from the station's exit centroid",
-        "offsetM": -90.6
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "C"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -93 m along the line bearing from the station's exit centroid",
-        "offsetM": -93.5
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "D"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -87 m along the line bearing from the station's exit centroid",
-        "offsetM": -87.4
+        "sourceNote": "Estimated: Exit D projected -128 m along the line bearing from the station's exit centroid",
+        "offsetM": -128.0
       },
       {
         "type": "exit",
@@ -826,179 +802,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 138 m along the line bearing from the station's exit centroid",
-        "offsetM": 137.7
-      }
-    ],
-    "CC34:desc": [
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "A"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 134 m along the line bearing from the station's exit centroid",
-        "offsetM": 133.8
+        "sourceNote": "Estimated: Exit E projected 68 m along the line bearing from the station's exit centroid",
+        "offsetM": 67.5
       },
       {
         "type": "exit",
         "doorIndex": 1,
         "leadsTo": [
-          "B"
+          "F"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -91 m along the line bearing from the station's exit centroid",
-        "offsetM": -90.6
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "C"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -93 m along the line bearing from the station's exit centroid",
-        "offsetM": -93.5
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "D"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -87 m along the line bearing from the station's exit centroid",
-        "offsetM": -87.4
-      },
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "E"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 138 m along the line bearing from the station's exit centroid",
-        "offsetM": 137.7
-      }
-    ],
-    "CC33:asc": [
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "1"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 1 projected -142 m along the line bearing from the station's exit centroid",
-        "offsetM": -141.8
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "2"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 2 projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -59.7
-      },
-      {
-        "type": "exit",
-        "doorIndex": 5,
-        "leadsTo": [
-          "3"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 3 projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
-      },
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "4"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 4 projected 93 m along the line bearing from the station's exit centroid",
-        "offsetM": 93.2
-      },
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "5"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 5 projected 119 m along the line bearing from the station's exit centroid",
-        "offsetM": 119.0
-      }
-    ],
-    "CC33:desc": [
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "1"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 1 projected -142 m along the line bearing from the station's exit centroid",
-        "offsetM": -141.8
-      },
-      {
-        "type": "exit",
-        "doorIndex": 1,
-        "leadsTo": [
-          "2"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 2 projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -59.7
-      },
-      {
-        "type": "exit",
-        "doorIndex": 5,
-        "leadsTo": [
-          "3"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 3 projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
-      },
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "4"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 4 projected 93 m along the line bearing from the station's exit centroid",
-        "offsetM": 93.2
-      },
-      {
-        "type": "exit",
-        "doorIndex": 12,
-        "leadsTo": [
-          "5"
-        ],
-        "source": "estimate",
-        "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 5 projected 119 m along the line bearing from the station's exit centroid",
-        "offsetM": 119.0
+        "sourceNote": "Estimated: Exit F projected -108 m along the line bearing from the station's exit centroid",
+        "offsetM": -108.2
       }
     ],
     "CC10:asc": [
@@ -1011,7 +827,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit A projected 81 m along the line bearing from the station's exit centroid",
-        "offsetM": 81.4
+        "offsetM": 80.9
       },
       {
         "type": "exit",
@@ -1021,8 +837,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -30 m along the line bearing from the station's exit centroid",
-        "offsetM": -30.0
+        "sourceNote": "Estimated: Exit B projected -31 m along the line bearing from the station's exit centroid",
+        "offsetM": -31.4
       },
       {
         "type": "exit",
@@ -1032,8 +848,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -60.1
+        "sourceNote": "Estimated: Exit C projected -61 m along the line bearing from the station's exit centroid",
+        "offsetM": -60.9
       },
       {
         "type": "exit",
@@ -1043,8 +859,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -50 m along the line bearing from the station's exit centroid",
-        "offsetM": -50.2
+        "sourceNote": "Estimated: Exit D projected -49 m along the line bearing from the station's exit centroid",
+        "offsetM": -48.6
       },
       {
         "type": "exit",
@@ -1054,8 +870,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 59 m along the line bearing from the station's exit centroid",
-        "offsetM": 59.0
+        "sourceNote": "Estimated: Exit E projected 60 m along the line bearing from the station's exit centroid",
+        "offsetM": 60.1
       }
     ],
     "CC10:desc": [
@@ -1068,7 +884,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit A projected 81 m along the line bearing from the station's exit centroid",
-        "offsetM": 81.4
+        "offsetM": 80.9
       },
       {
         "type": "exit",
@@ -1078,8 +894,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -30 m along the line bearing from the station's exit centroid",
-        "offsetM": -30.0
+        "sourceNote": "Estimated: Exit B projected -31 m along the line bearing from the station's exit centroid",
+        "offsetM": -31.4
       },
       {
         "type": "exit",
@@ -1089,8 +905,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -60.1
+        "sourceNote": "Estimated: Exit C projected -61 m along the line bearing from the station's exit centroid",
+        "offsetM": -60.9
       },
       {
         "type": "exit",
@@ -1100,8 +916,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -50 m along the line bearing from the station's exit centroid",
-        "offsetM": -50.2
+        "sourceNote": "Estimated: Exit D projected -49 m along the line bearing from the station's exit centroid",
+        "offsetM": -48.6
       },
       {
         "type": "exit",
@@ -1111,8 +927,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 59 m along the line bearing from the station's exit centroid",
-        "offsetM": 59.0
+        "sourceNote": "Estimated: Exit E projected 60 m along the line bearing from the station's exit centroid",
+        "offsetM": 60.1
       }
     ],
     "CC11:asc": [
@@ -2270,8 +2086,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -109 m along the line bearing from the station's exit centroid",
-        "offsetM": -108.7
+        "sourceNote": "Estimated: Exit A projected -93 m along the line bearing from the station's exit centroid",
+        "offsetM": -93.2
       },
       {
         "type": "exit",
@@ -2281,8 +2097,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -65 m along the line bearing from the station's exit centroid",
-        "offsetM": -64.8
+        "sourceNote": "Estimated: Exit B projected -87 m along the line bearing from the station's exit centroid",
+        "offsetM": -87.1
       },
       {
         "type": "exit",
@@ -2292,19 +2108,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 135 m along the line bearing from the station's exit centroid",
-        "offsetM": 134.7
+        "sourceNote": "Estimated: Exit C projected 138 m along the line bearing from the station's exit centroid",
+        "offsetM": 137.6
       },
       {
         "type": "exit",
-        "doorIndex": 4,
+        "doorIndex": 8,
         "leadsTo": [
           "D"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -13 m along the line bearing from the station's exit centroid",
-        "offsetM": -13.2
+        "sourceNote": "Estimated: Exit D projected 10 m along the line bearing from the station's exit centroid",
+        "offsetM": 10.3
       },
       {
         "type": "exit",
@@ -2314,8 +2130,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 52 m along the line bearing from the station's exit centroid",
-        "offsetM": 52.0
+        "sourceNote": "Estimated: Exit E projected 32 m along the line bearing from the station's exit centroid",
+        "offsetM": 32.3
       }
     ],
     "CC29:desc": [
@@ -2327,8 +2143,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -109 m along the line bearing from the station's exit centroid",
-        "offsetM": -108.7
+        "sourceNote": "Estimated: Exit A projected -93 m along the line bearing from the station's exit centroid",
+        "offsetM": -93.2
       },
       {
         "type": "exit",
@@ -2338,8 +2154,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -65 m along the line bearing from the station's exit centroid",
-        "offsetM": -64.8
+        "sourceNote": "Estimated: Exit B projected -87 m along the line bearing from the station's exit centroid",
+        "offsetM": -87.1
       },
       {
         "type": "exit",
@@ -2349,19 +2165,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 135 m along the line bearing from the station's exit centroid",
-        "offsetM": 134.7
+        "sourceNote": "Estimated: Exit C projected 138 m along the line bearing from the station's exit centroid",
+        "offsetM": 137.6
       },
       {
         "type": "exit",
-        "doorIndex": 4,
+        "doorIndex": 8,
         "leadsTo": [
           "D"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -13 m along the line bearing from the station's exit centroid",
-        "offsetM": -13.2
+        "sourceNote": "Estimated: Exit D projected 10 m along the line bearing from the station's exit centroid",
+        "offsetM": 10.3
       },
       {
         "type": "exit",
@@ -2371,8 +2187,446 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 52 m along the line bearing from the station's exit centroid",
-        "offsetM": 52.0
+        "sourceNote": "Estimated: Exit E projected 32 m along the line bearing from the station's exit centroid",
+        "offsetM": 32.3
+      }
+    ],
+    "CC30:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -86 m along the line bearing from the station's exit centroid",
+        "offsetM": -86.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -41 m along the line bearing from the station's exit centroid",
+        "offsetM": -40.9
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 127 m along the line bearing from the station's exit centroid",
+        "offsetM": 127.3
+      }
+    ],
+    "CC30:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -86 m along the line bearing from the station's exit centroid",
+        "offsetM": -86.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -41 m along the line bearing from the station's exit centroid",
+        "offsetM": -40.9
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 127 m along the line bearing from the station's exit centroid",
+        "offsetM": 127.3
+      }
+    ],
+    "CC31:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -157 m along the line bearing from the station's exit centroid",
+        "offsetM": -157.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -94 m along the line bearing from the station's exit centroid",
+        "offsetM": -93.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 177 m along the line bearing from the station's exit centroid",
+        "offsetM": 177.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected 74 m along the line bearing from the station's exit centroid",
+        "offsetM": 73.6
+      }
+    ],
+    "CC31:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -157 m along the line bearing from the station's exit centroid",
+        "offsetM": -157.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -94 m along the line bearing from the station's exit centroid",
+        "offsetM": -93.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 177 m along the line bearing from the station's exit centroid",
+        "offsetM": 177.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected 74 m along the line bearing from the station's exit centroid",
+        "offsetM": 73.6
+      }
+    ],
+    "CC32:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -74 m along the line bearing from the station's exit centroid",
+        "offsetM": -73.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 74 m along the line bearing from the station's exit centroid",
+        "offsetM": 73.8
+      }
+    ],
+    "CC32:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -74 m along the line bearing from the station's exit centroid",
+        "offsetM": -73.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 74 m along the line bearing from the station's exit centroid",
+        "offsetM": 73.8
+      }
+    ],
+    "CC33:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 58 m along the line bearing from the station's exit centroid",
+        "offsetM": 58.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 33 m along the line bearing from the station's exit centroid",
+        "offsetM": 32.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 10,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 20 m along the line bearing from the station's exit centroid",
+        "offsetM": 20.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 8,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected 11 m along the line bearing from the station's exit centroid",
+        "offsetM": 10.9
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "5"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 5 projected -122 m along the line bearing from the station's exit centroid",
+        "offsetM": -122.0
+      }
+    ],
+    "CC33:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 58 m along the line bearing from the station's exit centroid",
+        "offsetM": 58.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 33 m along the line bearing from the station's exit centroid",
+        "offsetM": 32.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 10,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 20 m along the line bearing from the station's exit centroid",
+        "offsetM": 20.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 8,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected 11 m along the line bearing from the station's exit centroid",
+        "offsetM": 10.9
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "5"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 5 projected -122 m along the line bearing from the station's exit centroid",
+        "offsetM": -122.0
+      }
+    ],
+    "CC34:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "A"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit A projected -134 m along the line bearing from the station's exit centroid",
+        "offsetM": -133.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "B"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit B projected 91 m along the line bearing from the station's exit centroid",
+        "offsetM": 90.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "C"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit C projected 93 m along the line bearing from the station's exit centroid",
+        "offsetM": 93.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "D"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit D projected 87 m along the line bearing from the station's exit centroid",
+        "offsetM": 87.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected -138 m along the line bearing from the station's exit centroid",
+        "offsetM": -137.7
+      }
+    ],
+    "CC34:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "A"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit A projected -134 m along the line bearing from the station's exit centroid",
+        "offsetM": -133.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "B"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit B projected 91 m along the line bearing from the station's exit centroid",
+        "offsetM": 90.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "C"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit C projected 93 m along the line bearing from the station's exit centroid",
+        "offsetM": 93.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "D"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit D projected 87 m along the line bearing from the station's exit centroid",
+        "offsetM": 87.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected -138 m along the line bearing from the station's exit centroid",
+        "offsetM": -137.7
       }
     ],
     "DT1:asc": [
@@ -2502,8 +2756,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -8 m along the line bearing from the station's exit centroid",
-        "offsetM": -8.2
+        "sourceNote": "Estimated: Exit A projected -12 m along the line bearing from the station's exit centroid",
+        "offsetM": -11.6
       },
       {
         "type": "exit",
@@ -2513,8 +2767,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 8 m along the line bearing from the station's exit centroid",
-        "offsetM": 8.2
+        "sourceNote": "Estimated: Exit B projected 12 m along the line bearing from the station's exit centroid",
+        "offsetM": 11.6
       }
     ],
     "DT3:desc": [
@@ -2526,8 +2780,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -8 m along the line bearing from the station's exit centroid",
-        "offsetM": -8.2
+        "sourceNote": "Estimated: Exit A projected -12 m along the line bearing from the station's exit centroid",
+        "offsetM": -11.6
       },
       {
         "type": "exit",
@@ -2537,8 +2791,56 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 8 m along the line bearing from the station's exit centroid",
-        "offsetM": 8.2
+        "sourceNote": "Estimated: Exit B projected 12 m along the line bearing from the station's exit centroid",
+        "offsetM": 11.6
+      }
+    ],
+    "DT4:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 5,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -11 m along the line bearing from the station's exit centroid",
+        "offsetM": -11.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 8,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 11 m along the line bearing from the station's exit centroid",
+        "offsetM": 11.2
+      }
+    ],
+    "DT4:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 5,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -11 m along the line bearing from the station's exit centroid",
+        "offsetM": -11.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 8,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 11 m along the line bearing from the station's exit centroid",
+        "offsetM": 11.2
       }
     ],
     "DT5:asc": [
@@ -2550,8 +2852,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -43 m along the line bearing from the station's exit centroid",
-        "offsetM": -42.9
+        "sourceNote": "Estimated: Exit A projected -36 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.9
       },
       {
         "type": "exit",
@@ -2562,7 +2864,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -63 m along the line bearing from the station's exit centroid",
-        "offsetM": -63.3
+        "offsetM": -62.6
       },
       {
         "type": "exit",
@@ -2572,8 +2874,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 106 m along the line bearing from the station's exit centroid",
-        "offsetM": 106.2
+        "sourceNote": "Estimated: Exit C projected 99 m along the line bearing from the station's exit centroid",
+        "offsetM": 98.5
       }
     ],
     "DT5:desc": [
@@ -2585,8 +2887,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -43 m along the line bearing from the station's exit centroid",
-        "offsetM": -42.9
+        "sourceNote": "Estimated: Exit A projected -36 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.9
       },
       {
         "type": "exit",
@@ -2597,7 +2899,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -63 m along the line bearing from the station's exit centroid",
-        "offsetM": -63.3
+        "offsetM": -62.6
       },
       {
         "type": "exit",
@@ -2607,8 +2909,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 106 m along the line bearing from the station's exit centroid",
-        "offsetM": 106.2
+        "sourceNote": "Estimated: Exit C projected 99 m along the line bearing from the station's exit centroid",
+        "offsetM": 98.5
       }
     ],
     "DT6:asc": [
@@ -3544,8 +3846,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 14 m along the line bearing from the station's exit centroid",
-        "offsetM": 14.1
+        "sourceNote": "Estimated: Exit A projected 15 m along the line bearing from the station's exit centroid",
+        "offsetM": 14.5
       },
       {
         "type": "exit",
@@ -3556,7 +3858,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -15 m along the line bearing from the station's exit centroid",
-        "offsetM": -15.2
+        "offsetM": -15.1
       },
       {
         "type": "exit",
@@ -3566,8 +3868,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -42 m along the line bearing from the station's exit centroid",
-        "offsetM": -42.5
+        "sourceNote": "Estimated: Exit C projected -43 m along the line bearing from the station's exit centroid",
+        "offsetM": -42.7
       },
       {
         "type": "exit",
@@ -3577,8 +3879,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -27 m along the line bearing from the station's exit centroid",
-        "offsetM": -27.5
+        "sourceNote": "Estimated: Exit D projected -28 m along the line bearing from the station's exit centroid",
+        "offsetM": -28.1
       },
       {
         "type": "exit",
@@ -3588,7 +3890,7 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 33 m along the line bearing from the station's exit centroid",
+        "sourceNote": "Estimated: Exit E projected 32 m along the line bearing from the station's exit centroid",
         "offsetM": 32.5
       },
       {
@@ -3599,8 +3901,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected 38 m along the line bearing from the station's exit centroid",
-        "offsetM": 38.5
+        "sourceNote": "Estimated: Exit F projected 39 m along the line bearing from the station's exit centroid",
+        "offsetM": 38.9
       }
     ],
     "DT17:desc": [
@@ -3612,8 +3914,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 14 m along the line bearing from the station's exit centroid",
-        "offsetM": 14.1
+        "sourceNote": "Estimated: Exit A projected 15 m along the line bearing from the station's exit centroid",
+        "offsetM": 14.5
       },
       {
         "type": "exit",
@@ -3624,7 +3926,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -15 m along the line bearing from the station's exit centroid",
-        "offsetM": -15.2
+        "offsetM": -15.1
       },
       {
         "type": "exit",
@@ -3634,8 +3936,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -42 m along the line bearing from the station's exit centroid",
-        "offsetM": -42.5
+        "sourceNote": "Estimated: Exit C projected -43 m along the line bearing from the station's exit centroid",
+        "offsetM": -42.7
       },
       {
         "type": "exit",
@@ -3645,8 +3947,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -27 m along the line bearing from the station's exit centroid",
-        "offsetM": -27.5
+        "sourceNote": "Estimated: Exit D projected -28 m along the line bearing from the station's exit centroid",
+        "offsetM": -28.1
       },
       {
         "type": "exit",
@@ -3656,7 +3958,7 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 33 m along the line bearing from the station's exit centroid",
+        "sourceNote": "Estimated: Exit E projected 32 m along the line bearing from the station's exit centroid",
         "offsetM": 32.5
       },
       {
@@ -3667,78 +3969,122 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected 38 m along the line bearing from the station's exit centroid",
-        "offsetM": 38.5
+        "sourceNote": "Estimated: Exit F projected 39 m along the line bearing from the station's exit centroid",
+        "offsetM": 38.9
       }
     ],
     "DT18:asc": [
       {
         "type": "exit",
-        "doorIndex": 7,
+        "doorIndex": 1,
         "leadsTo": [
           "A"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 1 m along the line bearing from the station's exit centroid",
-        "offsetM": 1.0
+        "sourceNote": "Estimated: Exit A projected -44 m along the line bearing from the station's exit centroid",
+        "offsetM": -43.6
       },
       {
         "type": "exit",
-        "doorIndex": 8,
+        "doorIndex": 1,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 10 m along the line bearing from the station's exit centroid",
-        "offsetM": 9.7
+        "sourceNote": "Estimated: Exit B projected -35 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.0
       },
       {
         "type": "exit",
-        "doorIndex": 5,
+        "doorIndex": 1,
         "leadsTo": [
           "C"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
+        "sourceNote": "Estimated: Exit C projected -55 m along the line bearing from the station's exit centroid",
+        "offsetM": -55.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "D"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit D projected 35 m along the line bearing from the station's exit centroid",
+        "offsetM": 35.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected 99 m along the line bearing from the station's exit centroid",
+        "offsetM": 98.6
       }
     ],
     "DT18:desc": [
       {
         "type": "exit",
-        "doorIndex": 7,
+        "doorIndex": 1,
         "leadsTo": [
           "A"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 1 m along the line bearing from the station's exit centroid",
-        "offsetM": 1.0
+        "sourceNote": "Estimated: Exit A projected -44 m along the line bearing from the station's exit centroid",
+        "offsetM": -43.6
       },
       {
         "type": "exit",
-        "doorIndex": 8,
+        "doorIndex": 1,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 10 m along the line bearing from the station's exit centroid",
-        "offsetM": 9.7
+        "sourceNote": "Estimated: Exit B projected -35 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.0
       },
       {
         "type": "exit",
-        "doorIndex": 5,
+        "doorIndex": 1,
         "leadsTo": [
           "C"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
+        "sourceNote": "Estimated: Exit C projected -55 m along the line bearing from the station's exit centroid",
+        "offsetM": -55.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "D"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit D projected 35 m along the line bearing from the station's exit centroid",
+        "offsetM": 35.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected 99 m along the line bearing from the station's exit centroid",
+        "offsetM": 98.6
       }
     ],
     "DT19:asc": [
@@ -3750,8 +4096,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -83 m along the line bearing from the station's exit centroid",
-        "offsetM": -83.2
+        "sourceNote": "Estimated: Exit A projected -85 m along the line bearing from the station's exit centroid",
+        "offsetM": -84.8
       },
       {
         "type": "exit",
@@ -3761,8 +4107,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 58 m along the line bearing from the station's exit centroid",
-        "offsetM": 58.0
+        "sourceNote": "Estimated: Exit C projected 55 m along the line bearing from the station's exit centroid",
+        "offsetM": 54.9
       },
       {
         "type": "exit",
@@ -3772,8 +4118,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 104 m along the line bearing from the station's exit centroid",
-        "offsetM": 104.2
+        "sourceNote": "Estimated: Exit D projected 103 m along the line bearing from the station's exit centroid",
+        "offsetM": 103.5
       },
       {
         "type": "exit",
@@ -3783,8 +4129,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 26 m along the line bearing from the station's exit centroid",
-        "offsetM": 25.8
+        "sourceNote": "Estimated: Exit E projected 27 m along the line bearing from the station's exit centroid",
+        "offsetM": 27.1
       },
       {
         "type": "exit",
@@ -3794,8 +4140,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected -98 m along the line bearing from the station's exit centroid",
-        "offsetM": -97.8
+        "sourceNote": "Estimated: Exit F projected -95 m along the line bearing from the station's exit centroid",
+        "offsetM": -94.7
       },
       {
         "type": "exit",
@@ -3805,8 +4151,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit G projected -7 m along the line bearing from the station's exit centroid",
-        "offsetM": -7.0
+        "sourceNote": "Estimated: Exit G projected -6 m along the line bearing from the station's exit centroid",
+        "offsetM": -6.0
       }
     ],
     "DT19:desc": [
@@ -3818,8 +4164,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -83 m along the line bearing from the station's exit centroid",
-        "offsetM": -83.2
+        "sourceNote": "Estimated: Exit A projected -85 m along the line bearing from the station's exit centroid",
+        "offsetM": -84.8
       },
       {
         "type": "exit",
@@ -3829,8 +4175,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 58 m along the line bearing from the station's exit centroid",
-        "offsetM": 58.0
+        "sourceNote": "Estimated: Exit C projected 55 m along the line bearing from the station's exit centroid",
+        "offsetM": 54.9
       },
       {
         "type": "exit",
@@ -3840,8 +4186,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 104 m along the line bearing from the station's exit centroid",
-        "offsetM": 104.2
+        "sourceNote": "Estimated: Exit D projected 103 m along the line bearing from the station's exit centroid",
+        "offsetM": 103.5
       },
       {
         "type": "exit",
@@ -3851,8 +4197,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 26 m along the line bearing from the station's exit centroid",
-        "offsetM": 25.8
+        "sourceNote": "Estimated: Exit E projected 27 m along the line bearing from the station's exit centroid",
+        "offsetM": 27.1
       },
       {
         "type": "exit",
@@ -3862,8 +4208,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected -98 m along the line bearing from the station's exit centroid",
-        "offsetM": -97.8
+        "sourceNote": "Estimated: Exit F projected -95 m along the line bearing from the station's exit centroid",
+        "offsetM": -94.7
       },
       {
         "type": "exit",
@@ -3873,8 +4219,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit G projected -7 m along the line bearing from the station's exit centroid",
-        "offsetM": -7.0
+        "sourceNote": "Estimated: Exit G projected -6 m along the line bearing from the station's exit centroid",
+        "offsetM": -6.0
       }
     ],
     "DT20:asc": [
@@ -4914,19 +5260,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -31 m along the line bearing from the station's exit centroid",
-        "offsetM": -31.2
+        "sourceNote": "Estimated: Exit A projected -36 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.6
       },
       {
         "type": "exit",
-        "doorIndex": 3,
+        "doorIndex": 2,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -21 m along the line bearing from the station's exit centroid",
-        "offsetM": -21.0
+        "sourceNote": "Estimated: Exit B projected -24 m along the line bearing from the station's exit centroid",
+        "offsetM": -24.3
       },
       {
         "type": "exit",
@@ -4936,8 +5282,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -95 m along the line bearing from the station's exit centroid",
-        "offsetM": -95.5
+        "sourceNote": "Estimated: Exit C projected -97 m along the line bearing from the station's exit centroid",
+        "offsetM": -96.6
       },
       {
         "type": "exit",
@@ -4947,8 +5293,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 46 m along the line bearing from the station's exit centroid",
-        "offsetM": 45.9
+        "sourceNote": "Estimated: Exit D projected 51 m along the line bearing from the station's exit centroid",
+        "offsetM": 50.9
       },
       {
         "type": "exit",
@@ -4958,8 +5304,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 23 m along the line bearing from the station's exit centroid",
-        "offsetM": 22.6
+        "sourceNote": "Estimated: Exit E projected 19 m along the line bearing from the station's exit centroid",
+        "offsetM": 18.9
       },
       {
         "type": "exit",
@@ -4969,19 +5315,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected 54 m along the line bearing from the station's exit centroid",
-        "offsetM": 54.5
+        "sourceNote": "Estimated: Exit F projected 57 m along the line bearing from the station's exit centroid",
+        "offsetM": 57.1
       },
       {
         "type": "exit",
-        "doorIndex": 11,
+        "doorIndex": 12,
         "leadsTo": [
           "G"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit G projected 25 m along the line bearing from the station's exit centroid",
-        "offsetM": 24.7
+        "sourceNote": "Estimated: Exit G projected 30 m along the line bearing from the station's exit centroid",
+        "offsetM": 29.6
       }
     ],
     "DT35:desc": [
@@ -4993,19 +5339,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -31 m along the line bearing from the station's exit centroid",
-        "offsetM": -31.2
+        "sourceNote": "Estimated: Exit A projected -36 m along the line bearing from the station's exit centroid",
+        "offsetM": -35.6
       },
       {
         "type": "exit",
-        "doorIndex": 3,
+        "doorIndex": 2,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -21 m along the line bearing from the station's exit centroid",
-        "offsetM": -21.0
+        "sourceNote": "Estimated: Exit B projected -24 m along the line bearing from the station's exit centroid",
+        "offsetM": -24.3
       },
       {
         "type": "exit",
@@ -5015,8 +5361,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -95 m along the line bearing from the station's exit centroid",
-        "offsetM": -95.5
+        "sourceNote": "Estimated: Exit C projected -97 m along the line bearing from the station's exit centroid",
+        "offsetM": -96.6
       },
       {
         "type": "exit",
@@ -5026,8 +5372,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 46 m along the line bearing from the station's exit centroid",
-        "offsetM": 45.9
+        "sourceNote": "Estimated: Exit D projected 51 m along the line bearing from the station's exit centroid",
+        "offsetM": 50.9
       },
       {
         "type": "exit",
@@ -5037,8 +5383,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit E projected 23 m along the line bearing from the station's exit centroid",
-        "offsetM": 22.6
+        "sourceNote": "Estimated: Exit E projected 19 m along the line bearing from the station's exit centroid",
+        "offsetM": 18.9
       },
       {
         "type": "exit",
@@ -5048,19 +5394,159 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit F projected 54 m along the line bearing from the station's exit centroid",
-        "offsetM": 54.5
+        "sourceNote": "Estimated: Exit F projected 57 m along the line bearing from the station's exit centroid",
+        "offsetM": 57.1
       },
       {
         "type": "exit",
-        "doorIndex": 11,
+        "doorIndex": 12,
         "leadsTo": [
           "G"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit G projected 25 m along the line bearing from the station's exit centroid",
-        "offsetM": 24.7
+        "sourceNote": "Estimated: Exit G projected 30 m along the line bearing from the station's exit centroid",
+        "offsetM": 29.6
+      }
+    ],
+    "DT36:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 36 m along the line bearing from the station's exit centroid",
+        "offsetM": 35.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 2,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -25 m along the line bearing from the station's exit centroid",
+        "offsetM": -25.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 5,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -10 m along the line bearing from the station's exit centroid",
+        "offsetM": -10.3
+      }
+    ],
+    "DT36:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 36 m along the line bearing from the station's exit centroid",
+        "offsetM": 35.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 2,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -25 m along the line bearing from the station's exit centroid",
+        "offsetM": -25.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 5,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -10 m along the line bearing from the station's exit centroid",
+        "offsetM": -10.3
+      }
+    ],
+    "DT37:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 105 m along the line bearing from the station's exit centroid",
+        "offsetM": 105.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 85 m along the line bearing from the station's exit centroid",
+        "offsetM": 85.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -190 m along the line bearing from the station's exit centroid",
+        "offsetM": -190.2
+      }
+    ],
+    "DT37:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 105 m along the line bearing from the station's exit centroid",
+        "offsetM": 105.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 85 m along the line bearing from the station's exit centroid",
+        "offsetM": 85.2
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -190 m along the line bearing from the station's exit centroid",
+        "offsetM": -190.2
       }
     ],
     "CG1:asc": [
@@ -5688,7 +6174,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected 34 m along the line bearing from the station's exit centroid",
-        "offsetM": 34.2
+        "offsetM": 34.1
       },
       {
         "type": "exit",
@@ -5723,7 +6209,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected 34 m along the line bearing from the station's exit centroid",
-        "offsetM": 34.2
+        "offsetM": 34.1
       },
       {
         "type": "exit",
@@ -5740,93 +6226,137 @@
     "EW8:asc": [
       {
         "type": "exit",
-        "doorIndex": 1,
+        "doorIndex": 4,
         "leadsTo": [
           "A"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -71 m along the line bearing from the station's exit centroid",
-        "offsetM": -71.2
+        "sourceNote": "Estimated: Exit A projected -47 m along the line bearing from the station's exit centroid",
+        "offsetM": -46.6
       },
       {
         "type": "exit",
-        "doorIndex": 11,
+        "doorIndex": 15,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
+        "sourceNote": "Estimated: Exit B projected 14 m along the line bearing from the station's exit centroid",
+        "offsetM": 13.9
       },
       {
         "type": "exit",
-        "doorIndex": 21,
+        "doorIndex": 24,
         "leadsTo": [
           "C"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 47 m along the line bearing from the station's exit centroid",
-        "offsetM": 47.2
+        "sourceNote": "Estimated: Exit C projected 72 m along the line bearing from the station's exit centroid",
+        "offsetM": 71.8
       },
       {
         "type": "exit",
-        "doorIndex": 19,
+        "doorIndex": 23,
         "leadsTo": [
           "D"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 35 m along the line bearing from the station's exit centroid",
-        "offsetM": 34.7
+        "sourceNote": "Estimated: Exit D projected 59 m along the line bearing from the station's exit centroid",
+        "offsetM": 59.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected -97 m along the line bearing from the station's exit centroid",
+        "offsetM": -96.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "F"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit F projected -2 m along the line bearing from the station's exit centroid",
+        "offsetM": -1.7
       }
     ],
     "EW8:desc": [
       {
         "type": "exit",
-        "doorIndex": 1,
+        "doorIndex": 4,
         "leadsTo": [
           "A"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected -71 m along the line bearing from the station's exit centroid",
-        "offsetM": -71.2
+        "sourceNote": "Estimated: Exit A projected -47 m along the line bearing from the station's exit centroid",
+        "offsetM": -46.6
       },
       {
         "type": "exit",
-        "doorIndex": 11,
+        "doorIndex": 15,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected -11 m along the line bearing from the station's exit centroid",
-        "offsetM": -10.7
+        "sourceNote": "Estimated: Exit B projected 14 m along the line bearing from the station's exit centroid",
+        "offsetM": 13.9
       },
       {
         "type": "exit",
-        "doorIndex": 21,
+        "doorIndex": 24,
         "leadsTo": [
           "C"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected 47 m along the line bearing from the station's exit centroid",
-        "offsetM": 47.2
+        "sourceNote": "Estimated: Exit C projected 72 m along the line bearing from the station's exit centroid",
+        "offsetM": 71.8
       },
       {
         "type": "exit",
-        "doorIndex": 19,
+        "doorIndex": 23,
         "leadsTo": [
           "D"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected 35 m along the line bearing from the station's exit centroid",
-        "offsetM": 34.7
+        "sourceNote": "Estimated: Exit D projected 59 m along the line bearing from the station's exit centroid",
+        "offsetM": 59.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "E"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit E projected -97 m along the line bearing from the station's exit centroid",
+        "offsetM": -96.8
+      },
+      {
+        "type": "exit",
+        "doorIndex": 12,
+        "leadsTo": [
+          "F"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit F projected -2 m along the line bearing from the station's exit centroid",
+        "offsetM": -1.7
       }
     ],
     "EW9:asc": [
@@ -5839,7 +6369,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit A projected 3 m along the line bearing from the station's exit centroid",
-        "offsetM": 2.7
+        "offsetM": 2.6
       },
       {
         "type": "exit",
@@ -5850,7 +6380,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -3 m along the line bearing from the station's exit centroid",
-        "offsetM": -2.7
+        "offsetM": -2.6
       }
     ],
     "EW9:desc": [
@@ -5863,7 +6393,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit A projected 3 m along the line bearing from the station's exit centroid",
-        "offsetM": 2.7
+        "offsetM": 2.6
       },
       {
         "type": "exit",
@@ -5874,7 +6404,7 @@
         "source": "estimate",
         "confidence": "estimate",
         "sourceNote": "Estimated: Exit B projected -3 m along the line bearing from the station's exit centroid",
-        "offsetM": -2.7
+        "offsetM": -2.6
       }
     ],
     "EW10:asc": [
@@ -9738,19 +10268,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 57 m along the line bearing from the station's exit centroid",
-        "offsetM": 56.9
+        "sourceNote": "Estimated: Exit A projected 55 m along the line bearing from the station's exit centroid",
+        "offsetM": 55.3
       },
       {
         "type": "exit",
-        "doorIndex": 22,
+        "doorIndex": 23,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 57 m along the line bearing from the station's exit centroid",
-        "offsetM": 56.6
+        "sourceNote": "Estimated: Exit B projected 58 m along the line bearing from the station's exit centroid",
+        "offsetM": 58.1
       },
       {
         "type": "exit",
@@ -9760,8 +10290,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -56 m along the line bearing from the station's exit centroid",
-        "offsetM": -55.5
+        "sourceNote": "Estimated: Exit C projected -54 m along the line bearing from the station's exit centroid",
+        "offsetM": -53.8
       },
       {
         "type": "exit",
@@ -9771,8 +10301,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -58 m along the line bearing from the station's exit centroid",
-        "offsetM": -58.0
+        "sourceNote": "Estimated: Exit D projected -60 m along the line bearing from the station's exit centroid",
+        "offsetM": -59.6
       }
     ],
     "NE17:desc": [
@@ -9784,19 +10314,19 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit A projected 57 m along the line bearing from the station's exit centroid",
-        "offsetM": 56.9
+        "sourceNote": "Estimated: Exit A projected 55 m along the line bearing from the station's exit centroid",
+        "offsetM": 55.3
       },
       {
         "type": "exit",
-        "doorIndex": 22,
+        "doorIndex": 23,
         "leadsTo": [
           "B"
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit B projected 57 m along the line bearing from the station's exit centroid",
-        "offsetM": 56.6
+        "sourceNote": "Estimated: Exit B projected 58 m along the line bearing from the station's exit centroid",
+        "offsetM": 58.1
       },
       {
         "type": "exit",
@@ -9806,8 +10336,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit C projected -56 m along the line bearing from the station's exit centroid",
-        "offsetM": -55.5
+        "sourceNote": "Estimated: Exit C projected -54 m along the line bearing from the station's exit centroid",
+        "offsetM": -53.8
       },
       {
         "type": "exit",
@@ -9817,8 +10347,56 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit D projected -58 m along the line bearing from the station's exit centroid",
-        "offsetM": -58.0
+        "sourceNote": "Estimated: Exit D projected -60 m along the line bearing from the station's exit centroid",
+        "offsetM": -59.6
+      }
+    ],
+    "NE18:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 4,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -50 m along the line bearing from the station's exit centroid",
+        "offsetM": -50.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 21,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 50 m along the line bearing from the station's exit centroid",
+        "offsetM": 50.3
+      }
+    ],
+    "NE18:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 4,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -50 m along the line bearing from the station's exit centroid",
+        "offsetM": -50.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 21,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 50 m along the line bearing from the station's exit centroid",
+        "offsetM": 50.3
       }
     ],
     "NS1:asc": [
@@ -15520,8 +16098,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 1 projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -59.8
+        "sourceNote": "Estimated: Exit 1 projected -68 m along the line bearing from the station's exit centroid",
+        "offsetM": -67.7
       },
       {
         "type": "exit",
@@ -15531,8 +16109,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 2 projected -115 m along the line bearing from the station's exit centroid",
-        "offsetM": -115.3
+        "sourceNote": "Estimated: Exit 2 projected -119 m along the line bearing from the station's exit centroid",
+        "offsetM": -118.8
       },
       {
         "type": "exit",
@@ -15542,8 +16120,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 3 projected -72 m along the line bearing from the station's exit centroid",
-        "offsetM": -72.2
+        "sourceNote": "Estimated: Exit 3 projected -62 m along the line bearing from the station's exit centroid",
+        "offsetM": -62.4
       },
       {
         "type": "exit",
@@ -15553,8 +16131,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 4 projected 137 m along the line bearing from the station's exit centroid",
-        "offsetM": 137.3
+        "sourceNote": "Estimated: Exit 4 projected 141 m along the line bearing from the station's exit centroid",
+        "offsetM": 140.9
       },
       {
         "type": "exit",
@@ -15564,8 +16142,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 5 projected 110 m along the line bearing from the station's exit centroid",
-        "offsetM": 110.1
+        "sourceNote": "Estimated: Exit 5 projected 108 m along the line bearing from the station's exit centroid",
+        "offsetM": 107.9
       }
     ],
     "TE29:desc": [
@@ -15577,8 +16155,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 1 projected -60 m along the line bearing from the station's exit centroid",
-        "offsetM": -59.8
+        "sourceNote": "Estimated: Exit 1 projected -68 m along the line bearing from the station's exit centroid",
+        "offsetM": -67.7
       },
       {
         "type": "exit",
@@ -15588,8 +16166,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 2 projected -115 m along the line bearing from the station's exit centroid",
-        "offsetM": -115.3
+        "sourceNote": "Estimated: Exit 2 projected -119 m along the line bearing from the station's exit centroid",
+        "offsetM": -118.8
       },
       {
         "type": "exit",
@@ -15599,8 +16177,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 3 projected -72 m along the line bearing from the station's exit centroid",
-        "offsetM": -72.2
+        "sourceNote": "Estimated: Exit 3 projected -62 m along the line bearing from the station's exit centroid",
+        "offsetM": -62.4
       },
       {
         "type": "exit",
@@ -15610,8 +16188,8 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 4 projected 137 m along the line bearing from the station's exit centroid",
-        "offsetM": 137.3
+        "sourceNote": "Estimated: Exit 4 projected 141 m along the line bearing from the station's exit centroid",
+        "offsetM": 140.9
       },
       {
         "type": "exit",
@@ -15621,8 +16199,192 @@
         ],
         "source": "estimate",
         "confidence": "estimate",
-        "sourceNote": "Estimated: Exit 5 projected 110 m along the line bearing from the station's exit centroid",
-        "offsetM": 110.1
+        "sourceNote": "Estimated: Exit 5 projected 108 m along the line bearing from the station's exit centroid",
+        "offsetM": 107.9
+      }
+    ],
+    "TE30:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 178 m along the line bearing from the station's exit centroid",
+        "offsetM": 178.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 61 m along the line bearing from the station's exit centroid",
+        "offsetM": 60.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -98 m along the line bearing from the station's exit centroid",
+        "offsetM": -98.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected -63 m along the line bearing from the station's exit centroid",
+        "offsetM": -63.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "5"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 5 projected -77 m along the line bearing from the station's exit centroid",
+        "offsetM": -77.0
+      }
+    ],
+    "TE30:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected 178 m along the line bearing from the station's exit centroid",
+        "offsetM": 178.3
+      },
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected 61 m along the line bearing from the station's exit centroid",
+        "offsetM": 60.5
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected -98 m along the line bearing from the station's exit centroid",
+        "offsetM": -98.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "4"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 4 projected -63 m along the line bearing from the station's exit centroid",
+        "offsetM": -63.4
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "5"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 5 projected -77 m along the line bearing from the station's exit centroid",
+        "offsetM": -77.0
+      }
+    ],
+    "TE31:asc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -103 m along the line bearing from the station's exit centroid",
+        "offsetM": -102.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -103 m along the line bearing from the station's exit centroid",
+        "offsetM": -103.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 206 m along the line bearing from the station's exit centroid",
+        "offsetM": 205.6
+      }
+    ],
+    "TE31:desc": [
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "1"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 1 projected -103 m along the line bearing from the station's exit centroid",
+        "offsetM": -102.6
+      },
+      {
+        "type": "exit",
+        "doorIndex": 1,
+        "leadsTo": [
+          "2"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 2 projected -103 m along the line bearing from the station's exit centroid",
+        "offsetM": -103.0
+      },
+      {
+        "type": "exit",
+        "doorIndex": 20,
+        "leadsTo": [
+          "3"
+        ],
+        "source": "estimate",
+        "confidence": "estimate",
+        "sourceNote": "Estimated: Exit 3 projected 206 m along the line bearing from the station's exit centroid",
+        "offsetM": 205.6
       }
     ]
   }

@@ -16,7 +16,7 @@
     "note": "Door positions and door side come only from field surveys, or from an OSM-derived candidate a person has then checked. No public dataset provides either (verified against LTA DataMall, data.gov.sg, SMRT and SBS Transit), so there is nothing to import and nothing to fall back on. The app shows 'not yet mapped' until an entry exists — it does not estimate. Counts here are maintained by scripts/review-surveys.mjs and the survey route; 'surveyed' excludes features inferred for the far face of an island platform.",
     "lastUpdated": "2026-09-26",
     "orientationSurveyed": 4,
-    "layoutsSurveyed": 156
+    "layoutsSurveyed": 160
   },
   "platforms": {
     "CC9:asc": [
@@ -2932,6 +2932,34 @@
       "confidence": "verified",
       "verifiedAt": "2026-08-26",
       "sourceNote": "Field survey. Independently agrees with the infobox: Wikipedia lists Chinatown as one island plus two side platforms, and the Downtown Line half was confirmed as side, which leaves the North East Line as the island."
+    },
+    "DT36": {
+      "layout": "island",
+      "source": "wikipedia",
+      "confidence": "verified",
+      "verifiedAt": "2026-12-27",
+      "sourceNote": "Infobox at Xilin MRT station: 2 (1 island platform)"
+    },
+    "DT37": {
+      "layout": "island",
+      "source": "wikipedia",
+      "confidence": "verified",
+      "verifiedAt": "2026-12-27",
+      "sourceNote": "Infobox at Sungei Bedok MRT station: 4 (2 island platforms)"
+    },
+    "TE30": {
+      "layout": "island",
+      "source": "wikipedia",
+      "confidence": "verified",
+      "verifiedAt": "2026-12-27",
+      "sourceNote": "Infobox at Bedok South MRT station: 2 (1 island platform)"
+    },
+    "TE31": {
+      "layout": "island",
+      "source": "wikipedia",
+      "confidence": "verified",
+      "verifiedAt": "2026-12-27",
+      "sourceNote": "Infobox at Sungei Bedok MRT station: 4 (2 island platforms)"
     }
   }
 }

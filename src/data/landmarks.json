@@ -4,7 +4,8 @@
     "exits": "LTA MRT Station Exit via data.gov.sg",
     "method": "Computed: straight-line distance from each exit to named OSM places within 700 m, deduplicated per station with each landmark keeping its nearest exit. Each station keeps half of what is in range, at least 40 and at most 100, nearest first. No official exit-to-landmark dataset exists.",
     "caveat": "Straight-line distances, not walking routes.",
-    "importedAt": "2026-12-12"
+    "importedAt": "2026-12-12",
+    "newStations": "DT36, DT37, TE30 and TE31 (opened 2026-12-26) from an OpenStreetMap download of 2026-12-27; every other station is unchanged from the 2026-12-12 import."
   },
   "stations": {
     "BP1": [
@@ -52758,6 +52759,340 @@
         "exit": "3",
         "metres": 631,
         "terms": "sap"
+      }
+    ],
+    "DT36": [
+      {
+        "name": "Plaza 8",
+        "kind": "mall",
+        "exit": "2",
+        "metres": 478,
+        "street": "Changi Business Park Crescent",
+        "terms": "changi business park crescent"
+      },
+      {
+        "name": "Mr Teh Tarik",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 516,
+        "terms": "mtt"
+      },
+      {
+        "name": "Dorsett Changi City Singapore",
+        "kind": "hotel",
+        "exit": "2",
+        "metres": 529,
+        "street": "Changi Business Park Central 1",
+        "terms": "business park central 1 dccs"
+      },
+      {
+        "name": "Changi City Point",
+        "kind": "mall",
+        "exit": "2",
+        "metres": 543,
+        "street": "Changi Business Park Central 1",
+        "terms": "frasers centrepoint malls business park central 1 ccp fcm"
+      },
+      {
+        "name": "Dusit Thani Laguna Singapore",
+        "kind": "hotel",
+        "exit": "1",
+        "metres": 584,
+        "street": "Laguna Golf Green",
+        "terms": "golf green dtls"
+      },
+      {
+        "name": "Raffles Medical",
+        "kind": "clinic",
+        "exit": "2",
+        "metres": 654,
+        "terms": "rm"
+      }
+    ],
+    "DT37": [
+      {
+        "name": "Bedok Food Centre",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 33,
+        "street": "Bedok Road",
+        "terms": "road bfc"
+      },
+      {
+        "name": "Eastwood Park Playground",
+        "kind": "park",
+        "exit": "3",
+        "metres": 243,
+        "terms": "nparks epp"
+      },
+      {
+        "name": "Masjid Al-Taqua",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 295,
+        "street": "Jalan Bilal",
+        "terms": "majlis ugama islam singapura jalan bilal mat muis"
+      },
+      {
+        "name": "Kew Drive Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 414,
+        "terms": "kdp"
+      },
+      {
+        "name": "Bedok Methodist Church",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 441,
+        "street": "Bedok Road",
+        "terms": "road bmc"
+      },
+      {
+        "name": "Pesari Walk Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 515,
+        "terms": "pwp"
+      },
+      {
+        "name": "Limau Garden Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 583,
+        "terms": "lgp"
+      },
+      {
+        "name": "Dusit Thani Laguna Singapore",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 615,
+        "street": "Laguna Golf Green",
+        "terms": "golf green dtls"
+      },
+      {
+        "name": "East Coast Park (Zone G)",
+        "kind": "park",
+        "exit": "1",
+        "metres": 689,
+        "terms": "ecpzg"
+      },
+      {
+        "name": "Limau Villas Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 699,
+        "terms": "lvp"
+      }
+    ],
+    "TE30": [
+      {
+        "name": "Kopitiam",
+        "kind": "hawker",
+        "exit": "5",
+        "metres": 40
+      },
+      {
+        "name": "Siglap Community Centre",
+        "kind": "communityClub",
+        "exit": "5",
+        "metres": 93,
+        "street": "Bedok South Road",
+        "terms": "bedok south road scc"
+      },
+      {
+        "name": "Temasek Secondary School",
+        "kind": "school",
+        "exit": "4",
+        "metres": 110,
+        "street": "Upper East Coast Road",
+        "terms": "upper east coast road tss"
+      },
+      {
+        "name": "Yuan Ming Temple",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 132,
+        "terms": "ymt"
+      },
+      {
+        "name": "Temasek Primary School",
+        "kind": "school",
+        "exit": "5",
+        "metres": 213,
+        "street": "Bedok South Avenue 3",
+        "terms": "bedok south avenue 3 tps"
+      },
+      {
+        "name": "Kew Crescent Playground",
+        "kind": "park",
+        "exit": "1",
+        "metres": 222,
+        "terms": "kcp"
+      },
+      {
+        "name": "Kew Drive Playground",
+        "kind": "park",
+        "exit": "1",
+        "metres": 375,
+        "terms": "kdp"
+      },
+      {
+        "name": "Kew Avenue Playground",
+        "kind": "park",
+        "exit": "1",
+        "metres": 439,
+        "terms": "kap"
+      },
+      {
+        "name": "Shim Clinic",
+        "kind": "clinic",
+        "exit": "5",
+        "metres": 454,
+        "terms": "sc"
+      },
+      {
+        "name": "Airfield Restaurant",
+        "kind": "hawker",
+        "exit": "5",
+        "metres": 460,
+        "terms": "ar"
+      },
+      {
+        "name": "Tanamera Clinic",
+        "kind": "clinic",
+        "exit": "5",
+        "metres": 481,
+        "terms": "tc"
+      },
+      {
+        "name": "Temasek Clinic & Surgery",
+        "kind": "clinic",
+        "exit": "5",
+        "metres": 485,
+        "terms": "tcs"
+      },
+      {
+        "name": "PA Water-Venture East Coast Sea Sports Club",
+        "kind": "sports",
+        "exit": "2",
+        "metres": 488,
+        "street": "East Coast Parkway",
+        "terms": "parkway pwvecssc"
+      },
+      {
+        "name": "Limau Garden Playground",
+        "kind": "park",
+        "exit": "1",
+        "metres": 512,
+        "terms": "lgp"
+      },
+      {
+        "name": "Calvary Assembly of God Church",
+        "kind": "worship",
+        "exit": "5",
+        "metres": 587,
+        "street": "Upper East Coast Road",
+        "terms": "upper east coast road caogc cagc"
+      },
+      {
+        "name": "Masjid Al-Taqua",
+        "kind": "worship",
+        "exit": "1",
+        "metres": 591,
+        "street": "Jalan Bilal",
+        "terms": "majlis ugama islam singapura jalan bilal mat muis"
+      },
+      {
+        "name": "Limau Villas Playground",
+        "kind": "park",
+        "exit": "1",
+        "metres": 654,
+        "terms": "lvp"
+      },
+      {
+        "name": "Bedok Food Centre",
+        "kind": "hawker",
+        "exit": "1",
+        "metres": 668,
+        "street": "Bedok Road",
+        "terms": "road bfc"
+      }
+    ],
+    "TE31": [
+      {
+        "name": "Bedok Food Centre",
+        "kind": "hawker",
+        "exit": "2",
+        "metres": 33,
+        "street": "Bedok Road",
+        "terms": "road bfc"
+      },
+      {
+        "name": "Eastwood Park Playground",
+        "kind": "park",
+        "exit": "3",
+        "metres": 243,
+        "terms": "nparks epp"
+      },
+      {
+        "name": "Masjid Al-Taqua",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 295,
+        "street": "Jalan Bilal",
+        "terms": "majlis ugama islam singapura jalan bilal mat muis"
+      },
+      {
+        "name": "Kew Drive Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 414,
+        "terms": "kdp"
+      },
+      {
+        "name": "Bedok Methodist Church",
+        "kind": "worship",
+        "exit": "2",
+        "metres": 441,
+        "street": "Bedok Road",
+        "terms": "road bmc"
+      },
+      {
+        "name": "Pesari Walk Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 515,
+        "terms": "pwp"
+      },
+      {
+        "name": "Limau Garden Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 583,
+        "terms": "lgp"
+      },
+      {
+        "name": "Dusit Thani Laguna Singapore",
+        "kind": "hotel",
+        "exit": "3",
+        "metres": 615,
+        "street": "Laguna Golf Green",
+        "terms": "golf green dtls"
+      },
+      {
+        "name": "East Coast Park (Zone G)",
+        "kind": "park",
+        "exit": "1",
+        "metres": 689,
+        "terms": "ecpzg"
+      },
+      {
+        "name": "Limau Villas Playground",
+        "kind": "park",
+        "exit": "2",
+        "metres": 699,
+        "terms": "lvp"
       }
     ]
   }

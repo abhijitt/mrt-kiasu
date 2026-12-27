@@ -15,13 +15,25 @@ const { STATIONS } = await import("./stations");
  * imported. Before that this feature would have been wrong by about 5% every
  * month with a holiday in it.
  */
+/**
+ * Stations that opened after the month the figures are for. LTA has nothing
+ * to report for them yet, so they are the one honest reason for a gap.
+ */
+const openedSince = (s: (typeof STATIONS)[number]) =>
+  s.opened !== null && s.opened.slice(0, 7) > VOLUME_MONTH;
+const COUNTED = STATIONS.filter((s) => !openedSince(s));
+
 describe("station tap volumes", () => {
-  it("covers every station", () => {
+  it("covers every station that was open that month", () => {
     // LTA publishes an interchange once under a joined code — "EW8/CC9" — so
     // a station missing here means the split-and-match went wrong, not that
     // LTA omitted it.
-    const missing = STATIONS.filter((s) => volumesFor(s.code) === null);
+    const missing = COUNTED.filter((s) => volumesFor(s.code) === null);
     expect(missing.map((s) => s.code)).toEqual([]);
+  });
+
+  it("has no figure for a station newer than the month, rather than a made-up one", () => {
+    for (const s of STATIONS.filter(openedSince)) expect(volumesFor(s.code), s.code).toBeNull();
   });
 
   it("gives both codes of an interchange the same figure", () => {
@@ -55,7 +67,7 @@ describe("station tap volumes", () => {
     // agree to within rounding. A gap would mean stations went missing.
     let inbound = 0;
     let outbound = 0;
-    for (const s of STATIONS) {
+    for (const s of COUNTED) {
       const v = volumesFor(s.code)!;
       // Interchanges repeat one station's figure under each code, so count
       // the first code of each physical station only.
@@ -93,7 +105,7 @@ describe("rounding says how well the number is known", () => {
   });
 
   it("never returns zero for a station with any traffic at all", () => {
-    for (const s of STATIONS) {
+    for (const s of COUNTED) {
       expect(roundedVolume(volumesFor(s.code)!.weekday.in)).toBeGreaterThan(0);
     }
   });

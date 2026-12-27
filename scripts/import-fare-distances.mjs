@@ -129,6 +129,8 @@ const LTA_STATION_ID = {
   DT33: "331",
   DT34: "332",
   DT35: "333",
+  DT36: "334",
+  DT37: "432",
   EW1: "42",
   EW2: "330",
   EW3: "40",
@@ -262,6 +264,8 @@ const LTA_STATION_ID = {
   TE27: "428",
   TE28: "429",
   TE29: "430",
+  TE30: "431",
+  TE31: "432",
 };
 
 /**
@@ -413,7 +417,7 @@ async function loadBands() {
   const exceptions = JSON.parse(
     await readFile(join(root, "src", "data", "fare-exceptions.json"), "utf8"),
   ).pairs;
-  return (units, pair) => {
+  const price = (units, pair) => {
     const off = exceptions[pair]?.adult ?? 0;
     for (const [, toKm, cents] of bands) {
       if (toKm === null) return cents + off;
@@ -421,6 +425,10 @@ async function loadBands() {
     }
     return bands[bands.length - 1][2] + off;
   };
+  // Which table "ours" was priced from, recorded on every mismatch: once the
+  // PTC revises fares, a mismatch is only checkable against its own table.
+  price.table = inForce.effective;
+  return price;
 }
 
 /** Counts what actually happened, so a slow run can be diagnosed rather than guessed at. */
@@ -493,7 +501,13 @@ async function main() {
       distances[key(a, b)] = distance;
       // Self-check, one pair at a time.
       if (priceOf(distance, key(a, b)) !== fare) {
-        mismatches.push({ pair: key(a, b), units: distance, ours: priceOf(distance, key(a, b)), theirs: fare });
+        mismatches.push({
+          pair: key(a, b),
+          units: distance,
+          ours: priceOf(distance, key(a, b)),
+          theirs: fare,
+          table: priceOf.table,
+        });
       }
     } catch (err) {
       failures.push({ pair: key(a, b), error: String(err.message ?? err) });
