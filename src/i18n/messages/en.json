@@ -199,6 +199,8 @@
   "route.targetUnknown": "Nothing on this platform is recorded as leading to {target}, so this is the best we have.",
   "route.changePreference": "Change",
   "route.surveyThisPlatform": "You're going there — survey it?",
+  "route.share": "Share this route",
+  "route.shareCopied": "Link copied.",
   "travel.up": "Goes up",
   "travel.down": "Goes down only",
   "travel.reversible": "Switches with the peak",

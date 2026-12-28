@@ -7,6 +7,7 @@ import { Hud } from "@/components/Hud";
 import { ExitPicker } from "@/components/ExitPicker";
 import { LiftStatus, usePrefersLift } from "@/components/LiftStatus";
 import { PlatformDiagram } from "@/components/PlatformDiagram";
+import { ShareRoute } from "@/components/ShareRoute";
 import { toCarPosition, type Direction } from "@/lib/doors";
 import { secondsSaved } from "@/lib/walking";
 import { backupDoor, doorBreakdown, fleetSource, otherWaysOut, savedWorking } from "@/lib/gao";
@@ -578,6 +579,12 @@ export function RouteScreen(p: Props) {
             fare={p.fare}
           />
         </div>
+        {/* Keyed on the exit, so "copied" clears once the link it means is old. */}
+        <ShareRoute
+          key={selectedExit}
+          title={`${p.originName} → ${p.destinationName}`}
+          exit={selectedExit}
+        />
       </header>
 
       {p.legs.map((leg, i) => {

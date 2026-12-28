@@ -199,6 +199,8 @@
   "route.targetUnknown": "此月台没有任何设施记录为通往{target}，以下是我们所知最接近的。",
   "route.changePreference": "更改",
   "route.surveyThisPlatform": "你正要过去——顺手调查一下？",
+  "route.share": "分享这条路线",
+  "route.shareCopied": "链接已复制。",
   "travel.up": "向上",
   "travel.down": "只向下",
   "travel.reversible": "随高峰方向切换",

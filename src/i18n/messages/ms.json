@@ -199,6 +199,8 @@
   "route.targetUnknown": "Tiada apa-apa di platform ini direkod sebagai menuju ke {target}, jadi ini yang terbaik kami ada.",
   "route.changePreference": "Tukar",
   "route.surveyThisPlatform": "Anda menuju ke sana — tinjau ia?",
+  "route.share": "Kongsi laluan ini",
+  "route.shareCopied": "Pautan disalin.",
   "travel.up": "Naik",
   "travel.down": "Turun sahaja",
   "travel.reversible": "Bertukar mengikut waktu puncak",
